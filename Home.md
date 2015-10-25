@@ -56,7 +56,7 @@ Cantera is ideal for use in teaching courses in combustion, reaction engineering
 
 ## Run simulations with your own kinetics, transport, or thermodynamics models. ##
 
-Cantera is designed to be customized and extended. You are not locked in to using a particular equation of state, or reaction rate expressions, or anything else. If you need a different kinetics model than one provided, you can write your own and link it in. The same goes for transport models, equations of state, etc. [this requires C++ programming](Currently.md)
+Cantera is designed to be customized and extended. You are not locked in to using a particular equation of state, or reaction rate expressions, or anything else. If you need a different kinetics model than one provided, you can write your own and link it in. The same goes for transport models, equations of state, etc. This does require C++ programming, but Cantera is designed to be easily extended.
 
 ## Make reaction path diagrams and movies. ##
 
