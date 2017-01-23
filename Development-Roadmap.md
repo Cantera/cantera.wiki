@@ -22,11 +22,11 @@ The purpose of this document is to outline the development priorities and ideas 
 
 ---
 
-# Matlab Interface
+# Matlab Interface [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3AMatlab)
 
 ---
 
-# Python Interface
+# Python Interface [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3APython)
 
 ---
 
