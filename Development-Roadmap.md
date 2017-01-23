@@ -8,7 +8,7 @@ The purpose of this document is to outline the development priorities and ideas 
 
 ---
 
-# 1-D Flames [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3A%221D+Flames%22)
+# 1-D Flames [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3A%221D+Flames%22) [Project](https://github.com/Cantera/cantera/projects/2)
 * Non-XML based output format for flames and solutions [Card](https://github.com/Cantera/cantera/projects/2#card-776304)
 * Clear and consistent naming convention for files and classes [Card](https://github.com/Cantera/cantera/projects/2#card-776226)
 
