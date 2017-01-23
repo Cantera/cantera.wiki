@@ -44,6 +44,7 @@ The purpose of this document is to outline the development priorities and ideas 
 * Redesign the interface using new-style classes, and use the 'loadlibrary' interface to the Cantera library instead of the 'ctmethods' MEX interface. [Proof of concept](https://gist.github.com/speth/2043f3abc269f5e823158dab917eefab)
 * Eliminate the incomplete Matlab 1D toolbox
 * Make the Matlab test suite more comprehensive (ideally as part of redesigning the Matlab interface)
+
 ---
 
 # Python Interface - [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3APython)
