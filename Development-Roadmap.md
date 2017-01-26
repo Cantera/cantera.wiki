@@ -5,20 +5,24 @@ The purpose of this document is to outline the development priorities and ideas 
 * Add tests for existing thermodynamic models that are not covered by the existing test suite ([#267](https://github.com/Cantera/cantera/issues/267))
 
 ---
+
 # Equilibrium Solvers - [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3AEquilibrium)
 
 ---
+
 # Chemical Kinetics - [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3AKinetics)
 * Improve support for handling reduced mechanisms which require side calculations or are implemented as standalone rate evaluation functions, e.g. mechanisms based on the quasi-steady-state approximation.
 * Improve reaction path diagrams to be more visually appealing and informative (rewrite in Python?)
 
 ---
+
 # 0-D Reactors [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3AReactors)
 * Implement a wall model with inertia (i.e. acceleration proportional to the pressure difference, instead of velocity)
 * Allow pressure and/or temperature to be prescribed as functions of time
 * Reformulate FlowReactor to use (unnormalized) mass fractions as the state variables, [in order to resolve integrator issues, same as was done for Reactor and ConstPressureReactor before]
 * Add IdealGasFlowReactor, with temperature as the independent variable for the energy equation
 * Implement a version of the plug flow reactor that allows for surface chemistry - this becomes a DAE system which would need the SUNDIALS IDAS solver in order to perform the integration.
+* Implement a true steady-state solver for 0-D reactors, possibly reusing the 1-D MultiNewton flame solver so that hybrid SS/time-stepping can be used for stability (in the meantime, `advance_to_steady_state` works pretty well).
 
 ---
 
