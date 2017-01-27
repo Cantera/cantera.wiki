@@ -3,16 +3,19 @@ The purpose of this document is to outline the development priorities and ideas 
 # Thermodynamic Models - [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3AThermo)
 * Add more pure fluid models by building an interface to the [CoolProp](https://github.com/CoolProp/CoolProp) library
 * Add tests for existing thermodynamic models that are not covered by the existing test suite ([#267](https://github.com/Cantera/cantera/issues/267))
+* There is a lot of redundancy in some of the `ThermoPhase` derived classes, where many functions have essentially the same implementation for a number of classes. Is there a way to reorganize things to reduce the amount of duplicate code involved? Example: see `getPartialMolarEnthalpies` as implemented in (`IdealGasPhase`, `IdealMolalSoln`, `IdealSolidSolnPhase`, `IdealSolnGasVPSS` and `LatticePhase`) or in (`HMWSoln`, `IonsFromNeutralVPSSTP`, `MargulesVPSSTP`, `MolarityIonicVPSSTP`, `MixedSolventElectrolyte`, `PhaseCombo_Interaction`, and `RedlichKisterVPSSTP`)
 
 ---
 
 # Equilibrium Solvers - [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3AEquilibrium)
+* Both the `MultiPhaseEquil` (aka "Gibbs") and `VCS_MultiPhaseEquil` (aka "VCS") solvers implement versions of the VCS algorithm. In the long-run, it is unclear why we would want two implementations of essentially the same algorithm. In the short run, there are enough cases which result in errors from one or the other that we clearly can't get rid of either.
 
 ---
 
 # Chemical Kinetics - [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3AKinetics)
 * Improve support for handling reduced mechanisms which require side calculations or are implemented as standalone rate evaluation functions, e.g. mechanisms based on the quasi-steady-state approximation.
 * Improve reaction path diagrams to be more visually appealing and informative (rewrite in Python?)
+* Add proper support for photochemical and chemiluminescent reactions
 
 ---
 
@@ -23,6 +26,11 @@ The purpose of this document is to outline the development priorities and ideas 
 * Add IdealGasFlowReactor, with temperature as the independent variable for the energy equation
 * Implement a version of the plug flow reactor that allows for surface chemistry - this becomes a DAE system which would need the SUNDIALS IDAS solver in order to perform the integration.
 * Implement a true steady-state solver for 0-D reactors, possibly reusing the 1-D MultiNewton flame solver so that hybrid SS/time-stepping can be used for stability (in the meantime, `advance_to_steady_state` works pretty well).
+* Add test cases that do sensitivity analysis using `ConstPressureReactor`.
+* Add options to help users debug mechanisms with problematic reactions (e.g. this [Users' Group thread])(https://groups.google.com/forum/?fromgroups#!topic/cantera-users/vvaikJ1IGxY). Perhaps a user-specifiable maximum for dT/dt or dY/dt, above which some state and reaction rate information is printed?
+* Implement adjoint sensitivity analysis
+* Add a GUI for setting up reactor networks, or possibly just visualizing them (probably as part of MixMaster or a rewrite of MixMaster using a different GUI toolkit)
+* Improve integrator performance for large mechanisms - possibilities include automatic differentiation in order to get an analytic Jacobian, using a preconditioned Krylov solver, using GPUs for linear algebra, etc.
 
 ---
 
@@ -61,6 +69,6 @@ The purpose of this document is to outline the development priorities and ideas 
 ---
 
 # General
-* New YAML-based input file format to replace both CTI and XML formats. See [format sandbox](https://gist.github.com/speth/3131581)
+* New YAML-based input file format to replace both CTI and XML formats. See [format sandbox](https://gist.github.com/speth/3131581) and [#423](https://github.com/Cantera/cantera/issues/423)
 * Make objects of various types serializable (as YAML)
 * Migrate legacy tests (in the `test_problems` directory) to the Google Test framework (in the `test` directory)
