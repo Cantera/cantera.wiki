@@ -1,60 +1,72 @@
 # Introduction
----
 
 The page contains a list of ideas for students applying to Google Summer of Code 2018.
 
 # Remove Python 2.7
----
-## Idea
+
+**Idea**
+
 We are planning for EOL of Python 2. This idea involves deciding what can be removed or changed to simplify the code when we support Python 3 only.
 
-## Difficulty
+**Difficulty**
+
 Easy
 
 # Re-implement the Matlab interface
----
-## Idea
+
+**Idea**
+
 We currently have a Matlab interface to the C++ core library, but it is difficult to maintain. We would like to look at ways of replacing this interface, most likely by using Matlab to import/call the Python interface.
 
-## Difficulty
+**Difficulty**
+
 Medium
 
 # Implement new YAML input file parser
----
-## Idea
+
+**Idea**
 We have an idea for a new input file format based on YAML rather than Python-like syntax. We could use an implementation of a parser for this input file so we can start working out bugs/inconsistencies/etc.
 
-## Difficulty
+**Difficulty**
+
 Medium
 
 # Implement GPU solver for simulations using SUNDIALS 3.1 interface
----
-## Idea
+
+**Idea**
+
 The matrices representing the systems of equations in Cantera are generally solved using SUNDIALS. Newer versions of SUNDIALS have a better interface to integrate with heterogeneous computing environments. This project will add GPU support to Cantera
 
-## Difficulty
+**Difficulty**
+
 Hard
 
 # Implement a steady-state solver for 0-D systems
----
-## Idea
+
+**Idea**
+
 Cantera can solve systems of equations representing physically zero-dimensional (i.e., time dependent-only) or one-dimensional (i.e., time + space) systems. The solution of the 1-D problems is done under the assumption of steady state, resulting in a differential-algebraic system of equations to solve. There is a solver implemented as part of the 1-D code that solves these problems. 0-D systems can either be transient or steady state, represented by an ODE or algebraic equation respectively; at the moment, the only way to achieve solutions of the steady state problem is to integrate the transient problem until properties stop changing. We would like to modify or implement the existing 1-D solver for 0-D systems
 
-## Difficulty
+**Difficulty**
+
 Medium-Hard
 
 # Fix up Mixmaster
----
-## Idea
+
+**Idea**
+
 Mixmaster is our (very simple) GUI to a limited subset of functionality in Cantera. It would be useful if this GUI were... well, useful. At the moment, it may be broken, it cannot be installed on user systems very easily, and it can be extended with a bit more functionality
 
-## Difficulty
+**Difficulty**
+
 Easy
 
 # Reproducible packaging
----
-## Idea
+
+**Idea**
+
 We target all three major platforms with a variety of binary packages for people to install. This includes Homebrew and (although it's currently broken) Macports on macOS, a PPA on Ubuntu, MSI installers for Windows, and conda packages for all platforms. The infrastructure to build these packages needs help to be more reproducible and be upgraded, potentially to work with CI services. We would also like a pip package.
 
-## Difficulty
+**Difficulty**
+
 Easy
