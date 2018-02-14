@@ -16,28 +16,29 @@ Easy
 
 **Idea**
 
-We currently have a Matlab interface to the C++ core library, but it is difficult to maintain. We would like to look at ways of replacing this interface, most likely by using Matlab to import/call the Python interface.
+We currently have a Matlab interface to the C++ core library, based on the "mex" extension interface, but it is difficult to maintain. We would like to look at ways of replacing this interface. Options under consideration include using the "loadlibrary" interface to more directly call Cantera's C wrapper functions, or by using Matlab to import/call the Python interface.
 
 **Difficulty**
 
 Medium
 
-# Implement new YAML input file parser
-
-**Idea**
-We have an idea for a new input file format based on YAML rather than Python-like syntax. We could use an implementation of a parser for this input file so we can start working out bugs/inconsistencies/etc.
-
-**Difficulty**
-
-Medium
-
-# Implement GPU solver for simulations using SUNDIALS 3.1 interface
+# Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface
 
 **Idea**
 
-The matrices representing the systems of equations in Cantera are generally solved using SUNDIALS. Newer versions of SUNDIALS have a better interface to integrate with heterogeneous computing environments. This project will add GPU support to Cantera
+The matrices representing the systems of equations in Cantera are generally solved using SUNDIALS. Newer versions of SUNDIALS have a better interface to integrate with heterogeneous computing environments. This project will add GPU support to Cantera for reactor network integration.
 
 **Difficulty**
+
+Medium.
+
+# Implement GPU solver for 1D flame simulations
+
+**Idea**
+
+Solving 1D flame problems in Cantera requires the solution of linear systems with large, banded matrices. This problem is well-suited to GPUs, but current GPU libraries do not implement algorithms for this particular matrix structure. This project involves the implementation of standard algorithms for solving such systems on the GPU, and then using this algorithm within Cantera's 1D flame solver.
+
+** Difficulty **
 
 Hard
 
