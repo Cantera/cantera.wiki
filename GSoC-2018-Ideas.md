@@ -70,3 +70,24 @@ We target all three major platforms with a variety of binary packages for people
 **Difficulty**
 
 Easy
+
+# Improve Jupyter notebook integration
+
+There is room to provide more integration between Cantera and Jupyter notebooks to enhance the interactive user experience in this environment. This project could start with things like HTML representations phase "reports", and extend to things like progress indicator widgets for reactor network or 1D flame integration. Another possibility would be generating notebook examples with slider based UIs for running common calculations.
+
+**Difficulty**
+Easy
+
+# Implement a plug flow reactor model with surface chemistry
+
+The existing plug flow reactor model does not allow for surface reactions. The first step of this project would be to derive a general set of governing equations for such a model. The implementation of the solver for this model would then be the first application of the Sundials IDA solver for differential-algebraic equations within Cantera.
+
+**Difficulty**
+Medium-Hard
+
+# Implement an interface to the CoolProp library
+
+Cantera currently provides equations of state for a limited number of pure substances covering the liquid/vapor/supercritical regions. The goal of this project would be to introduce a new class to wrap the CoolProp library and provide access to its large range of equations of state within Cantera.
+
+**Difficulty**
+Medium
