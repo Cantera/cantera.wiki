@@ -38,7 +38,7 @@ Medium.
 
 Solving 1D flame problems in Cantera requires the solution of linear systems with large, banded matrices. This problem is well-suited to GPUs, but current GPU libraries do not implement algorithms for this particular matrix structure. This project involves the implementation of standard algorithms for solving such systems on the GPU, and then using this algorithm within Cantera's 1D flame solver.
 
-** Difficulty **
+**Difficulty**
 
 Hard
 
