@@ -1,6 +1,6 @@
 # Introduction
 
-The page contains a list of ideas for students applying to Google Summer of Code 2018.
+The page contains a list of ideas for students applying to Google Summer of Code 2018. Cantera is participating under the NumFOCUS umbrella, so students should apply to the NumFOCUS organization. The NumFOCUS organization has several tips for your application, see [here](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md).
 
 # Re-implement the Matlab interface
 
