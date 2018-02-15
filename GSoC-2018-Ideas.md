@@ -2,16 +2,6 @@
 
 The page contains a list of ideas for students applying to Google Summer of Code 2018.
 
-# Remove Python 2.7
-
-**Idea**
-
-We are planning for EOL of Python 2. This idea involves deciding what can be removed or changed to simplify the code when we support Python 3 only.
-
-**Difficulty**
-
-Easy
-
 # Re-implement the Matlab interface
 
 **Idea**
