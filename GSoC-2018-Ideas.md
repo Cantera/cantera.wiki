@@ -57,7 +57,7 @@ C++, CUDA/OpenCL, Linear algebra/matrix computations
 
 **Mentors**
 
-@speth
+[@speth][speth]
 
 ## Implement a steady-state solver for 0-D systems
 
@@ -160,3 +160,4 @@ C++
 
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
 [bww]: https://github.com/bryanwweber
+[speth]: https://github.com/speth
