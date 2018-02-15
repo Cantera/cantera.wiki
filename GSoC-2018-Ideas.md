@@ -22,7 +22,7 @@ C/C++/Matlab or Matlab/Python, depending on which option is pursued.
 
 **Mentors**
 
-@bryanwweber
+[@bryanwweber][bww]
 
 ## Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface
 
@@ -75,7 +75,7 @@ C++
 
 **Mentors**
 
-@bryanwweber
+[@bryanwweber][bww]
 
 # Fix up Mixmaster
 
@@ -93,7 +93,7 @@ Python
 
 **Mentors**
 
-@bryanwweber
+[@bryanwweber][bww]
 
 ## Reproducible packaging
 
@@ -111,7 +111,7 @@ Python, conda (bonus)
 
 **Mentors**
 
-@bryanwweber
+[@bryanwweber][bww]
 
 ## Improve Jupyter notebook integration
 
@@ -126,7 +126,7 @@ Python
 
 **Mentors**
 
-@bryanwweber
+[@bryanwweber][bww]
 
 # Implement a plug flow reactor model with surface chemistry
 
@@ -156,7 +156,7 @@ C++
 
 **Mentors**
 
-@bryanwweber
 
 
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
+[bww]: https://github.com/bryanwweber
