@@ -40,6 +40,7 @@ C++, CUDA/OpenCL
 
 **Mentors**
 
+[@kyleniemeyer][ken]
 
 ## Implement GPU solver for 1D flame simulations
 
@@ -58,6 +59,7 @@ C++, CUDA/OpenCL, Linear algebra/matrix computations
 **Mentors**
 
 [@speth][speth]
+[@kyleniemeyer][ken]
 
 ## Implement a steady-state solver for 0-D systems
 
@@ -161,3 +163,4 @@ C++
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
 [bww]: https://github.com/bryanwweber
 [speth]: https://github.com/speth
+[ken]: https://github.com/kyleniemeyer
