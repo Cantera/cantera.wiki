@@ -4,7 +4,7 @@ The page contains a list of ideas for students applying to Google Summer of Code
 
 The following ideas are not organized in any particular fashion at the moment and we think any of these ideas would make a good GSoC project. The particular project that you choose for your application will not affect our evaluation of your application; your application will be evaluated on its own strength, taking into account how well you address whichever project you choose.
 
-Each idea below gives short description of the project, the difficulty, any required basic knowledge, and the project mentors so you can contact them. We strongly encourage any interested students to reach out to the mentors by posting on our [mailing list](https://groups.google.com/forum/#!forum/cantera-users) and/or emailing them directly by the email linked in their GitHub profiles.
+Each idea below gives short description of the project, our best estimate at the difficulty, any required basic knowledge, and the project mentors you should contact regarding the project. We strongly encourage any interested students to reach out to the mentors by posting on our [mailing list](https://groups.google.com/forum/#!forum/cantera-users) and/or emailing them directly by the email linked in their GitHub profiles.
 
 Please feel free to propose your own project if you like. If you want to propose your own project, please follow the template from the ideas below and **definitely** post on the [mailing list](https://groups.google.com/forum/#!forum/cantera-users) with your idea so that we can discuss and help refine it.
 
