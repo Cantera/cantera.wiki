@@ -45,6 +45,7 @@ C/C++/Matlab or Matlab/Python, depending on which option is pursued
 **Mentors**
 
 [@bryanwweber][bww]
+[@speth][speth]
 
 ## Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface
 
@@ -63,6 +64,7 @@ C++, CUDA/OpenCL
 **Mentors**
 
 [@kyleniemeyer][ken]
+[@speth][speth]
 
 ## Implement GPU solver for 1D flame simulations
 
@@ -99,6 +101,7 @@ C++
 
 **Mentors**
 
+[@speth][speth]
 [@bryanwweber][bww]
 
 ## Fix up Mixmaster
@@ -154,6 +157,7 @@ Python
 **Mentors**
 
 [@bryanwweber][bww]
+[@speth][speth]
 
 ## Implement a plug flow reactor model with surface chemistry
 
@@ -170,7 +174,7 @@ C++, Fluid Mechanics, Combustion Chemistry (bonus)
 **Mentors**
 
 [@rwest][rwest]
-
+[@speth][speth]
 
 ## Implement an interface to the CoolProp library
 
@@ -188,7 +192,7 @@ C++
 
 **Mentors**
 
-
+[@speth][speth]
 
 ## Implement wrapped versions of Cantera classes that support units
 
