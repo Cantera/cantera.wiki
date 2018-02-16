@@ -22,6 +22,7 @@ Please feel free to propose your own project if you like. If you want to propose
 - [Improve Jupyter notebook integration](#improve-jupyter-notebook-integration)
 - [Implement a plug flow reactor model with surface chemistry](#implement-a-plug-flow-reactor-model-with-surface-chemistry)
 - [Implement an interface to the CoolProp library](#implement-an-interface-to-the-coolprop-library)
+- [Implement wrapped versions of Cantera classes that support units](#implement-wrapped-versions-of-cantera-classes-that-support-units)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -138,6 +139,8 @@ Python, conda (bonus)
 
 ## Improve Jupyter notebook integration
 
+**Idea**
+
 There is room to provide more integration between Cantera and Jupyter notebooks to enhance the interactive user experience in this environment. This project could start with things like HTML representations of phase "reports", and extend to things like progress indicator widgets for reactor networks or 1D flame integration. Another possibility would be generating notebook examples with slider based UIs for running common calculations.
 
 **Difficulty**
@@ -171,6 +174,8 @@ C++, Fluid Mechanics, Combustion Chemistry (bonus)
 
 ## Implement an interface to the CoolProp library
 
+**Idea**
+
 Cantera currently provides equations of state for a limited number of pure substances covering the liquid/vapor/supercritical regions. The goal of this project would be to introduce a new class to wrap the [CoolProp](https://coolprop.org) library and provide access to its large range of equations of state within Cantera.
 
 **Difficulty**
@@ -183,6 +188,25 @@ C++
 
 **Mentors**
 
+
+
+## Implement wrapped versions of Cantera classes that support units
+
+**Idea**
+
+Nearly all calculations in Cantera are done in SI units (K, Pa, kg, kmol), and the units of quantities available to the user are also in SI units. Although this is the most useful general case, it would be helpful if users could input other units to Cantera functions and the conversion to SI is done internally before conducting calculations. This project would implement a wrapper around Cantera classes and/or functions to enable the use of alternative units transparently. See also: https://github.com/Cantera/cantera/issues/202
+
+**Difficulty**
+
+Medium-Easy
+
+**Required Knowledge**
+
+Python
+
+**Mentors**
+
+[@bryanwweber][bww]
 
 
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
