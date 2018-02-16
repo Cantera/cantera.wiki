@@ -2,7 +2,28 @@
 
 The page contains a list of ideas for students applying to Google Summer of Code 2018. Cantera is participating under the NumFOCUS umbrella, so students should apply to the NumFOCUS organization. The NumFOCUS organization has several tips for your application, see [here](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md).
 
-The following ideas are not organized in any particular fashion at the moment. Each idea lists the work to be done, the difficulty, any required basic knowledge, and the project mentors so you can contact them.
+The following ideas are not organized in any particular fashion at the moment and we think any of these ideas would make a good GSoC project. The particular project that you choose for your application will not affect our evaluation of your application; your application will be evaluated on its own strength, taking into account how well you address whichever project you choose.
+
+Each idea below gives short description of the project, the difficulty, any required basic knowledge, and the project mentors so you can contact them. We strongly encourage any interested students to reach out to the mentors by posting on our [mailing list](https://groups.google.com/forum/#!forum/cantera-users) and/or emailing them directly by the email linked in their GitHub profiles.
+
+Please feel free to propose your own project if you like. If you want to propose your own project, please follow the template from the ideas below and **definitely** post on the [mailing list](https://groups.google.com/forum/#!forum/cantera-users) with your idea so that we can discuss and help refine it.
+
+# Table of Contents
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Re-implement the Matlab interface](#re-implement-the-matlab-interface)
+- [Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface](#implement-gpu-solver-for-reactor-simulations-using-sundials-31-interface)
+- [Implement GPU solver for 1D flame simulations](#implement-gpu-solver-for-1d-flame-simulations)
+- [Implement a steady-state solver for 0-D systems](#implement-a-steady-state-solver-for-0-d-systems)
+- [Fix up Mixmaster](#fix-up-mixmaster)
+- [Reproducible packaging](#reproducible-packaging)
+- [Improve Jupyter notebook integration](#improve-jupyter-notebook-integration)
+- [Implement a plug flow reactor model with surface chemistry](#implement-a-plug-flow-reactor-model-with-surface-chemistry)
+- [Implement an interface to the CoolProp library](#implement-an-interface-to-the-coolprop-library)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ---
 
@@ -18,7 +39,7 @@ Medium
 
 **Required Knowledge**
 
-C/C++/Matlab or Matlab/Python, depending on which option is pursued.
+C/C++/Matlab or Matlab/Python, depending on which option is pursued
 
 **Mentors**
 
@@ -28,7 +49,7 @@ C/C++/Matlab or Matlab/Python, depending on which option is pursued.
 
 **Idea**
 
-The matrices representing the systems of equations in Cantera are generally solved using SUNDIALS. Newer versions of [SUNDIALS][SUNDIALS] have a better interface to integrate with heterogeneous computing environments. This project will add GPU support to Cantera for reactor network integration.
+The matrices representing the systems of equations in Cantera are generally solved using [SUNDIALS][SUNDIALS]. Newer versions of SUNDIALS have a better interface to integrate with heterogeneous computing environments. This project will add GPU support to Cantera for reactor network integration.
 
 **Difficulty**
 
@@ -79,7 +100,7 @@ C++
 
 [@bryanwweber][bww]
 
-# Fix up Mixmaster
+## Fix up Mixmaster
 
 **Idea**
 
@@ -101,7 +122,7 @@ Python
 
 **Idea**
 
-We target all three major platforms with a variety of binary packages for people to install. This includes Homebrew and (although it's currently broken) Macports on macOS, a PPA on Ubuntu, MSI installers for Windows, and conda packages for all platforms. The infrastructure to build these packages needs help to be more reproducible and be upgraded, potentially to work with CI services. We would also like a pip package, which should be possible but hasn't been tried yet.
+We target all three major platforms with a variety of binary packages for people to install. This includes Homebrew and (although it's [currently broken](https://github.com/Cantera/cantera/issues/496)) Macports on macOS, a PPA on Ubuntu, MSI installers for Windows, and conda packages for all platforms. The infrastructure to build these packages needs help to be more reproducible and be upgraded, potentially to work with CI services. We would also like a pip package, which should be possible but hasn't been tried yet.
 
 **Difficulty**
 
@@ -117,9 +138,10 @@ Python, conda (bonus)
 
 ## Improve Jupyter notebook integration
 
-There is room to provide more integration between Cantera and Jupyter notebooks to enhance the interactive user experience in this environment. This project could start with things like HTML representations phase "reports", and extend to things like progress indicator widgets for reactor network or 1D flame integration. Another possibility would be generating notebook examples with slider based UIs for running common calculations.
+There is room to provide more integration between Cantera and Jupyter notebooks to enhance the interactive user experience in this environment. This project could start with things like HTML representations of phase "reports", and extend to things like progress indicator widgets for reactor networks or 1D flame integration. Another possibility would be generating notebook examples with slider based UIs for running common calculations.
 
 **Difficulty**
+
 Easy
 
 **Required Knowledge**
@@ -130,11 +152,12 @@ Python
 
 [@bryanwweber][bww]
 
-# Implement a plug flow reactor model with surface chemistry
+## Implement a plug flow reactor model with surface chemistry
 
 The existing plug flow reactor model does not allow for surface reactions. The first step of this project would be to derive a general set of governing equations for such a model. The implementation of the solver for this model would then be the first application of the [SUNDIALS][SUNDIALS] IDA solver for differential-algebraic equations within Cantera.
 
 **Difficulty**
+
 Medium-Hard
 
 **Required Knowledge**
@@ -151,6 +174,7 @@ C++, Fluid Mechanics, Combustion Chemistry (bonus)
 Cantera currently provides equations of state for a limited number of pure substances covering the liquid/vapor/supercritical regions. The goal of this project would be to introduce a new class to wrap the [CoolProp](https://coolprop.org) library and provide access to its large range of equations of state within Cantera.
 
 **Difficulty**
+
 Medium
 
 **Required Knowledge**
