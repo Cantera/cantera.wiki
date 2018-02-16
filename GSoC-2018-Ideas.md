@@ -161,6 +161,8 @@ Python
 
 ## Implement a plug flow reactor model with surface chemistry
 
+**Idea**
+
 The existing plug flow reactor model does not allow for surface reactions. The first step of this project would be to derive a general set of governing equations for such a model. The implementation of the solver for this model would then be the first application of the [SUNDIALS][SUNDIALS] IDA solver for differential-algebraic equations within Cantera.
 
 **Difficulty**
