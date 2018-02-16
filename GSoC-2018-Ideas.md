@@ -44,8 +44,8 @@ C/C++/Matlab or Matlab/Python, depending on which option is pursued
 
 **Mentors**
 
-[@bryanwweber][bww]
-[@speth][speth]
+- [@bryanwweber][bww]
+- [@speth][speth]
 
 ## Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface
 
@@ -63,8 +63,8 @@ C++, CUDA/OpenCL
 
 **Mentors**
 
-[@kyleniemeyer][ken]
-[@speth][speth]
+- [@kyleniemeyer][ken]
+- [@speth][speth]
 
 ## Implement GPU solver for 1D flame simulations
 
@@ -82,8 +82,8 @@ C++, CUDA/OpenCL, Linear algebra/matrix computations
 
 **Mentors**
 
-[@speth][speth]
-[@kyleniemeyer][ken]
+- [@speth][speth]
+- [@kyleniemeyer][ken]
 
 ## Implement a steady-state solver for 0-D systems
 
@@ -101,8 +101,8 @@ C++
 
 **Mentors**
 
-[@speth][speth]
-[@bryanwweber][bww]
+- [@speth][speth]
+- [@bryanwweber][bww]
 
 ## Fix up Mixmaster
 
@@ -120,13 +120,13 @@ Python
 
 **Mentors**
 
-[@bryanwweber][bww]
+- [@bryanwweber][bww]
 
 ## Reproducible packaging
 
 **Idea**
 
-We target all three major platforms with a variety of binary packages for people to install. This includes Homebrew and (although it's [currently broken](https://github.com/Cantera/cantera/issues/496)) Macports on macOS, a PPA on Ubuntu, MSI installers for Windows, and conda packages for all platforms. The infrastructure to build these packages needs help to be more reproducible and be upgraded, potentially to work with CI services. We would also like a pip package, which should be possible but hasn't been tried yet.
+We target all three major platforms with a variety of binary packages for people to install. This includes Homebrew and Macports (although the Cantera recipe is [currently broken](https://github.com/Cantera/cantera/issues/496)) on macOS, a PPA on Ubuntu, MSI installers for Windows, and conda packages for all platforms. The infrastructure to build these packages needs help to be more reproducible and be upgraded, potentially to work with CI services. We would also like a pip package, which should be possible but hasn't been tried yet.
 
 **Difficulty**
 
@@ -138,7 +138,7 @@ Python, conda (bonus)
 
 **Mentors**
 
-[@bryanwweber][bww]
+- [@bryanwweber][bww]
 
 ## Improve Jupyter notebook integration
 
@@ -156,8 +156,8 @@ Python
 
 **Mentors**
 
-[@bryanwweber][bww]
-[@speth][speth]
+- [@bryanwweber][bww]
+- [@speth][speth]
 
 ## Implement a plug flow reactor model with surface chemistry
 
@@ -175,8 +175,8 @@ C++, Fluid Mechanics, Combustion Chemistry (bonus)
 
 **Mentors**
 
-[@rwest][rwest]
-[@speth][speth]
+- [@rwest][rwest]
+- [@speth][speth]
 
 ## Implement an interface to the CoolProp library
 
@@ -194,7 +194,7 @@ C++
 
 **Mentors**
 
-[@speth][speth]
+- [@speth][speth]
 
 ## Implement wrapped versions of Cantera classes that support units
 
@@ -212,7 +212,7 @@ Python
 
 **Mentors**
 
-[@bryanwweber][bww]
+- [@bryanwweber][bww]
 
 
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
