@@ -1,14 +1,24 @@
 # Introduction
 
-The page contains a list of ideas for students applying to Google Summer of Code 2018. Cantera is participating under the NumFOCUS umbrella, so students should apply to the NumFOCUS organization. The NumFOCUS organization has several tips for your application, see [here](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md).
+The page contains a list of ideas for students applying to Google Summer of Code 2018. Cantera is participating under the NumFOCUS umbrella, so students should apply to the NumFOCUS organization. The NumFOCUS organization has several tips for your application, see [here](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md). Please note that you MUST apply through the NumFOCUS page on the [Summer of Code website](https://summerofcode.withgoogle.com/organizations/5724916167475200/).
+
+Each idea below gives short description of the project, our best estimate at the difficulty, any required basic knowledge, and the project mentors you should contact regarding the project. We strongly encourage any interested students to reach out to the mentors by posting on our [mailing list][ml] and/or emailing them directly by the email linked in their GitHub profiles.
+
+Please feel free to propose your own project if you like. If you want to propose your own project, please follow the template from the ideas below and **definitely** post on the [mailing list][ml] with your idea so that we can discuss and help refine it.
+
+# Tips for Students
+
+- Sign up for the [mailing list][ml] and introduce yourself - your background, where you're attending university, your interests, hobbies, etc.
+- Read the documentation available at http://cantera.github.io/dev-docs/sphinx/html/index.html to understand what Cantera is for and about and review our [Guide for Contributors](https://github.com/Cantera/cantera/blob/master/CONTRIBUTING.md)
+- Make sure you can build the most recent Git commit of Cantera, following the instructions on our [Compiling page](http://cantera.github.io/dev-docs/sphinx/html/compiling/index.html). If you're having trouble, post on the [mailing list][ml]!
+- Once you find a project that interests you, reach out to the mentor listed below on the [mailing list][ml] and/or by email
+- When you start working on your application, keep in mind the guidelines for applications provided by NumFOCUS at https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md
+- YOU MUST submit your application to the [Summer of Code website](https://summerofcode.withgoogle.com/organizations/5724916167475200/) to be considered. We are NOT allowed to accept applicants unless they apply through Google.
+
+# Project Ideas
 
 The following ideas are not organized in any particular fashion at the moment and we think any of these ideas would make a good GSoC project. The particular project that you choose for your application will not affect our evaluation of your application; your application will be evaluated on its own strength, taking into account how well you address whichever project you choose.
 
-Each idea below gives short description of the project, our best estimate at the difficulty, any required basic knowledge, and the project mentors you should contact regarding the project. We strongly encourage any interested students to reach out to the mentors by posting on our [mailing list](https://groups.google.com/forum/#!forum/cantera-users) and/or emailing them directly by the email linked in their GitHub profiles.
-
-Please feel free to propose your own project if you like. If you want to propose your own project, please follow the template from the ideas below and **definitely** post on the [mailing list](https://groups.google.com/forum/#!forum/cantera-users) with your idea so that we can discuss and help refine it.
-
-# Table of Contents
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
@@ -220,3 +230,5 @@ Python
 [speth]: https://github.com/speth
 [ken]: https://github.com/kyleniemeyer
 [rwest]: https://github.com/rwest
+
+[ml]: https://groups.google.com/forum/#!forum/cantera-users
