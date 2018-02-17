@@ -2,10 +2,6 @@
 
 The page contains a list of ideas for students applying to Google Summer of Code 2018. Cantera is participating under the NumFOCUS umbrella, so students should apply to the NumFOCUS organization. The NumFOCUS organization has several tips for your application, see [here](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md). Please note that you MUST apply through the NumFOCUS page on the [Summer of Code website](https://summerofcode.withgoogle.com/organizations/5724916167475200/).
 
-Each idea below gives short description of the project, our best estimate at the difficulty, any required basic knowledge, and the project mentors you should contact regarding the project. We strongly encourage any interested students to reach out to the mentors by posting on our [mailing list][ml] and/or emailing them directly by the email linked in their GitHub profiles.
-
-Please feel free to propose your own project if you like. If you want to propose your own project, please follow the template from the ideas below and **definitely** post on the [mailing list][ml] with your idea so that we can discuss and help refine it.
-
 # Tips for Students
 
 - Sign up for the [mailing list][ml] and introduce yourself - your background, where you're attending university, your interests, hobbies, etc.
@@ -18,6 +14,10 @@ Please feel free to propose your own project if you like. If you want to propose
 # Project Ideas
 
 The following ideas are not organized in any particular fashion at the moment and we think any of these ideas would make a good GSoC project. The particular project that you choose for your application will not affect our evaluation of your application; your application will be evaluated on its own strength, taking into account how well you address whichever project you choose.
+
+Each idea below gives short description of the project, our best estimate at the difficulty, any required basic knowledge, and the project mentors you should contact regarding the project. We strongly encourage any interested students to reach out to the mentors by posting on our [mailing list][ml] and/or emailing them directly by the email linked in their GitHub profiles.
+
+Please feel free to propose your own project if you like. If you want to propose your own project, please follow the template from the ideas below and **definitely** post on the [mailing list][ml] with your idea so that we can discuss and help refine it.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
