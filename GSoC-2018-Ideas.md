@@ -56,6 +56,7 @@ C/C++/Matlab or Matlab/Python, depending on which option is pursued
 
 - [@bryanwweber][bww]
 - [@speth][speth]
+- [@decaluwe][scd]
 
 ## Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface
 
