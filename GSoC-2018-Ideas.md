@@ -56,6 +56,7 @@ C/C++/Matlab or Matlab/Python, depending on which option is pursued
 
 - [@bryanwweber][bww]
 - [@speth][speth]
+- [@decaluwe][scd]
 
 ## Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface
 
@@ -225,10 +226,36 @@ Python
 - [@bryanwweber][bww]
 
 
+## Develop tools to help users visualize and solve common input file errors
+
+**Idea**
+
+The bedrock of any thermo-kinetic calculation is the chemical mechanism upon which these calculations are performed.  Mechanism information is provided in the form of input files, which can be written from scratch by a user, adopted from various sources and repositories on the web, or via a hybrid of these two approaches.  Unfortunately, this 'ad-hoc' approach all to frequently can result in errors in the resulting mechanism files, leading to inaccurate or unexpected results, or sometimes syntax errors that prevent loading the mechanism at all.  To complicate matters, such mechanism errors can be difficult to diagnose, particularly for larger mechanisms.  
+
+This project will develop tools to help users visualize and diagnose common mechanism file errors.  There is currently some "example code" in the form of a Jupyter notebook, and the first step would be to 'flesh out,' generalize, and add documentation to the ideas outlined there.  After completing this first task, other aspects of the project could include:
+* Updating mechanism converter files to catch common errors
+* Writing scripts in other Cantera languages (Matlab, Python)
+* Design a GUI-based application to give users advanced options in visualizing errors in very large mechanisms (there may be some overlap with [Fix up Mixmaster](#fix-up-mixmaster), here).
+
+
+**Difficulty**
+
+Medium-Easy
+
+**Required Knowledge**
+
+Python, Matlab
+
+**Mentors**
+
+- [@decaluwe][scd]
+
+
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
 [bww]: https://github.com/bryanwweber
 [speth]: https://github.com/speth
 [ken]: https://github.com/kyleniemeyer
 [rwest]: https://github.com/rwest
+[scd]: https://github.com/decaluwe
 
 [ml]: https://groups.google.com/forum/#!forum/cantera-users
