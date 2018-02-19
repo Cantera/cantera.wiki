@@ -234,7 +234,7 @@ The bedrock of any thermo-kinetic calculation is the chemical mechanism upon whi
 
 This project will develop tools to help users visualize and diagnose common mechanism file errors. There is currently some example code in the form of a [Jupyter notebook](https://github.com/Cantera/ncm-2017-materials/blob/master/mech_debug/thermo_debugging.ipynb), and the first step would be to flesh out, generalize, and add documentation to the ideas outlined there. After completing this first task, other aspects of the project could include:
 
-* Updating mechanism converter files to catch and correct common errors
+* Updating mechanism converter files to catch common errors
 * Writing scripts in other Cantera languages (Matlab, Python)
 * Design a GUI-based application to give users advanced options in visualizing errors in very large mechanisms (there may be some overlap with [Fix up Mixmaster](#fix-up-mixmaster), here).
 
