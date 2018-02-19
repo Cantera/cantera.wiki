@@ -33,6 +33,7 @@ Please feel free to propose your own project if you like. If you want to propose
 - [Implement a plug flow reactor model with surface chemistry](#implement-a-plug-flow-reactor-model-with-surface-chemistry)
 - [Implement an interface to the CoolProp library](#implement-an-interface-to-the-coolprop-library)
 - [Implement wrapped versions of Cantera classes that support units](#implement-wrapped-versions-of-cantera-classes-that-support-units)
+- [Develop tools to help users visualize and solve common input file errors](#develop-tools-to-help-users-visualize-and-solve-common-input-file-errors)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -54,7 +55,6 @@ C/C++/Matlab or Matlab/Python, depending on which option is pursued
 
 **Mentors**
 
-- [@bryanwweber][bww]
 - [@speth][speth]
 - [@decaluwe][scd]
 
@@ -230,10 +230,11 @@ Python
 
 **Idea**
 
-The bedrock of any thermo-kinetic calculation is the chemical mechanism upon which these calculations are performed.  Mechanism information is provided in the form of input files, which can be written from scratch by a user, adopted from various sources and repositories on the web, or via a hybrid of these two approaches.  Unfortunately, this 'ad-hoc' approach all to frequently can result in errors in the resulting mechanism files, leading to inaccurate or unexpected results, or sometimes syntax errors that prevent loading the mechanism at all.  To complicate matters, such mechanism errors can be difficult to diagnose, particularly for larger mechanisms.  
+The bedrock of any thermo-kinetic calculation is the chemical mechanism upon which these calculations are performed. Mechanism information is provided in the form of input files, which can be written from scratch by a user, adopted from various sources and repositories on the web, or via a hybrid of these two approaches. Unfortunately, this ad-hoc approach all to frequently can result in errors in the resulting mechanism files, leading to inaccurate or unexpected results, or sometimes syntax errors that prevent loading the mechanism at all. To complicate matters, such mechanism errors can be difficult to diagnose, particularly for larger mechanisms.  
 
-This project will develop tools to help users visualize and diagnose common mechanism file errors.  There is currently some "example code" in the form of a Jupyter notebook, and the first step would be to 'flesh out,' generalize, and add documentation to the ideas outlined there.  After completing this first task, other aspects of the project could include:
-* Updating mechanism converter files to catch common errors
+This project will develop tools to help users visualize and diagnose common mechanism file errors. There is currently some example code in the form of a [Jupyter notebook](https://github.com/Cantera/ncm-2017-materials/blob/master/mech_debug/thermo_debugging.ipynb), and the first step would be to flesh out, generalize, and add documentation to the ideas outlined there. After completing this first task, other aspects of the project could include:
+
+* Updating mechanism converter files to catch and correct common errors
 * Writing scripts in other Cantera languages (Matlab, Python)
 * Design a GUI-based application to give users advanced options in visualizing errors in very large mechanisms (there may be some overlap with [Fix up Mixmaster](#fix-up-mixmaster), here).
 
