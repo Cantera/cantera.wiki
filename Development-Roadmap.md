@@ -60,7 +60,7 @@ The purpose of this document is to outline the development priorities and ideas 
 ---
 
 # Python Interface - [Issues](https://github.com/Cantera/cantera/issues?q=is%3Aopen+is%3Aissue+label%3APython)
-* Provide enhanced integration with the IPython notebook (e.g. HTML representations of some types or phase reports, a progress indicator widgets for 1D flame integration, etc.)
+* Provide enhanced integration with the Jupyter notebook (e.g., HTML representations of some types or phase reports, a progress indicator widgets for 1D flame integration, etc.)
 
 ---
 
