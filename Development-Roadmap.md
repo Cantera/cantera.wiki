@@ -72,3 +72,4 @@ The purpose of this document is to outline the development priorities and ideas 
 * New YAML-based input file format to replace both CTI and XML formats. See [format sandbox](https://gist.github.com/speth/3131581) and [#423](https://github.com/Cantera/cantera/issues/423)
 * Make objects of various types serializable (as YAML)
 * Migrate legacy tests (in the `test_problems` directory) to the Google Test framework (in the `test` directory)
+* Include running the Jupyter Notebook [examples](https://github.com/cantera/cantera-jupyter) in the test suite on CI
