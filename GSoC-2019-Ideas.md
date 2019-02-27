@@ -25,6 +25,8 @@ Please feel free to propose your own project if you like. If you want to propose
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
+- [Re-implement the Matlab interface](#re-implement-the-matlab-interface)
+- [Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface](#implement-gpu-solver-for-reactor-simulations-using-sundials-31-interface)
 - [Implement GPU solver for 1D flame simulations](#implement-gpu-solver-for-1d-flame-simulations)
 - [Implement a steady-state solver for 0-D systems](#implement-a-steady-state-solver-for-0-d-systems)
 - [Fix up Mixmaster](#fix-up-mixmaster)
@@ -75,7 +77,7 @@ C++, CUDA/OpenCL
 - [@kyleniemeyer][ken]
 - [@speth][speth]
 
-## Implement GPU solver for 1D flame simulations
+### Implement GPU solver for 1D flame simulations
 
 #### Idea
 
@@ -94,7 +96,7 @@ C++, CUDA/OpenCL, Linear algebra/matrix computations
 - [@speth][speth]
 - [@kyleniemeyer][ken]
 
-## Implement a steady-state solver for 0-D systems
+### Implement a steady-state solver for 0-D systems
 
 #### Idea
 
@@ -113,7 +115,7 @@ C++
 - [@speth][speth]
 - [@bryanwweber][bww]
 
-## Fix up Mixmaster
+### Fix up Mixmaster
 
 #### Idea
 
@@ -131,7 +133,7 @@ Python
 
 - [@bryanwweber][bww]
 
-## Improve Jupyter notebook integration
+### Improve Jupyter notebook integration
 
 #### Idea
 
@@ -150,7 +152,7 @@ Python
 - [@bryanwweber][bww]
 - [@speth][speth]
 
-## Implement an interface to the CoolProp library
+### Implement an interface to the CoolProp library
 
 #### Idea
 
@@ -168,7 +170,7 @@ C++
 
 - [@speth][speth]
 
-## Implement wrapped versions of Cantera classes that support units
+### Implement wrapped versions of Cantera classes that support units
 
 #### Idea
 
@@ -186,7 +188,7 @@ Python
 
 - [@bryanwweber][bww]
 
-## Develop tools to help users visualize and solve common input file errors
+### Develop tools to help users visualize and solve common input file errors
 
 #### Idea
 
