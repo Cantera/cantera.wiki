@@ -59,7 +59,6 @@ C/C++/Matlab or Matlab/Python, depending on which option is pursued
 
 ##### Mentors
 
-- [@speth][speth]
 - [@decaluwe][scd]
 
 ### Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface
@@ -79,7 +78,6 @@ C++, CUDA/OpenCL
 #### Mentors
 
 - [@kyleniemeyer][ken]
-- [@speth][speth]
 
 ### Implement GPU solver for 1D flame simulations
 
@@ -97,7 +95,6 @@ C++, CUDA/OpenCL, Linear algebra/matrix computations
 
 #### Mentors
 
-- [@speth][speth]
 - [@kyleniemeyer][ken]
 
 ### Implement a steady-state solver for 0-D systems
@@ -116,7 +113,6 @@ C++
 
 #### Mentors
 
-- [@speth][speth]
 - [@bryanwweber][bww]
 
 ### Fix up Mixmaster
@@ -154,7 +150,6 @@ Python
 #### Mentors
 
 - [@bryanwweber][bww]
-- [@speth][speth]
 
 ### Implement an interface to the CoolProp library
 
@@ -172,7 +167,6 @@ C++
 
 #### Mentors
 
-- [@speth][speth]
 
 ### Implement wrapped versions of Cantera classes that support units
 
@@ -288,7 +282,6 @@ Python
 
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
 [bww]: https://github.com/bryanwweber
-[speth]: https://github.com/speth
 [ken]: https://github.com/kyleniemeyer
 [rwest]: https://github.com/rwest
 [scd]: https://github.com/decaluwe
