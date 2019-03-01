@@ -163,6 +163,7 @@ Medium
 C++
 
 #### Mentors
+ - [@decaluwe][scd]
 
 
 ### Implement wrapped versions of Cantera classes that support units
@@ -232,6 +233,37 @@ Python
 #### Mentors
 
 - [@bryanwweber][bww]
+
+### Improve website documentation of available ThermoPhase objects
+
+#### Idea
+
+Cantera makes available a range of thermodynamic phase models, which implement a given equation of state and method for calculating phase and species thermodynamic properties.  These are instantiated as `ThermoPhase` objects, within the Cantera C++ library.
+
+At present, very few of the available ThermoPhase classes are thoroughly documented.  This causes problems for users, who need to find the appropriate model to solve the problem of interest, as well as developers, who need to better understand the range of current thermodynamic capabilities, plus the level of development of each class, in order to guide future development efforts.
+
+The goal of this project would be to thoroughly document the `ThermoPhase` objects available in Cantera, in the the [Science][https://cantera.org/science/phases.html] page of our website.  The GSoC student should add the following for each thermodynamic phase model:
+
+- A physical description of the class: Theoretical basis for the class, underlying assumptions, etc.
+- Document the equations of state and property calculations for both phase and species properties.
+- Identify the implementation status of the Phase (complete, partial, or marginal) and how the class may be accessed, both in terms of input files (cti, xml, and/or YAML) and programming environment (C++, Python, and/or Matlab)
+- Document whether the class functionality is covered by any tests.
+- Provide links to any examples demonstrating the use of the class.
+
+This project will provide significant benefit to Cantera users, and also help determine priorities for Cantera developers.
+
+#### Difficulty
+
+Easy
+
+#### Required Knowledge
+
+Basic fundamentals of thermodynamics, LaTex equation editing.
+
+#### Mentors
+
+- [@decaluwe][scd]
+
 
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
 [bww]: https://github.com/bryanwweber
