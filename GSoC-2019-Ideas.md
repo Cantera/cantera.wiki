@@ -35,6 +35,7 @@ Please feel free to propose your own project if you like. If you want to propose
 - [Implement wrapped versions of Cantera classes that support units](#implement-wrapped-versions-of-cantera-classes-that-support-units)
 - [Develop tools to help users visualize and solve common input file errors](#develop-tools-to-help-users-visualize-and-solve-common-input-file-errors)
 - [Develop plugins to automate Cantera website building](#develop-plugins-to-automate-cantera-website-building)
+- [Improve website documentation of available ThermoPhase objects](#improve-website-documentation-of-available-thermophase-objects)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -242,7 +243,7 @@ Cantera makes available a range of thermodynamic phase models, which implement a
 
 At present, very few of the available ThermoPhase classes are thoroughly documented.  This causes problems for users, who need to find the appropriate model to solve the problem of interest, as well as developers, who need to better understand the range of current thermodynamic capabilities, plus the level of development of each class, in order to guide future development efforts.
 
-The goal of this project would be to thoroughly document the `ThermoPhase` objects available in Cantera, in the the [Science][https://cantera.org/science/phases.html] page of our website.  The GSoC student should add the following for each thermodynamic phase model:
+The goal of this project would be to thoroughly document the `ThermoPhase` objects available in Cantera, in the the [Science](https://cantera.org/science/phases.html) page of our website.  The GSoC student should add the following for each thermodynamic phase model:
 
 - A physical description of the class: Theoretical basis for the class, underlying assumptions, etc.
 - Document the equations of state and property calculations for both phase and species properties.
