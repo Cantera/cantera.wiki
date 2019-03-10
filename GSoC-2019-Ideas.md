@@ -36,6 +36,7 @@ Please feel free to propose your own project if you like. If you want to propose
 - [Develop tools to help users visualize and solve common input file errors](#develop-tools-to-help-users-visualize-and-solve-common-input-file-errors)
 - [Develop plugins to automate Cantera website building](#develop-plugins-to-automate-cantera-website-building)
 - [Improve website documentation of available ThermoPhase objects](#improve-website-documentation-of-available-thermophase-objects)
+- [Improve CI Infrastructure support for Cantera](#improve-ci-infrastructure-support-for-cantera)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -259,12 +260,40 @@ Easy
 
 #### Required Knowledge
 
-Basic fundamentals of thermodynamics, LaTex equation editing.
+Basic fundamentals of thermodynamics, LaTeX equation editing.
 
 #### Mentors
 
 - [@decaluwe][scd]
 
+### Improve CI Infrastructure support for Cantera
+
+#### Idea
+
+Cantera uses Travis CI and Appveyor as our primary CI providers connected to our repositories on GitHub. However, we have identified several sore spots with these services, namely:
+
+- Appveyor is limited to one build running at a time
+- Travis CI experiences random failures due to build timeouts/errors for dependencies installed using Homebrew
+- In some ways, these services duplicate our existing CI infrastructure provided via our BuildBot instance
+
+Aside from these issues, we have identified several additional capabilities that would improve our productivity:
+
+- Integrate build and running of our samples in the source repository as a regression test
+- Integrate running our Jupyter Notebook samples, maintained in a separate repository, as a regression test
+- More frequently run builds of our packaging infrastructure for conda, macOS, and Windows installer packages
+- Test the install scripts on platforms that our core contributors don't use as frequently (Linux distributions other than Ubuntu, primarily)
+
+This project will investigate, suggest, and implement improvements such as those listed above in our CI infrastructure.
+
+#### Difficulty
+
+Easy
+
+#### Required Knowledge
+
+Experience with CI services preferred, although not required
+
+#### Mentors
 
 [SUNDIALS]: https://computation.llnl.gov/projects/sundials
 [bww]: https://github.com/bryanwweber
