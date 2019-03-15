@@ -8,7 +8,7 @@ The page contains a list of ideas for students applying to Google Summer of Code
 
 - Sign up for the [mailing list][ml] and introduce yourself - your background, where you're attending university, your interests, hobbies, etc.
 - Read the documentation available at https://cantera.org to understand what Cantera is for and about and review our [Guide for Contributors](https://github.com/Cantera/cantera/blob/master/CONTRIBUTING.md)
-- Make sure you can build the most recent Git commit of Cantera, following the instructions on our [Compiling page](https://cantera.org/compiling/index.html). If you're having trouble, post on the [mailing list][ml]!
+- Make sure you can build the most recent Git commit of Cantera, following the instructions on our [Compiling page](https://cantera.org/install/compiling-install.html#sec-compiling). If you're having trouble, post on the [mailing list][ml]!
 - Once you find a project that interests you, reach out to the mentor listed below on the [mailing list][ml] and/or by email
 - When you start working on your application, keep in mind the guidelines for applications provided by NumFOCUS at https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md
 - YOU MUST submit your application to the [Summer of Code website](https://summerofcode.withgoogle.com/organizations/5447807656263680/) to be considered. We are NOT allowed to accept applicants unless they apply through Google.
