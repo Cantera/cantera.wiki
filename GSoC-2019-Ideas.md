@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD024 -->
+
 # Google Summer of Code 2019 Ideas List
 
 ## Introduction
@@ -46,7 +48,7 @@ Please feel free to propose your own project if you like. If you want to propose
 
 #### Idea
 
-We currently have a Matlab interface to the C++ core library, based on the "mex" extension interface, but it is difficult to maintain. We would like to look at ways of replacing this interface. Options under consideration include using the "loadlibrary" interface to more directly call Cantera's C wrapper functions, or by using Matlab to import/call the Python interface.
+We currently have a Matlab interface to the C++ core library, based on the `mex` extension interface, but it is difficult to maintain. We would like to look at ways of replacing this interface. Options under consideration include using the `loadlibrary` interface to more directly call Cantera's C wrapper functions, or by using Matlab to import/call the Python interface.
 
 #### Difficulty
 
@@ -118,11 +120,11 @@ C++
 
 #### Idea
 
-[Mixmaster](https://github.com/Cantera/mixmaster) is our (very simple) GUI to access a limited subset of Cantera's functionality. It would be useful if this GUI were... well, useful. At the moment, it may be broken (not sure, haven't tried it recently), it cannot be installed on user systems very easily (it is a Python package, but missing the installation infrastructure), it is more-or-less entirely undocumented, and it would be nice if it were extended with a bit more functionality
+[Mixmaster](https://github.com/Cantera/mixmaster) is our (very simple) GUI to access a limited subset of Cantera's functionality. It would be useful if this GUI were... well, useful. At the moment, it is broken, it cannot be installed on user systems very easily (it is a Python package, but missing the installation infrastructure), and it is almost entirely undocumented. People interested in this project should first get Mixmaster working on their own computers and document what it can do, then determine an appropriate GUI binding package to use. The project will consist of reimplementing existing functionality with the new bindings and preparing an installer that end-users can "double-click" to run Mixmaster, followed by adding additional functionality to be decided by the applicant in coordination with the mentors.
 
 #### Difficulty
 
-Easy
+Medium
 
 #### Required Knowledge
 
@@ -136,11 +138,11 @@ Python
 
 #### Idea
 
-There is room to provide more integration between Cantera and Jupyter notebooks to enhance the interactive user experience in this environment. This project could start with things like HTML representations of phase "reports", and extend to things like progress indicator widgets for reactor networks or 1D flame integration. Another possibility would be generating notebook examples with slider based UIs for running common calculations.
+There is room to provide more integration between Cantera and Jupyter notebooks to enhance the interactive user experience in this environment. This project could start with things like HTML representations of phase "reports" (produced by calling a `Solution` instance), and extend to things like progress indicator widgets for reactor networks or 1D flame integration. The last of these will require defining progress based on the distance from convergence, which could be related to the norm of the residuals compared to the solver tolerances and the distance from satisfying the refinement criteria. Another possibility would be generating notebook examples with slider based UIs for running common calculations. This could become a module in Cantera or an [IPython extension](https://ipython.readthedocs.io/en/stable/config/custommagics.html).
 
 #### Difficulty
 
-Easy
+Medium
 
 #### Required Knowledge
 
@@ -165,8 +167,8 @@ Medium
 C++
 
 #### Mentors
- - [@decaluwe][scd]
 
+- [@decaluwe][scd]
 
 ### Implement wrapped versions of Cantera classes that support units
 
@@ -216,7 +218,7 @@ Python or Matlab
 
 For each release of Cantera, we produce a detailed change log of all of the commits, issues resolved, and pull requests merged, along with some comments about each of these. We would like to post this information on our website, but we need to be able to automatically link the commit hashes, GitHub usernames, and GitHub issue/PR numbers back to GitHub (similar to the way that GitHub itself works). This portion of this project will be to write a plugin for the [Nikola](https://getnikola.com) static site generator that processes a properly formatted Markdown file and generates the appropriate HTML output. See also: https://github.com/Cantera/cantera-website/issues/38
 
-Currently, users can only search within the documentation, either the Sphinx-generated Python and Matlab documentation or the doxygen-generated C++ documentation. We would like users to be able to search the entire website, particularly as we move more content out of the documentation and into the rest of the site. Since the Cantera website is statically generated HTML, we need to rely on an external service to provide the search across all of our pages. This portion of this project will investigate the options available for full-text search on static HTML sites and implement the best choice by integrating with the [Nikola](https://getnikola.com) static site generator that we use. See also: https://github.com/Cantera/cantera-website/issues/34
+Currently, users can only search within the documentation, either the Sphinx-generated Python and Matlab documentation or the Doxygen-generated C++ documentation. We would like users to be able to search the entire website, particularly as we move more content out of the documentation and into the rest of the site. Since the Cantera website is statically generated HTML, we need to rely on an external service to provide the search across all of our pages. This portion of this project will investigate the options available for full-text search on static HTML sites and implement the best choice by integrating with the [Nikola](https://getnikola.com) static site generator that we use. See also: https://github.com/Cantera/cantera-website/issues/34
 
 On the Cantera website, [we provide](https://cantera.org/compiling/config-options.html) detailed documentation of all of the configuration options that can be specified when building Cantera from source. Currently, that page is manually generated by copy-pasting from the relevant lines in the main [`SConstruct`](https://github.com/Cantera/cantera/blob/master/SConstruct) file. This portion of this project would develop a plugin for the [Nikola](https://getnikola.com) static site generator to automatically create this file when the website is built. See also: https://github.com/Cantera/cantera-website/issues/26
 
