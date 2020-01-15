@@ -1,5 +1,3 @@
-# Deprecation of Phases in GRI-3.0-based Files
-
 Several phases in the new `gri30.yaml` and `gri30_highT.yaml` files are deprecated and will be removed after Cantera 2.5\. These include the `gri30_mix` and `gri30_multi` phases in both files. In addition, the default phase definition is gaining mixture-averaged transport properties. We anticipate that these changes will not cause any results from Cantera to change. If you have found a case where your results have changed, please post a message on the [Cantera Google Users' Group](https://groups.google.com/forum/#!forum/cantera-users).
 
 If you need to change the transport model of the input file that you're loading, the following methods are recommended replacements. Note that these examples use the `gri30.yaml` input file, but the same syntax can be used for any input file.
