@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD024 -->
 
-# Google Summer of Code 2019 Ideas List
+# Google Summer of Code 2020 Ideas List
 
 ## Introduction
 
