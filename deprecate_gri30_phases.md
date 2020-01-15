@@ -8,7 +8,7 @@ If you need to change the transport model of the input file that you're loading,
 
 The general syntax is:
 
-```python
+```text
 ct.Solution(input-file-name, phase-name, transport_model=desired-transport-model)
 ```
 
@@ -27,7 +27,7 @@ ct.Solution('gri30.yaml', transport_model='Multi')
 
 The general syntax is
 
-```matlab
+```text
 Solution(input-file-name, phase-name, transport-name);
 ```
 
@@ -46,7 +46,7 @@ Solution('gri30.yaml', 'gri30', 'Multi');
 
 The general syntax is
 
-```c++
+```text
 newSolution(input-file-name, phase-name, transport-name);
 ```
 
