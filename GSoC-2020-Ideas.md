@@ -29,7 +29,6 @@ Please feel free to propose your own project if you like. If you want to propose
 - [Re-implement the Matlab interface](#re-implement-the-matlab-interface)
 - [Implement GPU solver for reactor simulations using SUNDIALS 3.1 interface](#implement-gpu-solver-for-reactor-simulations-using-sundials-31-interface)
 - [Implement GPU solver for 1D flame simulations](#implement-gpu-solver-for-1d-flame-simulations)
-- [Implement a steady-state solver for 0-D systems](#implement-a-steady-state-solver-for-0-d-systems)
 - [Implement an interface to the CoolProp library](#implement-an-interface-to-the-coolprop-library)
 - [Implement wrapped versions of Cantera classes that support units](#implement-wrapped-versions-of-cantera-classes-that-support-units)
 - [Improve CI Infrastructure support for Cantera](#improve-ci-infrastructure-support-for-cantera)
@@ -91,24 +90,6 @@ C++, CUDA/OpenCL, Linear algebra/matrix computations
 #### Mentors
 
 - [@kyleniemeyer][ken]
-
-### Implement a steady-state solver for 0-D systems
-
-#### Idea
-
-Cantera can solve systems of equations representing physically zero-dimensional (i.e., time dependent-only) or one-dimensional (i.e., time + space) systems. The solution of the 1-D problems is done under the assumption of steady state, resulting in a differential-algebraic system of equations to solve. There is a solver implemented in Cantera as part of the 1-D code that solves these problems. 0-D systems can either be transient or steady state, represented by an ODE or algebraic equation respectively; at the moment, the only way to achieve solutions of the steady state problem is to integrate the transient problem until properties stop changing. We would like to modify or implement the existing steady-state 1-D solver for 0-D systems
-
-#### Difficulty
-
-Medium-Hard
-
-#### Required Knowledge
-
-C++
-
-#### Mentors
-
-- [@bryanwweber][bww]
 
 ### Implement an interface to the CoolProp library
 
