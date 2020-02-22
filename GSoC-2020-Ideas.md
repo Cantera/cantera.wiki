@@ -41,7 +41,7 @@ Please feel free to propose your own project if you like. If you want to propose
 
 #### Idea
 
-We currently have a Matlab interface to the C++ core library, based on the `mex` extension interface, but it is difficult to maintain. We would like to look at ways of replacing this interface. Options under consideration include using the `loadlibrary` interface to more directly call Cantera's C wrapper functions, or by using Matlab to import/call the Python interface.
+We currently have a Matlab interface to the C++ core library, based on the `mex` extension interface, but it is difficult to maintain. We would like to look at ways of replacing this interface. Options under consideration include using the `loadlibrary` interface to more directly call Cantera's C wrapper functions, or by using Matlab to import/call the Python interface, or by using the direct C++ support in MATLAB (added in R2019a, https://www.mathworks.com/help/releases/R2019a/matlab/call-cpp-library-functions.html).
 
 #### Difficulty
 
