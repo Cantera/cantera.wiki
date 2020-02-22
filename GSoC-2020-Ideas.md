@@ -45,7 +45,7 @@ We currently have a Matlab interface to the C++ core library, based on the `mex`
 
 #### Difficulty
 
-Medium
+Hard
 
 ##### Required Knowledge
 
@@ -113,7 +113,7 @@ C++
 
 #### Idea
 
-Nearly all calculations in Cantera are done in SI units (K, Pa, kg, kmol), and the units of quantities available to the user are also in SI units. Although this is the most useful general case, it would be helpful if users could input other units to Cantera functions and the conversion to SI is done internally before conducting calculations. This project would implement a wrapper around Cantera classes and/or functions to enable the use of alternative units transparently. See also: <https://github.com/Cantera/cantera/issues/202>
+Nearly all calculations in Cantera are done in SI units (K, Pa, kg, kmol), and the units of quantities available to the user are also in SI units. Although this is the most useful general case, it would be helpful if users could input other units to Cantera functions and the conversion to SI is done internally before conducting calculations. This project would implement a wrapper around Cantera classes and/or functions to enable the use of alternative units transparently. See also: <https://github.com/Cantera/enhancements/issues/3>
 
 #### Difficulty
 
@@ -155,6 +155,8 @@ Easy
 Experience with CI services preferred, although not required
 
 #### Mentors
+
+- [@bryanwweber][bww]
 
 [bww]: https://github.com/bryanwweber
 [ken]: https://github.com/kyleniemeyer
