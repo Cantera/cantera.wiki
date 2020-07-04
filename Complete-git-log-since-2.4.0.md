@@ -830,6 +830,7 @@
 ----
 
 <details><summary>List by Pull Request</summary><ul>
+<ul>
 <li><a href="https://github.com/Cantera/cantera/pull/883">#883</a>
 <ul>
 <li><a href="https://github.com/cantera/cantera/commit/047e74bd4893715ef65219e1bd286b4b9f1ee7c1"><code>047e74b</code></a> [2020-07-03T15:54:39Z] [CI] Remove separate step to build samples</li>
@@ -2087,261 +2088,69 @@
 <li>No Associated Pull Request
 <ul>
 <li><a href="https://github.com/cantera/cantera/commit/5ae37adbaf1f7caf8e82f2897cd68c7abf4524a6"><code>5ae37ad</code></a> [2020-04-05T17:17:39Z] Revert accidental change of Sundials submodule version</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/c149c4ed7399d43d4797929717399b2fe6b7e0b3"><code>c149c4e</code></a> [2019-10-14T14:02:27Z] [CI] Copy doc archive to cantera.org</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/c840142bff65d8e4262382b01931441edb1413e5"><code>c840142</code></a> [2019-06-27T22:28:10Z] Bump version to 2.5.0a3</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/360ac9b79eee89d245c4b487b6576a8d66c1a27a"><code>360ac9b</code></a> [2019-06-21T14:26:08Z] Copy editing for YAML docs</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/654e582bc0f10d7eeab28aea234338df6f6c46a3"><code>654e582</code></a> [2019-03-20T13:28:59Z] Add NumFOCUS donation link to README</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/d25637d0ea09e8c60c4eb262cc91e6de75ec772f"><code>d25637d</code></a> [2019-03-20T13:15:39Z] Update NumFOCUS donation link in docs sidebar</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/337f33baad986d7e25cf074aad3762e27de2b043"><code>337f33b</code></a> [2019-03-14T18:08:54Z] [CI] Use Travis Homebrew addon instead of manual brew commands</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/968dc24925b61f162f2998a5f28b57e10bfdcf02"><code>968dc24</code></a> [2019-03-14T17:59:53Z] [Python] Fix compatibility with Cython &lt; 0.27</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/5e226535de33a73dd59429eb54ef5d157d0afaa1"><code>5e22653</code></a> [2019-03-14T17:35:22Z] Fix regression in compatibility with Sundials 2.4.0</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/d6d91f4d98c5c7dbfe36e3318d307c768ad6415a"><code>d6d91f4</code></a> [2019-03-06T23:17:48Z] [Thermo] Fix updating state of PDSS_IonsFromNeutral objects</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/1f70f7751c25cc9ce7211ede1800f0c5d68eedec"><code>1f70f77</code></a> [2019-02-28T02:52:25Z] Move sofc.cti from examples to main data directory</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/ec7f779434d705ea5097abdc88a723e1dd4c96e8"><code>ec7f779</code></a> [2019-03-05T01:29:42Z] [Input] Include more significant digits for Redlich-Kwong coefficients</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/6c82b61c3d8b6738a8a9edb5c062fa3c50423d96"><code>6c82b61</code></a> [2019-02-26T23:21:41Z] [Kinetics] Always use temperature of “reacting” phase</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/5601ee906741a539b8316ad9dad0cc7dbf4d6d68"><code>5601ee9</code></a> [2019-02-26T19:33:32Z] [Python] Add ‘kinetics_species_name’ and ‘kinetics_species_names’</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/540777c32b57d99c61d0bf1e2cc825353be4846b"><code>540777c</code></a> [2019-02-25T05:00:43Z] [ck2cti] Fix handling of reaction units settings not on last line</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/0fdbe24aaf6d74f8a082782b32c9d6dd7488cd5e"><code>0fdbe24</code></a> [2019-02-23T22:31:37Z] Provide error message after failure to create large Sundials matrix</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/90d2ec41caf71cb3b0e9ed30f995317ac81bbf95"><code>90d2ec4</code></a> [2019-02-22T01:37:57Z] [Thermo] Eliminate redundant coefficient storage in ShomatePoly2</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/ce9a17dd926290c9496663f0aeb31afcd7bea5af"><code>ce9a17d</code></a> [2019-02-25T14:13:57Z] Bump version to 2.5.0a2</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/7691d7f9d39e4c6df543d35788fab0eebffbb0db"><code>7691d7f</code></a> [2019-02-22T14:17:20Z] Remove execute bits from test data files</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/b8367d6fe86dd389de32df85e090b1184538e2c7"><code>b8367d6</code></a> [2019-02-21T05:12:09Z] [Thermo] Eliminate redundant coefficient storage in NasaPoly2</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/50997a165119ccb997206e4738750621510bbd79"><code>50997a1</code></a> [2019-02-21T03:30:04Z] [Python] Fix documentation of Reaction.listFromCti</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/d04fd8cc39cb9982aafe7cac28b58174b5fd6a81"><code>d04fd8c</code></a> [2019-02-18T21:25:30Z] [ck2cti] Show name of species with undefined elements in error message</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/e3424d8ed49f5f7611bc94933109292d32b732ec"><code>e3424d8</code></a> [2019-02-04T23:17:39Z] [ck2cti] Fix over-zealous detection of section ‘end’ labels</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/33e198f7e527dee6a97869d6677d2da9b58247b1"><code>33e198f</code></a> [2019-02-04T22:53:27Z] [Thermo] Generalize check for missing Redlich-Kwong coefficients</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/f385f48190b826bf1ffdebb086a36665c0e9c925"><code>f385f48</code></a> [2019-02-04T19:55:07Z] [CI] Change Codecov to use Linux build instead of macOS</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/ebb93cb5a23591ca3badb186940e5b1a89e8a411"><code>ebb93cb</code></a> [2019-02-04T17:11:57Z] [Thermo] Fix setting of temperature-dependent Redlich-Kwong parameters</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/3ff5d87b815eb6c299745954947ff566e55066cc"><code>3ff5d87</code></a> [2019-01-31T03:09:06Z] [Doc] Fix descriptions and units of coverage dependency parameters</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/46b7cf180a9c10bf27330de804353c9ded792b7f"><code>46b7cf1</code></a> [2019-01-30T19:20:12Z] [SCons] Make dependency on copying Eigen headers explicit</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/dc09040274370149c6dafb05e126e875e0db6549"><code>dc09040</code></a> [2019-01-30T03:32:41Z] [Samples] Fix compilation of Blasius BVP sample with ‘scons samples’</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/1ec9ce2c01da81479952dcc12140634d9bd4d9ff"><code>1ec9ce2</code></a> [2019-01-30T03:17:20Z] [1D/samples] Fix C++ flame speed example</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/35be561d99c4ee8f544db4016849d94bf26b4df6"><code>35be561</code></a> [2019-01-29T20:30:17Z] [Matlab] Eliminate unnecessary copy-constructor-like option</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/9f5dfbdb1273c05d176c58ab62fe7dbb12d24a94"><code>9f5dfbd</code></a> [2019-01-15T17:53:29Z] Document units of Margules interaction parameters</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/d9b95b2efbe6c512f00f72fe2e0bf4fda76ba7e6"><code>d9b95b2</code></a> [2019-01-10T21:44:00Z] [Examples] Fix refinement check in ic_engine.py</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/05eaa0a5e4d0c73c5827f7f2c9bbd090d68e8c30"><code>05eaa0a</code></a> [2019-01-10T18:57:27Z] [Examples] Use CanteraError in ic_engine.py</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/b633544477facbb9f4390b380a2e7edefac79010"><code>b633544</code></a> [2019-01-09T16:40:21Z] [Python/1D] Retain user-specified products in counterflow premixed flame</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/27d9b6413a6b12a84947db72658c1785e8c1393f"><code>27d9b64</code></a> [2018-11-15T00:33:41Z] [CTML] Remove parsing of vestigial “allow_discontinuous_thermo” option</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/442433ad3738ecf17052811bd5751d77666b558b"><code>442433a</code></a> [2018-11-15T00:31:08Z] [Doc] Note that setting blas_lapack_libs does not make Eigen optional</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/9aa507a0988e9b12724f1c25ef23a67f4b04cd27"><code>9aa507a</code></a> [2018-02-05T23:52:22Z] [Kinetics] Make some member functions const</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/84535483f9ba768c72196fccf2e9ac2c1ee9d0dd"><code>8453548</code></a> [2018-01-22T23:42:01Z] Check for additional invalid string-to-double conversions</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/ded7c674e67704555834cd93d032f33ac992c717"><code>ded7c67</code></a> [2018-11-16T22:01:48Z] Fixing my name</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/b2acc43a813fd755a4b60bca87006dc7a72a74a0"><code>b2acc43</code></a> [2018-11-14T15:39:35Z] [ck2cti] Improve error messages for unparsable transport entries</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/4f4a2bd07162a67ca96dcc9f514dbab29beedcfe"><code>4f4a2bd</code></a> [2018-11-12T04:12:02Z] [ck2cti] Improve error messages for invalid reaction entries</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/c1d721dc94b4f5f8dedc47a4d8066bb24d761599"><code>c1d721d</code></a> [2018-11-12T03:33:50Z] [Python/Doc] Fix specified units of Boundary1D.mdot</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/600580ead4906339fee0bae6a80356ec5d3a4191"><code>600580e</code></a> [2018-10-18T03:43:20Z] [Samples] Install build scripts for Blasius BVP example</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/c26db356e3523c89878e8a6f5b5cd5d64dc32b73"><code>c26db35</code></a> [2018-10-18T03:29:13Z] [Samples] Remove unused methods of class BoundaryValueProblem</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/b9a5913af01cb316734f3742d111614fc0a957b1"><code>b9a5913</code></a> [2018-09-19T17:15:47Z] [Samples] Fix Blasius example to work after removal of Domain1D::resi…</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/22efbe25dc97c2e42960c7cf09335ca546ec8ef5"><code>22efbe2</code></a> [2018-10-18T03:13:46Z] [1D] rdt is automatically set appropriately during Jacobian evaluation</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/8c213da93226859e741ac108333f1b08c4db7b24"><code>8c213da</code></a> [2018-09-21T20:25:26Z] [1D] Fix grid refinement for classes not derived from StFlow</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/ca8700fdd406f148dd27bb238fc748f00ede69f4"><code>ca8700f</code></a> [2018-09-21T20:17:01Z] Expand ‘~’ as user homedir shortcut when adding data directories</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/4fe58661e11c2834b2785d1a32ba0aa7dcb39657"><code>4fe5866</code></a> [2018-09-21T19:51:29Z] Consider forward slash as directory separator when expanding homedir</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/c988f57e015cd2e5ff4f43c99edd59d482164546"><code>c988f57</code></a> [2018-09-19T22:58:18Z] [Transport] Remove unused constants from WaterTransport.h</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/1acb00bc9920a01da2fcbed21231fc9984581eab"><code>1acb00b</code></a> [2018-09-19T22:54:01Z] [Transport] Remove unused private members of WaterTransport</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/680af5895010483a490116fbc7d07e1257b9cf22"><code>680af58</code></a> [2018-11-07T21:18:59Z] [CI] Fix a problem with Homebrew on Travis</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/e0d35095970dbfef53b17c8bf3a8b376d2c49af6"><code>e0d3509</code></a> [2018-10-09T14:07:05Z] Update CONTRIBUTING.md</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/d7292b33459e64921074d75c92e0cd8faf37a31b"><code>d7292b3</code></a> [2018-10-01T00:57:11Z] [CI/Doc] Install sphinxcontrib-katex from the master branch on GitHub</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/d143e8e1f006298263382fa085826f3a8a278d86"><code>d143e8e</code></a> [2018-10-01T00:19:57Z] [Doc] Fix documentation header to match main site</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/7e56bbaafeee166917e67af0d6ade5310ce48409"><code>7e56bba</code></a> [2018-10-01T00:15:43Z] [SCons] Add documentation location to post-install message</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/ef40d4418d25afd52a3c4857b478ab469bfc013c"><code>ef40d44</code></a> [2018-08-28T19:21:03Z] [Doc] Fix some Doxygen warnings</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/b7f3ab561b3c6a44983cbc152165cee3cb274f4f"><code>b7f3ab5</code></a> [2018-08-28T17:07:26Z] Fix compiler warnings issued by Visual Studio 2015</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/fc7c85f8d1d340ad52cf2d6bf8bae359e2562e87"><code>fc7c85f</code></a> [2018-08-28T17:06:58Z] [clib] Fix some size_t related compiler warnings</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/719dbcc6502d252998fa315065de5005d927196f"><code>719dbcc</code></a> [2018-08-28T02:05:55Z] Fix warnings about Cabinet::s_storage</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/833d79aeb6d9fe034a075b61cf0fac63ef324df2"><code>833d79a</code></a> [2018-08-28T01:40:25Z] Fix compiler warning about declaration of BandMatrix::PivData</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/51263193dedf891a099390d773e0e7e0b86f7368"><code>5126319</code></a> [2018-08-28T20:45:08Z] Bump version to 2.5.0a1</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/e4362d37e7cf2d527a14c6202868b5ffd76f2436"><code>e4362d3</code></a> [2018-08-28T01:22:52Z] [Kinetics] Check for non-existent species in reaction orders</li>
-</ul></li>
-<li>No Associated Pull Request
-<ul>
 <li><a href="https://github.com/cantera/cantera/commit/c4e89ac5dadd28103b4a98eaaa7132f8a0a63100"><code>c4e89ac</code></a> [2018-08-28T00:26:19Z] [Doc] Fix another error in SRI reaction docstring</li>
 </ul></li>
 </ul>
