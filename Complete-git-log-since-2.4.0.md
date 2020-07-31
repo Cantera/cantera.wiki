@@ -1,5 +1,26 @@
 <details><summary>List by commit</summary>
 <ol type="1">
+<li><a href="https://github.com/cantera/cantera/commit/ba13c652b45e74acac1daa929f66a3b6b3f92a63"><code>ba13c65</code></a> [2020-07-15T15:48:43Z] [Python] Single-source the minimum Python version (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/6edb133c89ab3d209d99fd4d3b7b63a3dce4f8c0"><code>6edb133</code></a> [2020-07-15T15:47:18Z] [Cython] Enforce a minimum NumPy version (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/03bf863d5781fdc08e89e1ceeca6693147554f8d"><code>03bf863</code></a> [2020-07-07T21:25:06Z] [SCons] Synchronize minimum Python versions (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/13b79465a7d9db29d26e2b5007f54f551bad1bbb"><code>13b7946</code></a> [2020-07-07T20:34:51Z] [SCons] Check for minimum ruamel.yaml version (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/7c4bb2a57b41a9a0c13450ed4b23fa5564563548"><code>7c4bb2a</code></a> [2020-07-03T01:09:58Z] [CI] Install pandas on CI for testing (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/b94736d38c3c1b3532782b899deb56e8da439195"><code>b94736d</code></a> [2020-07-02T19:27:50Z] [Cython] Check for minimum version of ruamel.yaml (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/cfc962338817887faa8f90f9f9bb20ac78df27c6"><code>cfc9623</code></a> [2020-07-05T23:43:27Z] [examples] Fix deprecated maxiter keyword (PR <a href="https://github.com/Cantera/cantera/pull/876">#876</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/db139d328e0b5d457b9e9f6065d311b191e4e833"><code>db139d3</code></a> [2020-06-21T17:42:45Z] [samples] Add labels to plot in periodic_cstr.py (PR <a href="https://github.com/Cantera/cantera/pull/876">#876</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/631e6e4a3ef6f8ed9af7d76df53abc9d98ceb8a7"><code>631e6e4</code></a> [2020-06-21T16:58:21Z] [samples] Avoid shadowed SolutionArray entries (PR <a href="https://github.com/Cantera/cantera/pull/876">#876</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/3d653d962a98e94f04622c7d9ab1adfbc63840ef"><code>3d653d9</code></a> [2020-06-21T16:46:30Z] [samples] Use add_species_alias for labeling (PR <a href="https://github.com/Cantera/cantera/pull/876">#876</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/9b716c9b89bcac012e51ef42aabf92c7111093c9"><code>9b716c9</code></a> [2020-06-21T16:44:44Z] [samples] Use built-in heat_release_rate method (PR <a href="https://github.com/Cantera/cantera/pull/876">#876</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/cf1c0816e7d535a1fc385063aebb8b8e93a85233"><code>cf1c081</code></a> [2020-07-09T21:12:28Z] [Input] Improve handling of YAML null values (PR <a href="https://github.com/Cantera/cantera/pull/897">#897</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/773523a4e314e4ce4bfec379b438c5ca55cebf5c"><code>773523a</code></a> [2020-07-09T22:22:37Z] [Equil] Remove incorrect RedlichKwongMFTP::setToEquilState (PR <a href="https://github.com/Cantera/cantera/pull/898">#898</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/bc6d69680051c0eaef40bc9e398444f439ae1aea"><code>bc6d696</code></a> [2020-07-09T22:00:33Z] [Equil] Fix use of element potential method with IdealSolidSolnPhase (PR <a href="https://github.com/Cantera/cantera/pull/898">#898</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/f5f12caa8ef0939b51a8c022dc1fcfe46fcab40d"><code>f5f12ca</code></a> [2020-07-09T21:23:01Z] Fix documentation of ThermoPhase::setToEquilState (PR <a href="https://github.com/Cantera/cantera/pull/898">#898</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/07dac7be8244ab6bea23a48096f891bdea45f3ab"><code>07dac7b</code></a> [2020-07-04T20:07:10Z] [Test] Update output files for C++ flamespeed sample (PR <a href="https://github.com/Cantera/cantera/pull/851">#851</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/9832c883bc5212133bf671fa99e5a0bdc47be651"><code>9832c88</code></a> [2020-07-02T23:46:27Z] [Test] Tighten integration tolerances to get repeatable test results (PR <a href="https://github.com/Cantera/cantera/pull/851">#851</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2e0bcdd0e171995d8474d1adc3dbe0068ca60abd"><code>2e0bcdd</code></a> [2020-06-15T07:24:11Z] Simplify computation of equivalence ratio and mixture fraction (PR <a href="https://github.com/Cantera/cantera/pull/851">#851</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/6f009183f8bd323dc803e20068ddab06eae7675b"><code>6f00918</code></a> [2020-06-15T06:53:07Z] MixtureFraction/EquilvalenceRatio: add basis paramter and element option (PR <a href="https://github.com/Cantera/cantera/pull/851">#851</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/27c2c8f7e738c1bd663186ee976a9d867b7ebb0e"><code>27c2c8f</code></a> [2020-05-09T15:13:39Z] Add python example for get/set equivalence ratio (PR <a href="https://github.com/Cantera/cantera/pull/851">#851</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/c37937ea0358f8fbeca3ff5ef2723c3ab15a507d"><code>c37937e</code></a> [2020-05-09T15:12:50Z] Add get/set equivalenceRatio/mixtureFraction functions (PR <a href="https://github.com/Cantera/cantera/pull/851">#851</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/047e74bd4893715ef65219e1bd286b4b9f1ee7c1"><code>047e74b</code></a> [2020-07-03T15:54:39Z] [CI] Remove separate step to build samples (PR <a href="https://github.com/Cantera/cantera/pull/883">#883</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/51073c09b22adfd48b76cb4fe32424a654996ada"><code>51073c0</code></a> [2020-06-29T01:21:03Z] [Test] Improve formatting of values in regression test error messages (PR <a href="https://github.com/Cantera/cantera/pull/883">#883</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/37d595dab10392f9c814f3b708b8ef0f8e61057e"><code>37d595d</code></a> [2020-06-27T20:35:49Z] Fix erroneous deprecation warnings caused by including onedim.h (PR <a href="https://github.com/Cantera/cantera/pull/883">#883</a>)</li>
@@ -831,6 +852,42 @@
 
 <details><summary>List by Pull Request</summary><ul>
 <ul>
+<li><a href="https://github.com/Cantera/cantera/pull/891">#891</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/ba13c652b45e74acac1daa929f66a3b6b3f92a63"><code>ba13c65</code></a> [2020-07-15T15:48:43Z] [Python] Single-source the minimum Python version</li>
+<li><a href="https://github.com/cantera/cantera/commit/6edb133c89ab3d209d99fd4d3b7b63a3dce4f8c0"><code>6edb133</code></a> [2020-07-15T15:47:18Z] [Cython] Enforce a minimum NumPy version</li>
+<li><a href="https://github.com/cantera/cantera/commit/03bf863d5781fdc08e89e1ceeca6693147554f8d"><code>03bf863</code></a> [2020-07-07T21:25:06Z] [SCons] Synchronize minimum Python versions</li>
+<li><a href="https://github.com/cantera/cantera/commit/13b79465a7d9db29d26e2b5007f54f551bad1bbb"><code>13b7946</code></a> [2020-07-07T20:34:51Z] [SCons] Check for minimum ruamel.yaml version</li>
+<li><a href="https://github.com/cantera/cantera/commit/7c4bb2a57b41a9a0c13450ed4b23fa5564563548"><code>7c4bb2a</code></a> [2020-07-03T01:09:58Z] [CI] Install pandas on CI for testing</li>
+<li><a href="https://github.com/cantera/cantera/commit/b94736d38c3c1b3532782b899deb56e8da439195"><code>b94736d</code></a> [2020-07-02T19:27:50Z] [Cython] Check for minimum version of ruamel.yaml</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/876">#876</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/cfc962338817887faa8f90f9f9bb20ac78df27c6"><code>cfc9623</code></a> [2020-07-05T23:43:27Z] [examples] Fix deprecated maxiter keyword</li>
+<li><a href="https://github.com/cantera/cantera/commit/db139d328e0b5d457b9e9f6065d311b191e4e833"><code>db139d3</code></a> [2020-06-21T17:42:45Z] [samples] Add labels to plot in periodic_cstr.py</li>
+<li><a href="https://github.com/cantera/cantera/commit/631e6e4a3ef6f8ed9af7d76df53abc9d98ceb8a7"><code>631e6e4</code></a> [2020-06-21T16:58:21Z] [samples] Avoid shadowed SolutionArray entries</li>
+<li><a href="https://github.com/cantera/cantera/commit/3d653d962a98e94f04622c7d9ab1adfbc63840ef"><code>3d653d9</code></a> [2020-06-21T16:46:30Z] [samples] Use add_species_alias for labeling</li>
+<li><a href="https://github.com/cantera/cantera/commit/9b716c9b89bcac012e51ef42aabf92c7111093c9"><code>9b716c9</code></a> [2020-06-21T16:44:44Z] [samples] Use built-in heat_release_rate method</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/897">#897</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/cf1c0816e7d535a1fc385063aebb8b8e93a85233"><code>cf1c081</code></a> [2020-07-09T21:12:28Z] [Input] Improve handling of YAML null values</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/898">#898</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/773523a4e314e4ce4bfec379b438c5ca55cebf5c"><code>773523a</code></a> [2020-07-09T22:22:37Z] [Equil] Remove incorrect RedlichKwongMFTP::setToEquilState</li>
+<li><a href="https://github.com/cantera/cantera/commit/bc6d69680051c0eaef40bc9e398444f439ae1aea"><code>bc6d696</code></a> [2020-07-09T22:00:33Z] [Equil] Fix use of element potential method with IdealSolidSolnPhase</li>
+<li><a href="https://github.com/cantera/cantera/commit/f5f12caa8ef0939b51a8c022dc1fcfe46fcab40d"><code>f5f12ca</code></a> [2020-07-09T21:23:01Z] Fix documentation of ThermoPhase::setToEquilState</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/851">#851</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/07dac7be8244ab6bea23a48096f891bdea45f3ab"><code>07dac7b</code></a> [2020-07-04T20:07:10Z] [Test] Update output files for C++ flamespeed sample</li>
+<li><a href="https://github.com/cantera/cantera/commit/9832c883bc5212133bf671fa99e5a0bdc47be651"><code>9832c88</code></a> [2020-07-02T23:46:27Z] [Test] Tighten integration tolerances to get repeatable test results</li>
+<li><a href="https://github.com/cantera/cantera/commit/2e0bcdd0e171995d8474d1adc3dbe0068ca60abd"><code>2e0bcdd</code></a> [2020-06-15T07:24:11Z] Simplify computation of equivalence ratio and mixture fraction</li>
+<li><a href="https://github.com/cantera/cantera/commit/6f009183f8bd323dc803e20068ddab06eae7675b"><code>6f00918</code></a> [2020-06-15T06:53:07Z] MixtureFraction/EquilvalenceRatio: add basis paramter and element option</li>
+<li><a href="https://github.com/cantera/cantera/commit/27c2c8f7e738c1bd663186ee976a9d867b7ebb0e"><code>27c2c8f</code></a> [2020-05-09T15:13:39Z] Add python example for get/set equivalence ratio</li>
+<li><a href="https://github.com/cantera/cantera/commit/c37937ea0358f8fbeca3ff5ef2723c3ab15a507d"><code>c37937e</code></a> [2020-05-09T15:12:50Z] Add get/set equivalenceRatio/mixtureFraction functions</li>
+</ul></li>
 <li><a href="https://github.com/Cantera/cantera/pull/883">#883</a>
 <ul>
 <li><a href="https://github.com/cantera/cantera/commit/047e74bd4893715ef65219e1bd286b4b9f1ee7c1"><code>047e74b</code></a> [2020-07-03T15:54:39Z] [CI] Remove separate step to build samples</li>
