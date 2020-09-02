@@ -1,5 +1,56 @@
 <details><summary>List by commit</summary>
 <ol type="1">
+<li><a href="https://github.com/cantera/cantera/commit/95387d31d90e1259d222f3818fdaf3cef1b03c46"><code>95387d3</code></a> [2020-09-01T20:26:34Z] [CI] Workaround for setuptools and ruamel.yaml.clib incompatibility (PR <a href="https://github.com/Cantera/cantera/pull/925">#925</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/100711f6e73499fff5339e6559d2f12171d9725c"><code>100711f</code></a> [2020-09-01T20:09:23Z] Bump version to 2.5.0b1 (PR <a href="https://github.com/Cantera/cantera/pull/925">#925</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/3f455e121f7c3692d8625150d0de8f9367a46e15"><code>3f455e1</code></a> [2020-08-22T00:07:05Z] [SolutionArray] Disallow empty extra columns (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/b05dddd5d716fc8910d24f5f5f5bd03e282810c8"><code>b05dddd</code></a> [2020-07-15T13:53:49Z] [CI] Bump Python 2 builder to Ubuntu 18.04 (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/920282f79692b69ab9758c7eb2ee30272a28ce8e"><code>920282f</code></a> [2020-07-06T17:58:33Z] [Thermo] Remove unused variables in SolutionArray (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/c8ca8a8bc43735f4bd32082af4a2ebd9a1c0e5ca"><code>c8ca8a8</code></a> [2020-07-06T17:58:18Z] [Thermo] Clarify extra items from iterables (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/bc964888efa588305ccad3b6aac6ba0c3b2e989c"><code>bc96488</code></a> [2020-07-06T17:55:57Z] [Thermo] Fix ValueError if single value is passed (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/d4da6ca48512f2aacea2099c1fcded433e40326c"><code>d4da6ca</code></a> [2020-07-06T17:49:36Z] [Test] Rename assigning to slice test (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/f8f360b61e6c808254f07a416657d45e827a1adf"><code>f8f360b</code></a> [2020-07-06T17:30:45Z] [Thermo] Append to SolutionArray all at once (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/ce1551d17d74153bed9e3cd6fdead968e8c680b9"><code>ce1551d</code></a> [2020-07-06T17:27:02Z] [Thermo] All extra kwargs must be in append (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/8367f16b47f0c0f22f2fb61b1117629476949cd1"><code>8367f16</code></a> [2020-07-06T17:23:36Z] [Thermo] Format of KeyErrors in SolutionArray (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/c5e8c60f6ca385d5fa429fea31bd629e28ad2270"><code>c5e8c60</code></a> [2020-07-03T19:02:11Z] Add sin-ha to AUTHORS (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/d56a17afbe22ac74b09fee5694fe880a7ac24f0f"><code>d56a17a</code></a> [2020-07-03T18:46:23Z] Fix append method for SolutionArray (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/d941d7c0321e14701057de60343137c53b3c82e7"><code>d941d7c</code></a> [2020-07-02T17:20:17Z] Minor formatting updates to SolutionArray (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/142bca6f7ad3856446abdcd297b52e72e30c0aa0"><code>142bca6</code></a> [2020-07-02T12:19:22Z] Remove redundant Numpy conversion (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/c59045ecc4a456909b9424a06454a0289fe012fa"><code>c59045e</code></a> [2020-07-02T12:07:44Z] Include initialisation of extra columns with any iterable (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/7f4c0437a8106f185fe4868bf3b5e5bf22c56334"><code>7f4c043</code></a> [2020-07-02T12:07:13Z] Fixes indexing in SolutionArray (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/413bde9b4ae1514a758f423b2bf95c485ae5ebb1"><code>413bde9</code></a> [2020-07-01T23:59:07Z] [ck2yaml] Add link to Chemkin syntax for inupt errors (PR <a href="https://github.com/Cantera/cantera/pull/857">#857</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/dbddcab66b5def2fc7e2af3a9546c1e3b8b33f51"><code>dbddcab</code></a> [2020-06-03T14:13:54Z] Move element check out of else (PR <a href="https://github.com/Cantera/cantera/pull/857">#857</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/91081363d2a5b77397be34690b62e730acf83c35"><code>9108136</code></a> [2020-06-03T01:22:25Z] [ck2yaml] Improve error when elements are too big (PR <a href="https://github.com/Cantera/cantera/pull/857">#857</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/54d1fd7c1a3b0ae48251ed0124ac88b2c2f26b13"><code>54d1fd7</code></a> [2020-08-28T22:27:05Z] [unittests] Remove obsolete data files (PR <a href="https://github.com/Cantera/cantera/pull/923">#923</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/329aa3fb606f2c89627a3993f398ccb56c6cf42c"><code>329aa3f</code></a> [2020-08-26T14:35:53Z] [Cython] Add pure-Python import of ‘interrupts’ (PR <a href="https://github.com/Cantera/cantera/pull/918">#918</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/517c19d917d4bb56054952a4faa414ce8cb3551b"><code>517c19d</code></a> [2020-08-07T02:17:26Z] [unittests] Simplify tests for DeprecationWarnings (PR <a href="https://github.com/Cantera/cantera/pull/908">#908</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/68f58802c1842f8d0baa07e6e57635f9c19d03de"><code>68f5880</code></a> [2020-08-07T02:28:13Z] [unittests] Enforce usage of assertArrayNear (PR <a href="https://github.com/Cantera/cantera/pull/908">#908</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/a2b280f4a1db9ed8e9282d70b9a2c3309e4fc3d9"><code>a2b280f</code></a> [2020-08-07T02:04:53Z] [unittests] Enforce usage of assertEqual (PR <a href="https://github.com/Cantera/cantera/pull/908">#908</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/66f7af142aa2fc0d129aab0983d3f3aa04343340"><code>66f7af1</code></a> [2020-07-29T00:33:04Z] [CI] Run the Python examples using Bash (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/69571178981d6326a11fe3f5aeb50e15f41c3724"><code>6957117</code></a> [2020-08-10T18:00:23Z] [1D] Fix export of _other columns for IonFlow based classes (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/d50bc35662a3a4b32a5e703d9837aa6353e95b44"><code>d50bc35</code></a> [2020-08-10T13:02:27Z] [examples] Apply band-aid fix to ion_burner_flame.py (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/031cfa5ae1eb65ea3126b98205dbd0594757b8d6"><code>031cfa5</code></a> [2020-08-10T12:59:23Z] [unittests] Fix ch4_ion.yaml (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/ca78d785ba68a345715b482da6b9f5372f8e083c"><code>ca78d78</code></a> [2020-08-02T11:52:40Z] [Examples] Fix FutureWarning in diamond_cvd.py (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/7c52d4abbd5edf0f4d7306a064b5e0a5973ed23b"><code>7c52d4a</code></a> [2020-08-02T02:28:16Z] [Examples] Properly close multiprocessing.Pool (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/74c8157bc1fdfbdb9caf5adcdeb29de2fd74273d"><code>74c8157</code></a> [2020-08-02T02:19:47Z] [ReactionPath] Fix IO warning about unclosed file (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/c7b659ac6c338ec78c35798b53049a73b2720284"><code>c7b659a</code></a> [2020-08-02T02:16:50Z] [Fortran] Add extra_inc_dirs to compile Fortran sample (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/6f57355bb129271a997ed601c892a80c79f3bc38"><code>6f57355</code></a> [2020-08-02T01:06:35Z] [Examples] Fix UserWarning in ic_engine.py (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/11ba46c8a4dc9ad7aad55ccb52a24f9ff3aecc79"><code>11ba46c</code></a> [2020-08-02T00:49:42Z] [Examples] Fix sofc.py divide-by-zero warning (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/589844753b3678b0648c47e1a9f0235b6ede44dc"><code>5898447</code></a> [2020-08-01T01:52:53Z] [1D] Add coverage_enabled getter (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/e4c54bae72779531e69ef8183bac0a6f35094541"><code>e4c54ba</code></a> [2020-07-30T18:08:48Z] [Reactor/1D] Fix gas phase production on surfaces (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/5d081921f593118e419504142111e89ab5a8c425"><code>5d08192</code></a> [2020-07-29T00:24:54Z] [Examples] Replace argon.yaml with air.yaml (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/b287182aa9703b2a3c85500bf7d34b1d66f17ad1"><code>b287182</code></a> [2020-07-29T00:24:17Z] [Example] Specify data file path in flame_fixed_T (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/1a55c737e13491806807cd53ae4442048f4b26ff"><code>1a55c73</code></a> [2020-07-28T23:48:52Z] Fix boundary emissivities deprecation warning (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/da6511209c88ddb386935d6f7fd82351ecd8e6a7"><code>da65112</code></a> [2020-07-28T23:48:12Z] Typo fixes (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/f13bbb9c82921b48227a6340ceaa7bf16720d799"><code>f13bbb9</code></a> [2020-07-27T14:05:12Z] Fix infinite loop in diffusion_flame_extinction.py (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/dc1513663c50e7c4c734fbe2e91c1edd76bc59e9"><code>dc15136</code></a> [2020-07-23T21:29:50Z] [Cython/Examples] Fix extract_submechanism example (PR <a href="https://github.com/Cantera/cantera/pull/905">#905</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/a9a3a4af85356266f09d70b98777ed04d1ad9695"><code>a9a3a4a</code></a> [2020-07-04T17:43:22Z] [scons] Fix formatting / update Python example folders (PR <a href="https://github.com/Cantera/cantera/pull/899">#899</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2c425aaf3061ec4aaafa61fd6101eed33f71d2c5"><code>2c425aa</code></a> [2020-07-10T13:43:35Z] [test_data] Fix formatting / typo (PR <a href="https://github.com/Cantera/cantera/pull/899">#899</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/11f4243376dc7fc5648c7d1d68e65949786de809"><code>11f4243</code></a> [2020-06-27T03:39:29Z] [Input] Ensure YAML strings are preserved (PR <a href="https://github.com/Cantera/cantera/pull/899">#899</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/29f6b94ed3ba490fba1b74e6c6e0cd328a02c917"><code>29f6b94</code></a> [2020-08-06T23:06:14Z] [thermo] Add comment for maximum length of strings in SolutionArray (PR <a href="https://github.com/Cantera/cantera/pull/900">#900</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/371a4209f1ee7886d6e49f6526f4636778c1a016"><code>371a420</code></a> [2020-08-04T15:08:46Z] [thermo] Streamline I/O support of string columns (PR <a href="https://github.com/Cantera/cantera/pull/900">#900</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2b04d4fde1678953e1ca375f48fbaca61dcb21b5"><code>2b04d4f</code></a> [2020-07-10T21:39:16Z] [thermo] Enable phase_of_matter output for SolutionArray (PR <a href="https://github.com/Cantera/cantera/pull/900">#900</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2e3e6f91d2c5a8c0efd46ebff64f67c559697a66"><code>2e3e6f9</code></a> [2020-07-10T21:06:52Z] [thermo] Enable export/import of str columns to/from HDF files (PR <a href="https://github.com/Cantera/cantera/pull/900">#900</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/1e65d6c043d2b8f66150db4c5d14e923e0adfea3"><code>1e65d6c</code></a> [2020-07-10T19:46:32Z] [thermo] Enable import of previously exported str column from CSV files (PR <a href="https://github.com/Cantera/cantera/pull/900">#900</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/ba13c652b45e74acac1daa929f66a3b6b3f92a63"><code>ba13c65</code></a> [2020-07-15T15:48:43Z] [Python] Single-source the minimum Python version (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/6edb133c89ab3d209d99fd4d3b7b63a3dce4f8c0"><code>6edb133</code></a> [2020-07-15T15:47:18Z] [Cython] Enforce a minimum NumPy version (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/03bf863d5781fdc08e89e1ceeca6693147554f8d"><code>03bf863</code></a> [2020-07-07T21:25:06Z] [SCons] Synchronize minimum Python versions (PR <a href="https://github.com/Cantera/cantera/pull/891">#891</a>)</li>
@@ -852,6 +903,84 @@
 
 <details><summary>List by Pull Request</summary><ul>
 <ul>
+<li><a href="https://github.com/Cantera/cantera/pull/925">#925</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/95387d31d90e1259d222f3818fdaf3cef1b03c46"><code>95387d3</code></a> [2020-09-01T20:26:34Z] [CI] Workaround for setuptools and ruamel.yaml.clib incompatibility</li>
+<li><a href="https://github.com/cantera/cantera/commit/100711f6e73499fff5339e6559d2f12171d9725c"><code>100711f</code></a> [2020-09-01T20:09:23Z] Bump version to 2.5.0b1</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/838">#838</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/3f455e121f7c3692d8625150d0de8f9367a46e15"><code>3f455e1</code></a> [2020-08-22T00:07:05Z] [SolutionArray] Disallow empty extra columns</li>
+<li><a href="https://github.com/cantera/cantera/commit/b05dddd5d716fc8910d24f5f5f5bd03e282810c8"><code>b05dddd</code></a> [2020-07-15T13:53:49Z] [CI] Bump Python 2 builder to Ubuntu 18.04</li>
+<li><a href="https://github.com/cantera/cantera/commit/920282f79692b69ab9758c7eb2ee30272a28ce8e"><code>920282f</code></a> [2020-07-06T17:58:33Z] [Thermo] Remove unused variables in SolutionArray</li>
+<li><a href="https://github.com/cantera/cantera/commit/c8ca8a8bc43735f4bd32082af4a2ebd9a1c0e5ca"><code>c8ca8a8</code></a> [2020-07-06T17:58:18Z] [Thermo] Clarify extra items from iterables</li>
+<li><a href="https://github.com/cantera/cantera/commit/bc964888efa588305ccad3b6aac6ba0c3b2e989c"><code>bc96488</code></a> [2020-07-06T17:55:57Z] [Thermo] Fix ValueError if single value is passed</li>
+<li><a href="https://github.com/cantera/cantera/commit/d4da6ca48512f2aacea2099c1fcded433e40326c"><code>d4da6ca</code></a> [2020-07-06T17:49:36Z] [Test] Rename assigning to slice test</li>
+<li><a href="https://github.com/cantera/cantera/commit/f8f360b61e6c808254f07a416657d45e827a1adf"><code>f8f360b</code></a> [2020-07-06T17:30:45Z] [Thermo] Append to SolutionArray all at once</li>
+<li><a href="https://github.com/cantera/cantera/commit/ce1551d17d74153bed9e3cd6fdead968e8c680b9"><code>ce1551d</code></a> [2020-07-06T17:27:02Z] [Thermo] All extra kwargs must be in append</li>
+<li><a href="https://github.com/cantera/cantera/commit/8367f16b47f0c0f22f2fb61b1117629476949cd1"><code>8367f16</code></a> [2020-07-06T17:23:36Z] [Thermo] Format of KeyErrors in SolutionArray</li>
+<li><a href="https://github.com/cantera/cantera/commit/c5e8c60f6ca385d5fa429fea31bd629e28ad2270"><code>c5e8c60</code></a> [2020-07-03T19:02:11Z] Add sin-ha to AUTHORS</li>
+<li><a href="https://github.com/cantera/cantera/commit/d56a17afbe22ac74b09fee5694fe880a7ac24f0f"><code>d56a17a</code></a> [2020-07-03T18:46:23Z] Fix append method for SolutionArray</li>
+<li><a href="https://github.com/cantera/cantera/commit/d941d7c0321e14701057de60343137c53b3c82e7"><code>d941d7c</code></a> [2020-07-02T17:20:17Z] Minor formatting updates to SolutionArray</li>
+<li><a href="https://github.com/cantera/cantera/commit/142bca6f7ad3856446abdcd297b52e72e30c0aa0"><code>142bca6</code></a> [2020-07-02T12:19:22Z] Remove redundant Numpy conversion</li>
+<li><a href="https://github.com/cantera/cantera/commit/c59045ecc4a456909b9424a06454a0289fe012fa"><code>c59045e</code></a> [2020-07-02T12:07:44Z] Include initialisation of extra columns with any iterable</li>
+<li><a href="https://github.com/cantera/cantera/commit/7f4c0437a8106f185fe4868bf3b5e5bf22c56334"><code>7f4c043</code></a> [2020-07-02T12:07:13Z] Fixes indexing in SolutionArray</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/857">#857</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/413bde9b4ae1514a758f423b2bf95c485ae5ebb1"><code>413bde9</code></a> [2020-07-01T23:59:07Z] [ck2yaml] Add link to Chemkin syntax for inupt errors</li>
+<li><a href="https://github.com/cantera/cantera/commit/dbddcab66b5def2fc7e2af3a9546c1e3b8b33f51"><code>dbddcab</code></a> [2020-06-03T14:13:54Z] Move element check out of else</li>
+<li><a href="https://github.com/cantera/cantera/commit/91081363d2a5b77397be34690b62e730acf83c35"><code>9108136</code></a> [2020-06-03T01:22:25Z] [ck2yaml] Improve error when elements are too big</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/923">#923</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/54d1fd7c1a3b0ae48251ed0124ac88b2c2f26b13"><code>54d1fd7</code></a> [2020-08-28T22:27:05Z] [unittests] Remove obsolete data files</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/918">#918</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/329aa3fb606f2c89627a3993f398ccb56c6cf42c"><code>329aa3f</code></a> [2020-08-26T14:35:53Z] [Cython] Add pure-Python import of ‘interrupts’</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/908">#908</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/517c19d917d4bb56054952a4faa414ce8cb3551b"><code>517c19d</code></a> [2020-08-07T02:17:26Z] [unittests] Simplify tests for DeprecationWarnings</li>
+<li><a href="https://github.com/cantera/cantera/commit/68f58802c1842f8d0baa07e6e57635f9c19d03de"><code>68f5880</code></a> [2020-08-07T02:28:13Z] [unittests] Enforce usage of assertArrayNear</li>
+<li><a href="https://github.com/cantera/cantera/commit/a2b280f4a1db9ed8e9282d70b9a2c3309e4fc3d9"><code>a2b280f</code></a> [2020-08-07T02:04:53Z] [unittests] Enforce usage of assertEqual</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/905">#905</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/66f7af142aa2fc0d129aab0983d3f3aa04343340"><code>66f7af1</code></a> [2020-07-29T00:33:04Z] [CI] Run the Python examples using Bash</li>
+<li><a href="https://github.com/cantera/cantera/commit/69571178981d6326a11fe3f5aeb50e15f41c3724"><code>6957117</code></a> [2020-08-10T18:00:23Z] [1D] Fix export of _other columns for IonFlow based classes</li>
+<li><a href="https://github.com/cantera/cantera/commit/d50bc35662a3a4b32a5e703d9837aa6353e95b44"><code>d50bc35</code></a> [2020-08-10T13:02:27Z] [examples] Apply band-aid fix to ion_burner_flame.py</li>
+<li><a href="https://github.com/cantera/cantera/commit/031cfa5ae1eb65ea3126b98205dbd0594757b8d6"><code>031cfa5</code></a> [2020-08-10T12:59:23Z] [unittests] Fix ch4_ion.yaml</li>
+<li><a href="https://github.com/cantera/cantera/commit/ca78d785ba68a345715b482da6b9f5372f8e083c"><code>ca78d78</code></a> [2020-08-02T11:52:40Z] [Examples] Fix FutureWarning in diamond_cvd.py</li>
+<li><a href="https://github.com/cantera/cantera/commit/7c52d4abbd5edf0f4d7306a064b5e0a5973ed23b"><code>7c52d4a</code></a> [2020-08-02T02:28:16Z] [Examples] Properly close multiprocessing.Pool</li>
+<li><a href="https://github.com/cantera/cantera/commit/74c8157bc1fdfbdb9caf5adcdeb29de2fd74273d"><code>74c8157</code></a> [2020-08-02T02:19:47Z] [ReactionPath] Fix IO warning about unclosed file</li>
+<li><a href="https://github.com/cantera/cantera/commit/c7b659ac6c338ec78c35798b53049a73b2720284"><code>c7b659a</code></a> [2020-08-02T02:16:50Z] [Fortran] Add extra_inc_dirs to compile Fortran sample</li>
+<li><a href="https://github.com/cantera/cantera/commit/6f57355bb129271a997ed601c892a80c79f3bc38"><code>6f57355</code></a> [2020-08-02T01:06:35Z] [Examples] Fix UserWarning in ic_engine.py</li>
+<li><a href="https://github.com/cantera/cantera/commit/11ba46c8a4dc9ad7aad55ccb52a24f9ff3aecc79"><code>11ba46c</code></a> [2020-08-02T00:49:42Z] [Examples] Fix sofc.py divide-by-zero warning</li>
+<li><a href="https://github.com/cantera/cantera/commit/589844753b3678b0648c47e1a9f0235b6ede44dc"><code>5898447</code></a> [2020-08-01T01:52:53Z] [1D] Add coverage_enabled getter</li>
+<li><a href="https://github.com/cantera/cantera/commit/e4c54bae72779531e69ef8183bac0a6f35094541"><code>e4c54ba</code></a> [2020-07-30T18:08:48Z] [Reactor/1D] Fix gas phase production on surfaces</li>
+<li><a href="https://github.com/cantera/cantera/commit/5d081921f593118e419504142111e89ab5a8c425"><code>5d08192</code></a> [2020-07-29T00:24:54Z] [Examples] Replace argon.yaml with air.yaml</li>
+<li><a href="https://github.com/cantera/cantera/commit/b287182aa9703b2a3c85500bf7d34b1d66f17ad1"><code>b287182</code></a> [2020-07-29T00:24:17Z] [Example] Specify data file path in flame_fixed_T</li>
+<li><a href="https://github.com/cantera/cantera/commit/1a55c737e13491806807cd53ae4442048f4b26ff"><code>1a55c73</code></a> [2020-07-28T23:48:52Z] Fix boundary emissivities deprecation warning</li>
+<li><a href="https://github.com/cantera/cantera/commit/da6511209c88ddb386935d6f7fd82351ecd8e6a7"><code>da65112</code></a> [2020-07-28T23:48:12Z] Typo fixes</li>
+<li><a href="https://github.com/cantera/cantera/commit/f13bbb9c82921b48227a6340ceaa7bf16720d799"><code>f13bbb9</code></a> [2020-07-27T14:05:12Z] Fix infinite loop in diffusion_flame_extinction.py</li>
+<li><a href="https://github.com/cantera/cantera/commit/dc1513663c50e7c4c734fbe2e91c1edd76bc59e9"><code>dc15136</code></a> [2020-07-23T21:29:50Z] [Cython/Examples] Fix extract_submechanism example</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/899">#899</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/a9a3a4af85356266f09d70b98777ed04d1ad9695"><code>a9a3a4a</code></a> [2020-07-04T17:43:22Z] [scons] Fix formatting / update Python example folders</li>
+<li><a href="https://github.com/cantera/cantera/commit/2c425aaf3061ec4aaafa61fd6101eed33f71d2c5"><code>2c425aa</code></a> [2020-07-10T13:43:35Z] [test_data] Fix formatting / typo</li>
+<li><a href="https://github.com/cantera/cantera/commit/11f4243376dc7fc5648c7d1d68e65949786de809"><code>11f4243</code></a> [2020-06-27T03:39:29Z] [Input] Ensure YAML strings are preserved</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/900">#900</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/29f6b94ed3ba490fba1b74e6c6e0cd328a02c917"><code>29f6b94</code></a> [2020-08-06T23:06:14Z] [thermo] Add comment for maximum length of strings in SolutionArray</li>
+<li><a href="https://github.com/cantera/cantera/commit/371a4209f1ee7886d6e49f6526f4636778c1a016"><code>371a420</code></a> [2020-08-04T15:08:46Z] [thermo] Streamline I/O support of string columns</li>
+<li><a href="https://github.com/cantera/cantera/commit/2b04d4fde1678953e1ca375f48fbaca61dcb21b5"><code>2b04d4f</code></a> [2020-07-10T21:39:16Z] [thermo] Enable phase_of_matter output for SolutionArray</li>
+<li><a href="https://github.com/cantera/cantera/commit/2e3e6f91d2c5a8c0efd46ebff64f67c559697a66"><code>2e3e6f9</code></a> [2020-07-10T21:06:52Z] [thermo] Enable export/import of str columns to/from HDF files</li>
+<li><a href="https://github.com/cantera/cantera/commit/1e65d6c043d2b8f66150db4c5d14e923e0adfea3"><code>1e65d6c</code></a> [2020-07-10T19:46:32Z] [thermo] Enable import of previously exported str column from CSV files</li>
+</ul></li>
 <li><a href="https://github.com/Cantera/cantera/pull/891">#891</a>
 <ul>
 <li><a href="https://github.com/cantera/cantera/commit/ba13c652b45e74acac1daa929f66a3b6b3f92a63"><code>ba13c65</code></a> [2020-07-15T15:48:43Z] [Python] Single-source the minimum Python version</li>
