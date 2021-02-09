@@ -1,5 +1,94 @@
 <details><summary>List by commit</summary>
 <ol type="1">
+<li><a href="https://github.com/cantera/cantera/commit/6ce695d96d7bbbcc59bdc42825e9fab413ffe430"><code>6ce695d</code></a> [2021-02-07T21:29:52Z] Bump version to 2.5.0 (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/94f641583f357b506a0b84f4fc9601f20bcb19ab"><code>94f6415</code></a> [2021-02-08T16:55:24Z] [Input] Add transitional ohmech-multi phase to h2o2.yaml (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/aea1ff829e6695c393042507025263df4a04e38d"><code>aea1ff8</code></a> [2021-02-07T20:06:39Z] [SCons] Don’t invite use of sudo to install (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/d7b5eeb844e853999502009a49b0c56adf7fa3b1"><code>d7b5eeb</code></a> [2021-02-07T03:23:53Z] [SCons] Fix install path logic for minimal Python module (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/1ef269cb1af832cc489a4865f01b67bdb96b5dbd"><code>1ef269c</code></a> [2021-02-06T17:42:28Z] [Doc] Add man pages for YAML conversion scripts (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/3bba25fa021647ffd6e4cb57109aa328076b788d"><code>3bba25f</code></a> [2021-02-06T04:35:47Z] Fix ‘execute’ bit on SRI test data file (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/b475012911cf00b230854c7e0022069ae681f125"><code>b475012</code></a> [2021-02-06T04:30:27Z] [SCons] Print installation location of minimal Python package (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/b165daf0753575315b47b9eca22c4bb52cefc56b"><code>b165daf</code></a> [2021-02-06T01:36:09Z] [SCons] Sundials versions up to 5.7 have been tested (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/8ea37ee0fb77c66360d90b7d581733d539f3adaf"><code>8ea37ee</code></a> [2021-02-06T01:31:51Z] [Python] Update shebang lines to specify Python 3 (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2ed1d274851603a5d892321aae95b3a2e61701ea"><code>2ed1d27</code></a> [2021-02-04T23:14:32Z] Bump version to 2.5.0rc1 (PR <a href="https://github.com/Cantera/cantera/pull/973">#973</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/0edaf316ac4b1b329fdf929e43f82accb0787212"><code>0edaf31</code></a> [2021-02-04T23:03:20Z] [SCons] Fix compilation of f77 sample with clang+gfortran (PR <a href="https://github.com/Cantera/cantera/pull/973">#973</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/c9811e8e0a3566ae45c5f065827f9584830b53b3"><code>c9811e8</code></a> [2021-02-04T22:31:51Z] [SCons] Suppress deprecation warnings caused by Cython (PR <a href="https://github.com/Cantera/cantera/pull/973">#973</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2d6030853b5c11ee894376555ee063d3bb9f0fe0"><code>2d60308</code></a> [2021-02-04T21:16:45Z] Fix MinGW warning about CreateFile arguments (PR <a href="https://github.com/Cantera/cantera/pull/973">#973</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/072cb815ea9d78a7a095b439e2504bc8cc23162f"><code>072cb81</code></a> [2021-02-04T18:30:29Z] [SCons] Don’t compile Sundials Fortran interface (PR <a href="https://github.com/Cantera/cantera/pull/973">#973</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/f2e127eec21bf04babfc46a5ec8d6925178c219d"><code>f2e127e</code></a> [2021-02-04T17:30:50Z] Fix MinGW warning about NOMINMAX redefinition (PR <a href="https://github.com/Cantera/cantera/pull/973">#973</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/185aa977af11a5e837cac226c1f565cdd6544694"><code>185aa97</code></a> [2021-02-03T15:24:41Z] [Cython] Fix deprecation warning in NumPy 1.20 (PR <a href="https://github.com/Cantera/cantera/pull/972">#972</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/dceb911dd21cf7d397e068b3fb29d868fd0136b9"><code>dceb911</code></a> [2021-01-26T16:47:06Z] [Test/Reactor] Adjust tolerance for species sensitivity test (PR <a href="https://github.com/Cantera/cantera/pull/966">#966</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/b3f36860f1c9ee6bfb67d5f002a3e0cd90106d13"><code>b3f3686</code></a> [2021-01-29T22:19:54Z] [Input] Include species T-min and T-max in conversions to YAML (PR <a href="https://github.com/Cantera/cantera/pull/970">#970</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/272398e6e148aefeab1b4ef70d713914c16f89e1"><code>272398e</code></a> [2021-01-29T22:15:59Z] [Test] Fix badly-formated floats in XML input files (PR <a href="https://github.com/Cantera/cantera/pull/970">#970</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/8c0da723a2752db6b0e8c2d29e2054e69cc7d7b8"><code>8c0da72</code></a> [2021-01-29T21:33:31Z] [Input] Add T-min and T-max fields to YAML species thermo (PR <a href="https://github.com/Cantera/cantera/pull/970">#970</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/692d8fadf4e71957e6aa3c75f84b4a1d9a138d05"><code>692d8fa</code></a> [2021-01-29T20:44:23Z] [Thermo] Make default T_max for species infinity (PR <a href="https://github.com/Cantera/cantera/pull/970">#970</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/81aa2c2938a743c4a7b480d4fdb0a8d0155afd6c"><code>81aa2c2</code></a> [2021-01-29T04:32:14Z] Deprecate nasa.yaml (PR <a href="https://github.com/Cantera/cantera/pull/970">#970</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/ea9b2699ee3149a67b04efc713c20221c62fcfd0"><code>ea9b269</code></a> [2021-01-29T04:21:07Z] [Thermo] Fix argument name for IdealGasPhase::setToEquilState (PR <a href="https://github.com/Cantera/cantera/pull/970">#970</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/918368ea0a4a055a0ac5702a3413dd978c4b089b"><code>918368e</code></a> [2021-01-29T02:55:48Z] [Kinetics/Doc] Add missing minus signs in Plog docs (PR <a href="https://github.com/Cantera/cantera/pull/970">#970</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/85b8f23c35c2c1fe9af5281635ab884fe5f98759"><code>85b8f23</code></a> [2021-01-29T16:24:09Z] Mark _allowGasPhase override as not intended for general use (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/f092244bece5b0ed4febeb78ccde21c918ebea5b"><code>f092244</code></a> [2020-09-06T19:01:12Z] [thermo] Avoid spurious WaterPropsIAPWS::density failures (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/ac1274fa0a914796d2ab8525051d1a6ef6a037de"><code>ac1274f</code></a> [2020-09-02T03:03:16Z] [thermo] Finalize liquid-water-IAPWS95 updates (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/25dc38e997552b1e1cd38427a1cb8cd54e89bc66"><code>25dc38e</code></a> [2020-08-30T14:02:17Z] [thermo] Clarify WaterSSTP::type (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/4ba894df556e03572a696efbfa2051a458e3bf84"><code>4ba894d</code></a> [2020-08-29T01:36:03Z] [thermo] Add IAPWS as alternative backend to existing Water wrapper (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/1880e2402cfd3bc6b54e2dd510df6594744bc672"><code>1880e24</code></a> [2020-08-28T20:49:59Z] [thermo] Implement phaseOfMatter for WaterSSTP class (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/fe7bd2101f4769eb04613cda50236a885baed70b"><code>fe7bd21</code></a> [2020-08-28T16:52:04Z] [unittests] Add/update tests for LiquidWater object (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/f3e2a940fb7e4448c7e100e819b45078738e9e37"><code>f3e2a94</code></a> [2020-08-28T17:57:32Z] [thermo] Implement allowGasPhase override for WaterSSTP (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/7783e3144732e0fdf5e4c4a73a9cdc88fef2c66b"><code>7783e31</code></a> [2020-08-28T16:29:50Z] [thermo] Ensure that WaterPropsIAPWS::density works for critical point (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/9ae29ab796810b7ff1ea0de5bc65e04babf3de33"><code>9ae29ab</code></a> [2020-08-28T16:29:24Z] [thermo] Ensure that WaterSSTP satisfies model assumptions (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/4244fa8ea454da676e3d1751360675cb65bad2da"><code>4244fa8</code></a> [2020-08-28T03:10:57Z] [thermo] Improve documentation of WaterSSTP helper classes (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/c7c16fa2f32ae59b744f9aeb9fac4d32ec40ff43"><code>c7c16fa</code></a> [2020-08-28T02:47:24Z] Minor formatting changes (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/ec5d0f593284d8387ca095ca6ec666e22a913e8d"><code>ec5d0f5</code></a> [2020-08-28T01:52:52Z] [thermo] Update docstrings for PureFluid convenience wrapper classes (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2c5eae019b770015adfc5b4082881bd2ecc2955e"><code>2c5eae0</code></a> [2020-08-27T23:11:06Z] [thermo] Add convenience class for liquid-water-IAPWS95 (PR <a href="https://github.com/Cantera/cantera/pull/921">#921</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/7f9a5897a1a4da626c57605e2d9a3153bfbf34ef"><code>7f9a589</code></a> [2021-01-20T19:52:36Z] [Equil] Fix indexing error in VCS_SOLVE::vcs_prep (PR <a href="https://github.com/Cantera/cantera/pull/960">#960</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/ff6a2bf0d93834e7857dc039fa4200302f43d982"><code>ff6a2bf</code></a> [2021-01-20T05:12:17Z] [1D] Fix Domain1D::save when compiling with GLIBCXX_ASSERTIONS (PR <a href="https://github.com/Cantera/cantera/pull/960">#960</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/e8194afeb6486c405695fa2cef85cf4072a14c31"><code>e8194af</code></a> [2021-01-20T04:21:36Z] [1D] Fix error when compiling with GLIBCXX_ASSERTIONS enabled (PR <a href="https://github.com/Cantera/cantera/pull/960">#960</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/68d85229d49803fb95685637e267aa784195e283"><code>68d8522</code></a> [2021-01-19T02:18:08Z] Add N2 to h2o2.yaml (PR <a href="https://github.com/Cantera/cantera/pull/959">#959</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/735c40bdef978c468aa0f0422a04a82ec60350c8"><code>735c40b</code></a> [2021-01-21T18:59:46Z] [SCons] Update check for Apple clang to work with Xcode 12 (PR <a href="https://github.com/Cantera/cantera/pull/962">#962</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/a4635b79f2d83ed356fda8ba558b4ec5f981e23d"><code>a4635b7</code></a> [2021-01-21T15:04:37Z] [SCons] Skip OpenMP test/sample when omp.h is not available (PR <a href="https://github.com/Cantera/cantera/pull/962">#962</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/0a1ad9b2c8a1ec83b2f594ac8e7b7bb01d7df6c2"><code>0a1ad9b</code></a> [2021-01-23T17:03:22Z] [1D/Test] Improve IonBurnerFlame test case (PR <a href="https://github.com/Cantera/cantera/pull/964">#964</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/e49d62bf4a0cadc2297ac9dba4cc701ae9e4deb1"><code>e49d62b</code></a> [2021-01-21T14:07:49Z] [CI] Disable macOS 11.0 builds because of capacity limitations (PR <a href="https://github.com/Cantera/cantera/pull/961">#961</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/777e099f7e4bf7bd01790eac84549b1deed428b4"><code>777e099</code></a> [2021-01-20T22:00:45Z] [SCons] Use version-parsing function from pkg_resources (PR <a href="https://github.com/Cantera/cantera/pull/961">#961</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/72f1e2ac0a5b9f4eba7ea840296c747beaa935b4"><code>72f1e2a</code></a> [2021-01-20T20:49:56Z] [YAML] Fix handling of coverage dependencies in ck2yaml (PR <a href="https://github.com/Cantera/cantera/pull/961">#961</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2501451986c8b54b3e12df9882d7af2c9a87dff9"><code>2501451</code></a> [2021-01-20T20:46:30Z] [YAML] Fix numbering of surface reactions by ck2yaml (PR <a href="https://github.com/Cantera/cantera/pull/961">#961</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/0a69c0a6ca82a3b1efab6e588b33e8c9cd747c79"><code>0a69c0a</code></a> [2021-01-19T00:15:55Z] Mark <span class="citation" data-cites="TODO">@TODO</span> items (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/6c34681782c028184d995023f7444b03d14110f0"><code>6c34681</code></a> [2020-12-06T17:17:22Z] [purefluid] Update PQ triple point checks (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/b3c8fc86fb2160687ad41c58b4b45ba9fffc66c8"><code>b3c8fc8</code></a> [2020-08-31T06:48:42Z] [purefluid] Make pure saturated liquid/vapor part of TwoPhase region (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/13825297cb0959bcf141eb772ac39e67d95c3337"><code>1382529</code></a> [2020-08-27T14:54:34Z] [purefluid] Disable low pressure check for Substance::Tsat (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/1c95a60d4dbecdc0e1e0bf1d0a4baf8b520a6b51"><code>1c95a60</code></a> [2020-08-26T22:40:55Z] [unittests] Update tests for fd properties at saturated conditions (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/5f462b77113b04f7c00ef6ba5c39ef8a36404497"><code>5f462b7</code></a> [2020-08-26T23:11:11Z] [purefluid] Disable calculation of cv for two-phase region (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/931a0a068b8bc7dfe75ffc13ed7ea54c4b15209d"><code>931a0a0</code></a> [2020-08-25T13:03:14Z] [purefluid] Fix calculation of fd properties at saturation lines (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/fa2a7c42759f930402a468e01e2a35f7ae5d5f20"><code>fa2a7c4</code></a> [2020-08-25T14:11:01Z] [purefluid] Ensure phase of matter of saturated vapor is ‘gas’ (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/0ceba9e67364557742c0e2f478c3f8d0f3d6853c"><code>0ceba9e</code></a> [2020-08-25T05:30:57Z] [purefluid] Disable TP setter for saturated mixture (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/f17c5831416150d7f3d78fd5d2a2c9d65f46c7e4"><code>f17c583</code></a> [2020-08-23T01:57:20Z] [unittests] Add tests for tpx substance exceptions (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/95bda8225574e419b11c9b02f14fe807148c72e5"><code>95bda82</code></a> [2020-07-30T22:56:42Z] [example] create Python example illustrating vapor dome (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/456940ccaa1cb63e2146433d3f99ff69b308f287"><code>456940c</code></a> [2020-08-22T15:55:13Z] [unittests] Add tests for critical point and saturation pressure limits (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/943513b78f983059af8a5c4f0d3b695eb2155ea6"><code>943513b</code></a> [2020-08-25T02:24:56Z] [purefluid] Allow for TQ/PQ setters in critical point (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/155f3f85ee72ae72035ca8ce9f687215cd022a5d"><code>155f3f8</code></a> [2020-08-22T22:59:10Z] [purefluid] Simplify exception handling (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/9fac1f047b601145d537e88c9f538654afb5d651"><code>9fac1f0</code></a> [2020-08-22T22:43:19Z] [purefluid] Prevent silent failures of substance updates (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/b5fae913404451e9d4a2f071061c5ff9c17c907e"><code>b5fae91</code></a> [2020-08-22T21:41:06Z] [purefluid] Fix saturation pressure calculation (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/0c64059e7e64a4d44aaf37c1201dce5eb0283a47"><code>0c64059</code></a> [2020-07-30T22:29:39Z] [purefluid] Fix/clarify error message for critical point (PR <a href="https://github.com/Cantera/cantera/pull/907">#907</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/5a474347ca8502de6be204cea4b820c51aa8cae5"><code>5a47434</code></a> [2021-01-19T16:44:35Z] Enabling beta = 0 for electrochemical reactions (PR <a href="https://github.com/Cantera/cantera/pull/955">#955</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/a3018479f6e4b935664cd39e2fdeca1b32e5b894"><code>a301847</code></a> [2021-01-19T01:28:55Z] [CI] Remove Python 3.5 and 3.6 from macOS job (PR <a href="https://github.com/Cantera/cantera/pull/958">#958</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/e3d06fa1aeed0d87e28ec356f9e2b970d8b64784"><code>e3d06fa</code></a> [2020-12-06T18:34:48Z] [1D] Streamline implementation of setFixedTemperature (PR <a href="https://github.com/Cantera/cantera/pull/936">#936</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/ec6146c7897418616c7fbe30841c8ef6174b3675"><code>ec6146c</code></a> [2020-09-13T13:51:12Z] [OneD] Fix issue in Sim1D::setFixedTemperature (PR <a href="https://github.com/Cantera/cantera/pull/936">#936</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/52630d487d0b1b618cf61578a2c817b6351e6f3e"><code>52630d4</code></a> [2020-12-06T19:59:33Z] [SolutionArray] Ensure extra values are unaffected if SolutionArray.a… (PR <a href="https://github.com/Cantera/cantera/pull/931">#931</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/1d1e1064d1e48795f0ac073cbc05563cd0f9c0e7"><code>1d1e106</code></a> [2020-09-05T18:46:31Z] [Tests] Add unit tests for SolutionArray extra columns (PR <a href="https://github.com/Cantera/cantera/pull/931">#931</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/971cf85a7e6b7518613c48243f93ba661752bbc9"><code>971cf85</code></a> [2020-09-05T16:48:36Z] [SolutionArray] Ensure consistent extra columns (PR <a href="https://github.com/Cantera/cantera/pull/931">#931</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/9b53599d01790a739d750825a1cdffaa9256efa1"><code>9b53599</code></a> [2021-01-01T15:35:11Z] Happy New Year! (PR <a href="https://github.com/Cantera/cantera/pull/953">#953</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/4ed133876b40b293931cc17e8020b2a59ede1388"><code>4ed1338</code></a> [2020-12-16T05:28:10Z] Loosen tolerances in PureFluidTestCases.test_consistency_volume (PR <a href="https://github.com/Cantera/cantera/pull/950">#950</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/17b70eb61b0f026faa88304ba2b8605bf2c31b95"><code>17b70eb</code></a> [2020-12-08T02:40:31Z] [thermo] Raise IndexError for invalid species index (PR <a href="https://github.com/Cantera/cantera/pull/949">#949</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/a531922b3ac79329065006a8c23747626f46e298"><code>a531922</code></a> [2021-01-16T19:00:11Z] [CI] Resolve intermittent macOS build failures (PR <a href="https://github.com/Cantera/cantera/pull/957">#957</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/458022364e7c8f0b6fd55d6eaab93d7047ce0342"><code>4580223</code></a> [2021-01-16T02:38:34Z] [CI] Fix deploying dev docs (PR <a href="https://github.com/Cantera/cantera/pull/957">#957</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2ff126de84411f02ec6453d8cabf99651587ab4a"><code>2ff126d</code></a> [2021-01-14T21:01:22Z] [CI] Fix 404 for python3-lxml dependency (PR <a href="https://github.com/Cantera/cantera/pull/957">#957</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/7106c62beed8a70718302dc58b2e5017b86602eb"><code>7106c62</code></a> [2020-12-19T16:36:26Z] Add link to affiliated packages (PR <a href="https://github.com/Cantera/cantera/pull/952">#952</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/d8e62addc8bc535588cbf8d1bd832010b22acf1f"><code>d8e62ad</code></a> [2020-12-05T17:26:43Z] [Kinetics] Make output of Pdep error messages consistent (PR <a href="https://github.com/Cantera/cantera/pull/946">#946</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/37ab749ebb595ae61cbd651abd4af1169fef1758"><code>37ab749</code></a> [2020-11-24T01:33:25Z] [CI] Update CI workflow (PR <a href="https://github.com/Cantera/cantera/pull/946">#946</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/1e12128c85784f85849315a03fdc6e289fa46a9e"><code>1e12128</code></a> [2020-09-25T18:20:16Z] Fix typo in docstring (PR <a href="https://github.com/Cantera/cantera/pull/939">#939</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/324267401f54435891d9431e110d66f8d94742cd"><code>3242674</code></a> [2020-12-05T17:33:30Z] [ck2yaml] Fixed #940 SRI parameter D,E cannot be written into yaml fi… (PR <a href="https://github.com/Cantera/cantera/pull/941">#941</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/85fe53245a50f4f5e9c3b0b6998076568a13621a"><code>85fe532</code></a> [2020-10-31T12:15:15Z] [1D] Fix FlameBase.restore_data bug (PR <a href="https://github.com/Cantera/cantera/pull/943">#943</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/2cd06194e80aa0f43cba36575ecf1cdc6c073391"><code>2cd0619</code></a> [2020-07-12T16:50:33Z] [Kinetics] Report all errors when adding reactions (PR <a href="https://github.com/Cantera/cantera/pull/903">#903</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/986f44bc3396d1157393fa909b03d09759333b09"><code>986f44b</code></a> [2020-09-02T12:54:18Z] [samples] Fix cxx demo and add sample to test suite (PR <a href="https://github.com/Cantera/cantera/pull/927">#927</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/9c249decccaa11f83d36c316669f8da9bd0d1149"><code>9c249de</code></a> [2020-09-02T14:57:23Z] [SCons] Fix building the minimal Python package (PR <a href="https://github.com/Cantera/cantera/pull/928">#928</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/20c3f2740d5d63dc1fea839a0bdf001c96685a29"><code>20c3f27</code></a> [2020-09-02T14:56:23Z] [CI] Fix missing Cython &amp; NumPy dependencies (PR <a href="https://github.com/Cantera/cantera/pull/928">#928</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/95387d31d90e1259d222f3818fdaf3cef1b03c46"><code>95387d3</code></a> [2020-09-01T20:26:34Z] [CI] Workaround for setuptools and ruamel.yaml.clib incompatibility (PR <a href="https://github.com/Cantera/cantera/pull/925">#925</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/100711f6e73499fff5339e6559d2f12171d9725c"><code>100711f</code></a> [2020-09-01T20:09:23Z] Bump version to 2.5.0b1 (PR <a href="https://github.com/Cantera/cantera/pull/925">#925</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/3f455e121f7c3692d8625150d0de8f9367a46e15"><code>3f455e1</code></a> [2020-08-22T00:07:05Z] [SolutionArray] Disallow empty extra columns (PR <a href="https://github.com/Cantera/cantera/pull/838">#838</a>)</li>
@@ -903,6 +992,179 @@
 
 <details><summary>List by Pull Request</summary><ul>
 <ul>
+<li><a href="https://github.com/Cantera/cantera/pull/974">#974</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/6ce695d96d7bbbcc59bdc42825e9fab413ffe430"><code>6ce695d</code></a> [2021-02-07T21:29:52Z] Bump version to 2.5.0</li>
+<li><a href="https://github.com/cantera/cantera/commit/94f641583f357b506a0b84f4fc9601f20bcb19ab"><code>94f6415</code></a> [2021-02-08T16:55:24Z] [Input] Add transitional ohmech-multi phase to h2o2.yaml</li>
+<li><a href="https://github.com/cantera/cantera/commit/aea1ff829e6695c393042507025263df4a04e38d"><code>aea1ff8</code></a> [2021-02-07T20:06:39Z] [SCons] Don’t invite use of sudo to install</li>
+<li><a href="https://github.com/cantera/cantera/commit/d7b5eeb844e853999502009a49b0c56adf7fa3b1"><code>d7b5eeb</code></a> [2021-02-07T03:23:53Z] [SCons] Fix install path logic for minimal Python module</li>
+<li><a href="https://github.com/cantera/cantera/commit/1ef269cb1af832cc489a4865f01b67bdb96b5dbd"><code>1ef269c</code></a> [2021-02-06T17:42:28Z] [Doc] Add man pages for YAML conversion scripts</li>
+<li><a href="https://github.com/cantera/cantera/commit/3bba25fa021647ffd6e4cb57109aa328076b788d"><code>3bba25f</code></a> [2021-02-06T04:35:47Z] Fix ‘execute’ bit on SRI test data file</li>
+<li><a href="https://github.com/cantera/cantera/commit/b475012911cf00b230854c7e0022069ae681f125"><code>b475012</code></a> [2021-02-06T04:30:27Z] [SCons] Print installation location of minimal Python package</li>
+<li><a href="https://github.com/cantera/cantera/commit/b165daf0753575315b47b9eca22c4bb52cefc56b"><code>b165daf</code></a> [2021-02-06T01:36:09Z] [SCons] Sundials versions up to 5.7 have been tested</li>
+<li><a href="https://github.com/cantera/cantera/commit/8ea37ee0fb77c66360d90b7d581733d539f3adaf"><code>8ea37ee</code></a> [2021-02-06T01:31:51Z] [Python] Update shebang lines to specify Python 3</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/973">#973</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/2ed1d274851603a5d892321aae95b3a2e61701ea"><code>2ed1d27</code></a> [2021-02-04T23:14:32Z] Bump version to 2.5.0rc1</li>
+<li><a href="https://github.com/cantera/cantera/commit/0edaf316ac4b1b329fdf929e43f82accb0787212"><code>0edaf31</code></a> [2021-02-04T23:03:20Z] [SCons] Fix compilation of f77 sample with clang+gfortran</li>
+<li><a href="https://github.com/cantera/cantera/commit/c9811e8e0a3566ae45c5f065827f9584830b53b3"><code>c9811e8</code></a> [2021-02-04T22:31:51Z] [SCons] Suppress deprecation warnings caused by Cython</li>
+<li><a href="https://github.com/cantera/cantera/commit/2d6030853b5c11ee894376555ee063d3bb9f0fe0"><code>2d60308</code></a> [2021-02-04T21:16:45Z] Fix MinGW warning about CreateFile arguments</li>
+<li><a href="https://github.com/cantera/cantera/commit/072cb815ea9d78a7a095b439e2504bc8cc23162f"><code>072cb81</code></a> [2021-02-04T18:30:29Z] [SCons] Don’t compile Sundials Fortran interface</li>
+<li><a href="https://github.com/cantera/cantera/commit/f2e127eec21bf04babfc46a5ec8d6925178c219d"><code>f2e127e</code></a> [2021-02-04T17:30:50Z] Fix MinGW warning about NOMINMAX redefinition</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/972">#972</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/185aa977af11a5e837cac226c1f565cdd6544694"><code>185aa97</code></a> [2021-02-03T15:24:41Z] [Cython] Fix deprecation warning in NumPy 1.20</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/966">#966</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/dceb911dd21cf7d397e068b3fb29d868fd0136b9"><code>dceb911</code></a> [2021-01-26T16:47:06Z] [Test/Reactor] Adjust tolerance for species sensitivity test</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/970">#970</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/b3f36860f1c9ee6bfb67d5f002a3e0cd90106d13"><code>b3f3686</code></a> [2021-01-29T22:19:54Z] [Input] Include species T-min and T-max in conversions to YAML</li>
+<li><a href="https://github.com/cantera/cantera/commit/272398e6e148aefeab1b4ef70d713914c16f89e1"><code>272398e</code></a> [2021-01-29T22:15:59Z] [Test] Fix badly-formated floats in XML input files</li>
+<li><a href="https://github.com/cantera/cantera/commit/8c0da723a2752db6b0e8c2d29e2054e69cc7d7b8"><code>8c0da72</code></a> [2021-01-29T21:33:31Z] [Input] Add T-min and T-max fields to YAML species thermo</li>
+<li><a href="https://github.com/cantera/cantera/commit/692d8fadf4e71957e6aa3c75f84b4a1d9a138d05"><code>692d8fa</code></a> [2021-01-29T20:44:23Z] [Thermo] Make default T_max for species infinity</li>
+<li><a href="https://github.com/cantera/cantera/commit/81aa2c2938a743c4a7b480d4fdb0a8d0155afd6c"><code>81aa2c2</code></a> [2021-01-29T04:32:14Z] Deprecate nasa.yaml</li>
+<li><a href="https://github.com/cantera/cantera/commit/ea9b2699ee3149a67b04efc713c20221c62fcfd0"><code>ea9b269</code></a> [2021-01-29T04:21:07Z] [Thermo] Fix argument name for IdealGasPhase::setToEquilState</li>
+<li><a href="https://github.com/cantera/cantera/commit/918368ea0a4a055a0ac5702a3413dd978c4b089b"><code>918368e</code></a> [2021-01-29T02:55:48Z] [Kinetics/Doc] Add missing minus signs in Plog docs</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/921">#921</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/85b8f23c35c2c1fe9af5281635ab884fe5f98759"><code>85b8f23</code></a> [2021-01-29T16:24:09Z] Mark _allowGasPhase override as not intended for general use</li>
+<li><a href="https://github.com/cantera/cantera/commit/f092244bece5b0ed4febeb78ccde21c918ebea5b"><code>f092244</code></a> [2020-09-06T19:01:12Z] [thermo] Avoid spurious WaterPropsIAPWS::density failures</li>
+<li><a href="https://github.com/cantera/cantera/commit/ac1274fa0a914796d2ab8525051d1a6ef6a037de"><code>ac1274f</code></a> [2020-09-02T03:03:16Z] [thermo] Finalize liquid-water-IAPWS95 updates</li>
+<li><a href="https://github.com/cantera/cantera/commit/25dc38e997552b1e1cd38427a1cb8cd54e89bc66"><code>25dc38e</code></a> [2020-08-30T14:02:17Z] [thermo] Clarify WaterSSTP::type</li>
+<li><a href="https://github.com/cantera/cantera/commit/4ba894df556e03572a696efbfa2051a458e3bf84"><code>4ba894d</code></a> [2020-08-29T01:36:03Z] [thermo] Add IAPWS as alternative backend to existing Water wrapper</li>
+<li><a href="https://github.com/cantera/cantera/commit/1880e2402cfd3bc6b54e2dd510df6594744bc672"><code>1880e24</code></a> [2020-08-28T20:49:59Z] [thermo] Implement phaseOfMatter for WaterSSTP class</li>
+<li><a href="https://github.com/cantera/cantera/commit/fe7bd2101f4769eb04613cda50236a885baed70b"><code>fe7bd21</code></a> [2020-08-28T16:52:04Z] [unittests] Add/update tests for LiquidWater object</li>
+<li><a href="https://github.com/cantera/cantera/commit/f3e2a940fb7e4448c7e100e819b45078738e9e37"><code>f3e2a94</code></a> [2020-08-28T17:57:32Z] [thermo] Implement allowGasPhase override for WaterSSTP</li>
+<li><a href="https://github.com/cantera/cantera/commit/7783e3144732e0fdf5e4c4a73a9cdc88fef2c66b"><code>7783e31</code></a> [2020-08-28T16:29:50Z] [thermo] Ensure that WaterPropsIAPWS::density works for critical point</li>
+<li><a href="https://github.com/cantera/cantera/commit/9ae29ab796810b7ff1ea0de5bc65e04babf3de33"><code>9ae29ab</code></a> [2020-08-28T16:29:24Z] [thermo] Ensure that WaterSSTP satisfies model assumptions</li>
+<li><a href="https://github.com/cantera/cantera/commit/4244fa8ea454da676e3d1751360675cb65bad2da"><code>4244fa8</code></a> [2020-08-28T03:10:57Z] [thermo] Improve documentation of WaterSSTP helper classes</li>
+<li><a href="https://github.com/cantera/cantera/commit/c7c16fa2f32ae59b744f9aeb9fac4d32ec40ff43"><code>c7c16fa</code></a> [2020-08-28T02:47:24Z] Minor formatting changes</li>
+<li><a href="https://github.com/cantera/cantera/commit/ec5d0f593284d8387ca095ca6ec666e22a913e8d"><code>ec5d0f5</code></a> [2020-08-28T01:52:52Z] [thermo] Update docstrings for PureFluid convenience wrapper classes</li>
+<li><a href="https://github.com/cantera/cantera/commit/2c5eae019b770015adfc5b4082881bd2ecc2955e"><code>2c5eae0</code></a> [2020-08-27T23:11:06Z] [thermo] Add convenience class for liquid-water-IAPWS95</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/960">#960</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/7f9a5897a1a4da626c57605e2d9a3153bfbf34ef"><code>7f9a589</code></a> [2021-01-20T19:52:36Z] [Equil] Fix indexing error in VCS_SOLVE::vcs_prep</li>
+<li><a href="https://github.com/cantera/cantera/commit/ff6a2bf0d93834e7857dc039fa4200302f43d982"><code>ff6a2bf</code></a> [2021-01-20T05:12:17Z] [1D] Fix Domain1D::save when compiling with GLIBCXX_ASSERTIONS</li>
+<li><a href="https://github.com/cantera/cantera/commit/e8194afeb6486c405695fa2cef85cf4072a14c31"><code>e8194af</code></a> [2021-01-20T04:21:36Z] [1D] Fix error when compiling with GLIBCXX_ASSERTIONS enabled</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/959">#959</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/68d85229d49803fb95685637e267aa784195e283"><code>68d8522</code></a> [2021-01-19T02:18:08Z] Add N2 to h2o2.yaml</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/962">#962</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/735c40bdef978c468aa0f0422a04a82ec60350c8"><code>735c40b</code></a> [2021-01-21T18:59:46Z] [SCons] Update check for Apple clang to work with Xcode 12</li>
+<li><a href="https://github.com/cantera/cantera/commit/a4635b79f2d83ed356fda8ba558b4ec5f981e23d"><code>a4635b7</code></a> [2021-01-21T15:04:37Z] [SCons] Skip OpenMP test/sample when omp.h is not available</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/964">#964</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/0a1ad9b2c8a1ec83b2f594ac8e7b7bb01d7df6c2"><code>0a1ad9b</code></a> [2021-01-23T17:03:22Z] [1D/Test] Improve IonBurnerFlame test case</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/961">#961</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/e49d62bf4a0cadc2297ac9dba4cc701ae9e4deb1"><code>e49d62b</code></a> [2021-01-21T14:07:49Z] [CI] Disable macOS 11.0 builds because of capacity limitations</li>
+<li><a href="https://github.com/cantera/cantera/commit/777e099f7e4bf7bd01790eac84549b1deed428b4"><code>777e099</code></a> [2021-01-20T22:00:45Z] [SCons] Use version-parsing function from pkg_resources</li>
+<li><a href="https://github.com/cantera/cantera/commit/72f1e2ac0a5b9f4eba7ea840296c747beaa935b4"><code>72f1e2a</code></a> [2021-01-20T20:49:56Z] [YAML] Fix handling of coverage dependencies in ck2yaml</li>
+<li><a href="https://github.com/cantera/cantera/commit/2501451986c8b54b3e12df9882d7af2c9a87dff9"><code>2501451</code></a> [2021-01-20T20:46:30Z] [YAML] Fix numbering of surface reactions by ck2yaml</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/907">#907</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/0a69c0a6ca82a3b1efab6e588b33e8c9cd747c79"><code>0a69c0a</code></a> [2021-01-19T00:15:55Z] Mark <span class="citation" data-cites="TODO">@TODO</span> items</li>
+<li><a href="https://github.com/cantera/cantera/commit/6c34681782c028184d995023f7444b03d14110f0"><code>6c34681</code></a> [2020-12-06T17:17:22Z] [purefluid] Update PQ triple point checks</li>
+<li><a href="https://github.com/cantera/cantera/commit/b3c8fc86fb2160687ad41c58b4b45ba9fffc66c8"><code>b3c8fc8</code></a> [2020-08-31T06:48:42Z] [purefluid] Make pure saturated liquid/vapor part of TwoPhase region</li>
+<li><a href="https://github.com/cantera/cantera/commit/13825297cb0959bcf141eb772ac39e67d95c3337"><code>1382529</code></a> [2020-08-27T14:54:34Z] [purefluid] Disable low pressure check for Substance::Tsat</li>
+<li><a href="https://github.com/cantera/cantera/commit/1c95a60d4dbecdc0e1e0bf1d0a4baf8b520a6b51"><code>1c95a60</code></a> [2020-08-26T22:40:55Z] [unittests] Update tests for fd properties at saturated conditions</li>
+<li><a href="https://github.com/cantera/cantera/commit/5f462b77113b04f7c00ef6ba5c39ef8a36404497"><code>5f462b7</code></a> [2020-08-26T23:11:11Z] [purefluid] Disable calculation of cv for two-phase region</li>
+<li><a href="https://github.com/cantera/cantera/commit/931a0a068b8bc7dfe75ffc13ed7ea54c4b15209d"><code>931a0a0</code></a> [2020-08-25T13:03:14Z] [purefluid] Fix calculation of fd properties at saturation lines</li>
+<li><a href="https://github.com/cantera/cantera/commit/fa2a7c42759f930402a468e01e2a35f7ae5d5f20"><code>fa2a7c4</code></a> [2020-08-25T14:11:01Z] [purefluid] Ensure phase of matter of saturated vapor is ‘gas’</li>
+<li><a href="https://github.com/cantera/cantera/commit/0ceba9e67364557742c0e2f478c3f8d0f3d6853c"><code>0ceba9e</code></a> [2020-08-25T05:30:57Z] [purefluid] Disable TP setter for saturated mixture</li>
+<li><a href="https://github.com/cantera/cantera/commit/f17c5831416150d7f3d78fd5d2a2c9d65f46c7e4"><code>f17c583</code></a> [2020-08-23T01:57:20Z] [unittests] Add tests for tpx substance exceptions</li>
+<li><a href="https://github.com/cantera/cantera/commit/95bda8225574e419b11c9b02f14fe807148c72e5"><code>95bda82</code></a> [2020-07-30T22:56:42Z] [example] create Python example illustrating vapor dome</li>
+<li><a href="https://github.com/cantera/cantera/commit/456940ccaa1cb63e2146433d3f99ff69b308f287"><code>456940c</code></a> [2020-08-22T15:55:13Z] [unittests] Add tests for critical point and saturation pressure limits</li>
+<li><a href="https://github.com/cantera/cantera/commit/943513b78f983059af8a5c4f0d3b695eb2155ea6"><code>943513b</code></a> [2020-08-25T02:24:56Z] [purefluid] Allow for TQ/PQ setters in critical point</li>
+<li><a href="https://github.com/cantera/cantera/commit/155f3f85ee72ae72035ca8ce9f687215cd022a5d"><code>155f3f8</code></a> [2020-08-22T22:59:10Z] [purefluid] Simplify exception handling</li>
+<li><a href="https://github.com/cantera/cantera/commit/9fac1f047b601145d537e88c9f538654afb5d651"><code>9fac1f0</code></a> [2020-08-22T22:43:19Z] [purefluid] Prevent silent failures of substance updates</li>
+<li><a href="https://github.com/cantera/cantera/commit/b5fae913404451e9d4a2f071061c5ff9c17c907e"><code>b5fae91</code></a> [2020-08-22T21:41:06Z] [purefluid] Fix saturation pressure calculation</li>
+<li><a href="https://github.com/cantera/cantera/commit/0c64059e7e64a4d44aaf37c1201dce5eb0283a47"><code>0c64059</code></a> [2020-07-30T22:29:39Z] [purefluid] Fix/clarify error message for critical point</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/955">#955</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/5a474347ca8502de6be204cea4b820c51aa8cae5"><code>5a47434</code></a> [2021-01-19T16:44:35Z] Enabling beta = 0 for electrochemical reactions</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/958">#958</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/a3018479f6e4b935664cd39e2fdeca1b32e5b894"><code>a301847</code></a> [2021-01-19T01:28:55Z] [CI] Remove Python 3.5 and 3.6 from macOS job</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/936">#936</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/e3d06fa1aeed0d87e28ec356f9e2b970d8b64784"><code>e3d06fa</code></a> [2020-12-06T18:34:48Z] [1D] Streamline implementation of setFixedTemperature</li>
+<li><a href="https://github.com/cantera/cantera/commit/ec6146c7897418616c7fbe30841c8ef6174b3675"><code>ec6146c</code></a> [2020-09-13T13:51:12Z] [OneD] Fix issue in Sim1D::setFixedTemperature</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/931">#931</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/52630d487d0b1b618cf61578a2c817b6351e6f3e"><code>52630d4</code></a> [2020-12-06T19:59:33Z] [SolutionArray] Ensure extra values are unaffected if SolutionArray.a…</li>
+<li><a href="https://github.com/cantera/cantera/commit/1d1e1064d1e48795f0ac073cbc05563cd0f9c0e7"><code>1d1e106</code></a> [2020-09-05T18:46:31Z] [Tests] Add unit tests for SolutionArray extra columns</li>
+<li><a href="https://github.com/cantera/cantera/commit/971cf85a7e6b7518613c48243f93ba661752bbc9"><code>971cf85</code></a> [2020-09-05T16:48:36Z] [SolutionArray] Ensure consistent extra columns</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/953">#953</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/9b53599d01790a739d750825a1cdffaa9256efa1"><code>9b53599</code></a> [2021-01-01T15:35:11Z] Happy New Year!</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/950">#950</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/4ed133876b40b293931cc17e8020b2a59ede1388"><code>4ed1338</code></a> [2020-12-16T05:28:10Z] Loosen tolerances in PureFluidTestCases.test_consistency_volume</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/949">#949</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/17b70eb61b0f026faa88304ba2b8605bf2c31b95"><code>17b70eb</code></a> [2020-12-08T02:40:31Z] [thermo] Raise IndexError for invalid species index</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/957">#957</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/a531922b3ac79329065006a8c23747626f46e298"><code>a531922</code></a> [2021-01-16T19:00:11Z] [CI] Resolve intermittent macOS build failures</li>
+<li><a href="https://github.com/cantera/cantera/commit/458022364e7c8f0b6fd55d6eaab93d7047ce0342"><code>4580223</code></a> [2021-01-16T02:38:34Z] [CI] Fix deploying dev docs</li>
+<li><a href="https://github.com/cantera/cantera/commit/2ff126de84411f02ec6453d8cabf99651587ab4a"><code>2ff126d</code></a> [2021-01-14T21:01:22Z] [CI] Fix 404 for python3-lxml dependency</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/952">#952</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/7106c62beed8a70718302dc58b2e5017b86602eb"><code>7106c62</code></a> [2020-12-19T16:36:26Z] Add link to affiliated packages</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/946">#946</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/d8e62addc8bc535588cbf8d1bd832010b22acf1f"><code>d8e62ad</code></a> [2020-12-05T17:26:43Z] [Kinetics] Make output of Pdep error messages consistent</li>
+<li><a href="https://github.com/cantera/cantera/commit/37ab749ebb595ae61cbd651abd4af1169fef1758"><code>37ab749</code></a> [2020-11-24T01:33:25Z] [CI] Update CI workflow</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/939">#939</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/1e12128c85784f85849315a03fdc6e289fa46a9e"><code>1e12128</code></a> [2020-09-25T18:20:16Z] Fix typo in docstring</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/941">#941</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/324267401f54435891d9431e110d66f8d94742cd"><code>3242674</code></a> [2020-12-05T17:33:30Z] [ck2yaml] Fixed #940 SRI parameter D,E cannot be written into yaml fi…</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/943">#943</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/85fe53245a50f4f5e9c3b0b6998076568a13621a"><code>85fe532</code></a> [2020-10-31T12:15:15Z] [1D] Fix FlameBase.restore_data bug</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/903">#903</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/2cd06194e80aa0f43cba36575ecf1cdc6c073391"><code>2cd0619</code></a> [2020-07-12T16:50:33Z] [Kinetics] Report all errors when adding reactions</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/927">#927</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/986f44bc3396d1157393fa909b03d09759333b09"><code>986f44b</code></a> [2020-09-02T12:54:18Z] [samples] Fix cxx demo and add sample to test suite</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/928">#928</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/9c249decccaa11f83d36c316669f8da9bd0d1149"><code>9c249de</code></a> [2020-09-02T14:57:23Z] [SCons] Fix building the minimal Python package</li>
+<li><a href="https://github.com/cantera/cantera/commit/20c3f2740d5d63dc1fea839a0bdf001c96685a29"><code>20c3f27</code></a> [2020-09-02T14:56:23Z] [CI] Fix missing Cython &amp; NumPy dependencies</li>
+</ul></li>
 <li><a href="https://github.com/Cantera/cantera/pull/925">#925</a>
 <ul>
 <li><a href="https://github.com/cantera/cantera/commit/95387d31d90e1259d222f3818fdaf3cef1b03c46"><code>95387d3</code></a> [2020-09-01T20:26:34Z] [CI] Workaround for setuptools and ruamel.yaml.clib incompatibility</li>
