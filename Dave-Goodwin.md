@@ -1,6 +1,6 @@
 # In Memoriam #
 
-![](http://www.cantera.org/goodwin_0.jpg)
+![](https://www.cantera.org/images/dave-goodwin.jpg)
 
 Prof. David Goodwin, Original Developer of Cantera
 
