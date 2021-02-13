@@ -1,5 +1,21 @@
 <details><summary>List by commit</summary>
 <ol type="1">
+<li><a href="https://github.com/cantera/cantera/commit/b0bace78223959cd3e5a15317734cacff7b0b0a2"><code>b0bace7</code></a> [2021-02-12T18:44:48Z] Bump to 2.5.1 (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/4ffa0bbccf9da62e264d6d923d5ea6d19d3a70af"><code>4ffa0bb</code></a> [2021-02-12T18:44:24Z] [Doc] Remove Gitter references from README (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/41f90431e3e0288b2d27b9243f65c961c7a98a05"><code>41f9043</code></a> [2021-02-12T03:17:50Z] Replace some “e.g.” with “for instance” (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/44ed2642cae72d21b0a4ddf832d817717db544d6"><code>44ed264</code></a> [2021-02-12T03:16:38Z] [SCons] Add configuration for Sphinx options (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/daa36668e7a15acfe373eca2f264dafc3d4062e2"><code>daa3666</code></a> [2021-02-12T03:14:59Z] [SCons] Fix Sphinx docs build in parallel (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/a35344d74fb51221b826292d86c8be32c4655b54"><code>a35344d</code></a> [2021-02-12T03:04:11Z] [SCons] Avoid shadowing built-in str type (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/4ff4b78d5e0bffa15e4f57c9645ca66e25999177"><code>4ff4b78</code></a> [2021-02-12T03:43:49Z] [Sphinx] Fix spurious warnings in <strong>init</strong> docs (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/4947fa6a4f65395c13a756149f5e0bec9ca438cf"><code>4947fa6</code></a> [2021-02-12T03:23:46Z] [Doc] Fix NumPy intersphinx location (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/667a52d274e4969a6176612e256363af76d17238"><code>667a52d</code></a> [2021-02-12T03:23:15Z] [Doc] Fix missing function for flow controllers (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/15806ec400bf290afbccbb14b27ef82148cc4fdb"><code>15806ec</code></a> [2021-02-12T03:03:46Z] [Doc] Fix Sphinx warnings about spacing and types (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/45c7b2bd279f8d01012caf81ad9147547398175c"><code>45c7b2b</code></a> [2021-02-12T03:02:58Z] [Doc] Thermo docstring formatting more consistent (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/fbea55a64b31887c7273a1418e577be1dd7ee878"><code>fbea55a</code></a> [2021-02-12T02:53:04Z] [Doc] Fix Sphinx warnings for unintended unindent (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/bb67472b70616477f47e786ae4f21f0e218e2b85"><code>bb67472</code></a> [2021-02-12T02:40:17Z] [Doc] Update doxygen configuration (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/526c26e328609633d54205aedea6a2a383c3734b"><code>526c26e</code></a> [2021-02-12T02:58:36Z] [Cython] Rename mixFrac argument (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/d9506818f4adda4240963762c106426fa7811729"><code>d950681</code></a> [2021-02-12T03:20:39Z] [CI] Cap maximum Sphinx version (PR <a href="https://github.com/Cantera/cantera/pull/976">#976</a>)</li>
+<li><a href="https://github.com/cantera/cantera/commit/4f265d11a7b2613d75f3d0794f98460c345d28e4"><code>4f265d1</code></a> [2021-02-10T01:45:15Z] [Doc] Fix missing Python class member documentation (PR <a href="https://github.com/Cantera/cantera/pull/975">#975</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/6ce695d96d7bbbcc59bdc42825e9fab413ffe430"><code>6ce695d</code></a> [2021-02-07T21:29:52Z] Bump version to 2.5.0 (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/94f641583f357b506a0b84f4fc9601f20bcb19ab"><code>94f6415</code></a> [2021-02-08T16:55:24Z] [Input] Add transitional ohmech-multi phase to h2o2.yaml (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
 <li><a href="https://github.com/cantera/cantera/commit/aea1ff829e6695c393042507025263df4a04e38d"><code>aea1ff8</code></a> [2021-02-07T20:06:39Z] [SCons] Don’t invite use of sudo to install (PR <a href="https://github.com/Cantera/cantera/pull/974">#974</a>)</li>
@@ -984,7 +1000,6 @@
 <li><a href="https://github.com/cantera/cantera/commit/e4362d37e7cf2d527a14c6202868b5ffd76f2436"><code>e4362d3</code></a> [2018-08-28T01:22:52Z] [Kinetics] Check for non-existent species in reaction orders (No PR)</li>
 <li><a href="https://github.com/cantera/cantera/commit/c4e89ac5dadd28103b4a98eaaa7132f8a0a63100"><code>c4e89ac</code></a> [2018-08-28T00:26:19Z] [Doc] Fix another error in SRI reaction docstring (No PR)</li>
 <li><a href="https://github.com/cantera/cantera/commit/a1f9a178e0d2ea76d924c8dd3b035bce919f80c6"><code>a1f9a17</code></a> [2018-08-27T19:17:44Z] Correct doxygen string for SRI reactions (PR <a href="https://github.com/Cantera/cantera/pull/557">#557</a>)</li>
-<li><a href="https://github.com/cantera/cantera/commit/8f2468da525ca7ab96a0fabf96c493b429fd522d"><code>8f2468d</code></a> [2018-08-23T21:24:53Z] [SCons/Doc] Fix installation of Doxygen docs (PR <a href="https://github.com/Cantera/cantera/pull/555">#555</a>)</li>
 </ol>
 </details>
 
@@ -992,6 +1007,28 @@
 
 <details><summary>List by Pull Request</summary><ul>
 <ul>
+<li><a href="https://github.com/Cantera/cantera/pull/976">#976</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/b0bace78223959cd3e5a15317734cacff7b0b0a2"><code>b0bace7</code></a> [2021-02-12T18:44:48Z] Bump to 2.5.1</li>
+<li><a href="https://github.com/cantera/cantera/commit/4ffa0bbccf9da62e264d6d923d5ea6d19d3a70af"><code>4ffa0bb</code></a> [2021-02-12T18:44:24Z] [Doc] Remove Gitter references from README</li>
+<li><a href="https://github.com/cantera/cantera/commit/41f90431e3e0288b2d27b9243f65c961c7a98a05"><code>41f9043</code></a> [2021-02-12T03:17:50Z] Replace some “e.g.” with “for instance”</li>
+<li><a href="https://github.com/cantera/cantera/commit/44ed2642cae72d21b0a4ddf832d817717db544d6"><code>44ed264</code></a> [2021-02-12T03:16:38Z] [SCons] Add configuration for Sphinx options</li>
+<li><a href="https://github.com/cantera/cantera/commit/daa36668e7a15acfe373eca2f264dafc3d4062e2"><code>daa3666</code></a> [2021-02-12T03:14:59Z] [SCons] Fix Sphinx docs build in parallel</li>
+<li><a href="https://github.com/cantera/cantera/commit/a35344d74fb51221b826292d86c8be32c4655b54"><code>a35344d</code></a> [2021-02-12T03:04:11Z] [SCons] Avoid shadowing built-in str type</li>
+<li><a href="https://github.com/cantera/cantera/commit/4ff4b78d5e0bffa15e4f57c9645ca66e25999177"><code>4ff4b78</code></a> [2021-02-12T03:43:49Z] [Sphinx] Fix spurious warnings in <strong>init</strong> docs</li>
+<li><a href="https://github.com/cantera/cantera/commit/4947fa6a4f65395c13a756149f5e0bec9ca438cf"><code>4947fa6</code></a> [2021-02-12T03:23:46Z] [Doc] Fix NumPy intersphinx location</li>
+<li><a href="https://github.com/cantera/cantera/commit/667a52d274e4969a6176612e256363af76d17238"><code>667a52d</code></a> [2021-02-12T03:23:15Z] [Doc] Fix missing function for flow controllers</li>
+<li><a href="https://github.com/cantera/cantera/commit/15806ec400bf290afbccbb14b27ef82148cc4fdb"><code>15806ec</code></a> [2021-02-12T03:03:46Z] [Doc] Fix Sphinx warnings about spacing and types</li>
+<li><a href="https://github.com/cantera/cantera/commit/45c7b2bd279f8d01012caf81ad9147547398175c"><code>45c7b2b</code></a> [2021-02-12T03:02:58Z] [Doc] Thermo docstring formatting more consistent</li>
+<li><a href="https://github.com/cantera/cantera/commit/fbea55a64b31887c7273a1418e577be1dd7ee878"><code>fbea55a</code></a> [2021-02-12T02:53:04Z] [Doc] Fix Sphinx warnings for unintended unindent</li>
+<li><a href="https://github.com/cantera/cantera/commit/bb67472b70616477f47e786ae4f21f0e218e2b85"><code>bb67472</code></a> [2021-02-12T02:40:17Z] [Doc] Update doxygen configuration</li>
+<li><a href="https://github.com/cantera/cantera/commit/526c26e328609633d54205aedea6a2a383c3734b"><code>526c26e</code></a> [2021-02-12T02:58:36Z] [Cython] Rename mixFrac argument</li>
+<li><a href="https://github.com/cantera/cantera/commit/d9506818f4adda4240963762c106426fa7811729"><code>d950681</code></a> [2021-02-12T03:20:39Z] [CI] Cap maximum Sphinx version</li>
+</ul></li>
+<li><a href="https://github.com/Cantera/cantera/pull/975">#975</a>
+<ul>
+<li><a href="https://github.com/cantera/cantera/commit/4f265d11a7b2613d75f3d0794f98460c345d28e4"><code>4f265d1</code></a> [2021-02-10T01:45:15Z] [Doc] Fix missing Python class member documentation</li>
+</ul></li>
 <li><a href="https://github.com/Cantera/cantera/pull/974">#974</a>
 <ul>
 <li><a href="https://github.com/cantera/cantera/commit/6ce695d96d7bbbcc59bdc42825e9fab413ffe430"><code>6ce695d</code></a> [2021-02-07T21:29:52Z] Bump version to 2.5.0</li>
@@ -2528,10 +2565,6 @@
 <li><a href="https://github.com/Cantera/cantera/pull/557">#557</a>
 <ul>
 <li><a href="https://github.com/cantera/cantera/commit/a1f9a178e0d2ea76d924c8dd3b035bce919f80c6"><code>a1f9a17</code></a> [2018-08-27T19:17:44Z] Correct doxygen string for SRI reactions</li>
-</ul></li>
-<li><a href="https://github.com/Cantera/cantera/pull/555">#555</a>
-<ul>
-<li><a href="https://github.com/cantera/cantera/commit/8f2468da525ca7ab96a0fabf96c493b429fd522d"><code>8f2468d</code></a> [2018-08-23T21:24:53Z] [SCons/Doc] Fix installation of Doxygen docs</li>
 </ul></li>
 <li>No Associated Pull Request
 <ul>
