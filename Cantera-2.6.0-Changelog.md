@@ -1,4 +1,3 @@
-## Cantera 2.6.0 Changelog
 This list is organized by pull request and includes all changes since Cantera 2.5.1.
 - [#1227](https://github.com/Cantera/cantera/pull/1227) Multicomponent diffusion coefficient documentation.
   - [`cd98c25`](https://github.com/cantera/cantera/commit/cd98c25c59fa62697277a5944f4781e87d786215) [2022-03-24T01:51:47Z] Multicomponent diffusion coefficient documentation
