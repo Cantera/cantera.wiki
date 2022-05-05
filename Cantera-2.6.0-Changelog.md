@@ -1,4 +1,170 @@
 This list is organized by pull request and includes all changes since Cantera 2.5.1.
+
+- [#1267](https://github.com/Cantera/cantera/pull/1267) Release 2.6.0
+  - [`9573e6b`](https://github.com/cantera/cantera/commit/9573e6b1e1097dca3bf86da37726333ab62663bb) [2022-04-30] Bump version to 2.6.0
+  - [`265c152`](https://github.com/cantera/cantera/commit/265c1525b033733f4f017bbd4db207299b9d315d) [2022-04-30] Update code of conduct badge
+  - [`1026a8e`](https://github.com/cantera/cantera/commit/1026a8ebfbea3428c26116a5eafb3d8c38385147) [2022-04-30] Update README installation section
+- [#1268](https://github.com/Cantera/cantera/pull/1268) [SCons] Display SCons version
+  - [`f4810d2`](https://github.com/cantera/cantera/commit/f4810d2ef259d1d1b6f803234f52fa6ab15dbc96) [2022-05-01] [SCons] Display SCons version
+- [#1264](https://github.com/Cantera/cantera/pull/1264) Add Peng-Robinson and fix plasma references in Sphinx
+  - [`227745e`](https://github.com/cantera/cantera/commit/227745ee225220798f1ee88439371a4b5646fac7) [2022-04-30] [Sphinx] Add Peng-Robinson and fix plasma references
+- [#1265](https://github.com/Cantera/cantera/pull/1265) Fix compatibility with SCons 3.x
+  - [`d7192b7`](https://github.com/cantera/cantera/commit/d7192b734eddf4a231d3b03bbad830ef827c3a14) [2022-04-30] [CI] Pin some builds to SCons 3.1.2
+  - [`8c578d7`](https://github.com/cantera/cantera/commit/8c578d7d11d633a1f0ef09307ebf339f272eb318) [2022-04-30] [SCons] Fix compatibility with SCons 3.x
+- [#1263](https://github.com/Cantera/cantera/pull/1263) Port `lithium_ion_battery.m` to Python
+  - [`1132d40`](https://github.com/cantera/cantera/commit/1132d403b7dbe1625c58228dda76c26915e2450a) [2022-04-30] [UnitTests] Cover exchange current density formulation
+  - [`790a933`](https://github.com/cantera/cantera/commit/790a933b4af9fc46352375fa956f7a0df909cf35) [2022-04-29] [Samples] Port lithium_ion_battery.m to Python
+- [#1255](https://github.com/Cantera/cantera/pull/1255) Update Python docstrings
+  - [`0a7b436`](https://github.com/cantera/cantera/commit/0a7b43668317cca3ef72caf31ede29409b8644e0) [2022-04-30] [Doc] Eliminate 'i.e.' and 'e.g.'
+  - [`65b82b9`](https://github.com/cantera/cantera/commit/65b82b9c372dd2d9fc4d1493dba503b67d74daae) [2022-04-28] [Python/Examples] Improve short summaries used on website
+  - [`cf31f49`](https://github.com/cantera/cantera/commit/cf31f49f3a24dfaafc7ec7501ebd8ef6b2470683) [2022-04-28] Move INSTALL to INSTALL.md
+  - [`1f1fecc`](https://github.com/cantera/cantera/commit/1f1fecccbc31d80dd4eac69593257148f6276b47) [2022-04-28] Fix outdated INSTALL instructions
+  - [`00aa150`](https://github.com/cantera/cantera/commit/00aa150fba197e87027957606243bb4c2c1d2d1e) [2022-04-28] Fix docstring for MultiSpeciesThermo::update_single
+  - [`ae0d361`](https://github.com/cantera/cantera/commit/ae0d361494e47799a7f03e0ab96f4a153165f1f8) [2022-04-28] Fix FlameBase X, Y, and concentrations docstrings
+  - [`8690fc1`](https://github.com/cantera/cantera/commit/8690fc191a1627cea862b5e2148383b2d702d896) [2022-04-28] [doc] Add docstrings for undocumented Python methods/properties
+  - [`a4de40a`](https://github.com/cantera/cantera/commit/a4de40a386c29ba9a75fb1730cf73f7c436bff1f) [2022-04-26] [Python/doc] Fix thermal_conductivity docstrings
+  - [`e9e2b0a`](https://github.com/cantera/cantera/commit/e9e2b0a6dc0f85b55226447016b697600070d682) [2022-04-26] [Python/examples] Fix error from using pathlib
+  - [`5f38a07`](https://github.com/cantera/cantera/commit/5f38a072974b09387b66734bd28ee75ad6760f40) [2022-04-26] [doc] Fix broken links to Python member functions
+  - [`e357ba6`](https://github.com/cantera/cantera/commit/e357ba60ece27d0922258e9d65d84e7ab5e79712) [2022-04-26] [doc] Add members from _SolutionBase to Sphinx docs
+- [#1256](https://github.com/Cantera/cantera/pull/1256) Fix bug with electrochemical-legacy
+  - [`d2be7fc`](https://github.com/cantera/cantera/commit/d2be7fc1cbe67e89242163d4d1a1d0b49e21589b) [2022-04-29] [UnitTests] Cover CTI input for electrochemical reactions
+  - [`227188b`](https://github.com/cantera/cantera/commit/227188bde0eca4bc4efeb0e1c724f72f5546fd31) [2022-04-27] Fix bug with electrochemical-legacy
+- [#1261](https://github.com/Cantera/cantera/pull/1261) Direct pip to build in place and not in /tmp
+  - [`b5f2194`](https://github.com/cantera/cantera/commit/b5f21946355b4c2c43852995c7aab637b6b2a789) [2022-04-29] Direct pip to build in place and not in /tmp
+- [#1257](https://github.com/Cantera/cantera/pull/1257) Enforce third-body concentration as argument to falloff_function
+  - [`3c9368b`](https://github.com/cantera/cantera/commit/3c9368bc6a008253f8406cd65a3f13a15f0c174c) [2022-04-29] [UnitTests] Add test for FalloffRate.falloff_function
+  - [`d39c71c`](https://github.com/cantera/cantera/commit/d39c71c1d8ff9c6ef27630828237d8546ebedd45) [2022-04-29] [Kinetics] Make 3rd-body concentration argument mandatory
+- [#1252](https://github.com/Cantera/cantera/pull/1252) `ck2yaml` Strip optional +M from PLOG reactions
+  - [`a394423`](https://github.com/cantera/cantera/commit/a3944235b8a0cdb246fbd308de7baad0535f667d) [2022-04-25] [UnitTests] Test for invalid Plog with explicit 'M'
+  - [`b55fcdc`](https://github.com/cantera/cantera/commit/b55fcdcf974b3b00c5522019079a77e50e496f82) [2022-04-25] [Kinetics] Prevent explicit 'M' in Plog reactions
+  - [`f758b0b`](https://github.com/cantera/cantera/commit/f758b0b5853479923ec28c0f0d3473a111dedf3e) [2022-04-25] [CK] Add optional +M to PLOG input
+  - [`4e02938`](https://github.com/cantera/cantera/commit/4e029385e09f41f8e2b8f34feff30bc4b3f28e3b) [2022-04-25] [ck2yaml] Strip optional +M from PLOG reactions
+- [#1249](https://github.com/Cantera/cantera/pull/1249) Update YAML Sphinx documentation
+  - [`ab8aee9`](https://github.com/cantera/cantera/commit/ab8aee9607dcf24cb98dec78e8997450a39adce5) [2022-04-25] [Sphinx] Add link to phases documentation
+  - [`06107b5`](https://github.com/cantera/cantera/commit/06107b533274a77abce20d2b4fffaf148f45b217) [2022-04-24] [Sphinx] Make reaction rate documentation consistent
+  - [`b093ad8`](https://github.com/cantera/cantera/commit/b093ad8609a8f34cb10ae2f7f7f76281ec21b28b) [2022-04-24] [Sphinx] Update YAML documentation for 'type' entry
+  - [`86e5ed9`](https://github.com/cantera/cantera/commit/86e5ed9fe15a560c6918e2308fb09a2b4fb0bc17) [2022-04-24] [Sphinx] Update YAML documentation for surface reactions
+  - [`65ebc8f`](https://github.com/cantera/cantera/commit/65ebc8f3542da1d1a60d38682337d0a07ec89441) [2022-04-24] [Sphinx] Add Tsang to YAML documentation
+  - [`fb21bd9`](https://github.com/cantera/cantera/commit/fb21bd9acd5c1d0da71b1e252e3572f84d13f318) [2022-04-24] [Sphinx] Fix links after website update
+- [#1250](https://github.com/Cantera/cantera/pull/1250) Add condensed species data for missing T ranges
+  - [`2b111e6`](https://github.com/cantera/cantera/commit/2b111e6744e10963ebeba8a17029735bc79b93df) [2022-04-25] [data] Add condensed species data for missing T ranges
+- [#1190](https://github.com/Cantera/cantera/pull/1190) Plasma phase
+  - [`677558c`](https://github.com/cantera/cantera/commit/677558c55207eb7597f06b394d627ac8744be4fb) [2022-04-22] [plasma] Add YAML docs
+  - [`e1bb478`](https://github.com/cantera/cantera/commit/e1bb478c21e26772fbb119a771be9717dff9b414) [2022-04-21] [plasma] Use a custom exception class for invalid methods
+  - [`f97c87e`](https://github.com/cantera/cantera/commit/f97c87ebd2454d63338c4b9d412d5ed17deac888) [2022-04-18] [plasma] Add 'discretized' to function name
+  - [`02a5860`](https://github.com/cantera/cantera/commit/02a5860bbb4bac87690b5c9853bbb82f0b3d08fe) [2022-04-17] [plasma] add test_add_multiple_electron_species
+  - [`c629988`](https://github.com/cantera/cantera/commit/c62998838a5065309702cff62ff0c584b9b63134) [2022-04-17] [transport] fix electron species index initialization
+  - [`b3aa2f0`](https://github.com/cantera/cantera/commit/b3aa2f054914b8a00ee7f5fae03bd7d86a3f479e) [2022-04-17] [plasma] add key normalize and fix get set parameters
+  - [`22b0772`](https://github.com/cantera/cantera/commit/22b0772b7726e8b4349ef57d3237d7b01e344bff) [2022-04-16] [plasma] add normalizeElectronEnergyDistribution
+  - [`a0ec865`](https://github.com/cantera/cantera/commit/a0ec865a9755cfd5cd1b81e99e9c3c605dd45c02) [2022-04-16] [thermo] Add option of using Simpson's rule for EEDF
+  - [`89dc414`](https://github.com/cantera/cantera/commit/89dc4140fe8374ab41dcbc46102dca2051c3b732) [2022-04-05] [plasma] check for errors in electron energy levels and distribution
+  - [`b440d16`](https://github.com/cantera/cantera/commit/b440d16c078a34e8215838d222af56bf30f1c76a) [2022-03-24] [plasma] add ThermoYamlRoundTrip test
+  - [`5f133ee`](https://github.com/cantera/cantera/commit/5f133eed2824cbfb3cdc8417c578686ce6e9e785) [2022-03-22] [plasma] use raw pointer for get/set methods
+  - [`d69f293`](https://github.com/cantera/cantera/commit/d69f293a275a50229c9d8db8f97ee6ba1809f2f2) [2022-03-22] [plasma] add distribution type and input file parameters
+  - [`1de01a3`](https://github.com/cantera/cantera/commit/1de01a3edd6bab216774e7c030adcb8da9090f42) [2022-03-22] [plasma] add key electron-energy-distribution-function
+  - [`8c8bc2c`](https://github.com/cantera/cantera/commit/8c8bc2c2404a34d9919f0ac75b4513d3fa12e4d2) [2022-03-21] [plasma] use Eigen::ArrayXd for m_electronEnergyLevels
+  - [`e46c22e`](https://github.com/cantera/cantera/commit/e46c22e8d5b4fe7069870daa9cf18c64b87a5a9e) [2022-03-20] [plasma] add functions to manage isotropic shape factor
+  - [`081b70f`](https://github.com/cantera/cantera/commit/081b70f1e11a5768fdd12ba19103cd15cf54f426) [2022-03-20] [plasma] use addSpecies to find electron species index
+  - [`6f07f0c`](https://github.com/cantera/cantera/commit/6f07f0c5138d957d1baaeca2dc396bb072fd83cc) [2022-03-15] [plasma] change name of updateIsotropicElectronEnergyDistribution
+  - [`41d3cb3`](https://github.com/cantera/cantera/commit/41d3cb32feef7a8d1351ee9d0c4f950f49922f28) [2022-03-15] [plasma] abbreviation of calculation (Boltzmann constant)
+  - [`554605f`](https://github.com/cantera/cantera/commit/554605f0151291134e191df226f170d0c4a270c8) [2022-03-09] [plasma] use Eigen::Map
+  - [`f48c027`](https://github.com/cantera/cantera/commit/f48c02741f6acae2332134a035b5ae4be5e23f8e) [2022-03-05] [plasma] Add doxygen docs and move Python functions to ThermoPhase
+  - [`54e3164`](https://github.com/cantera/cantera/commit/54e316470116c9b4ba31bed5e6746dc9b0fa80ea) [2022-03-01] [plasma] move tests to test_thermo.py
+  - [`af58927`](https://github.com/cantera/cantera/commit/af58927c7b2e78f3b5eef70351d9ab5ba8e489b0) [2022-03-01] [plasma] change electronEnergyGrid to Levels
+  - [`5c76008`](https://github.com/cantera/cantera/commit/5c7600854c8173511f41d120bc7620574ed93a2a) [2022-03-01] [plasma] move plasma back to thermo.pyx
+  - [`6375afc`](https://github.com/cantera/cantera/commit/6375afcab32219ae486bb8d7b57191ce38719591) [2022-03-01] [plasma] reduce line length
+  - [`7a09d5a`](https://github.com/cantera/cantera/commit/7a09d5ab80ae5d73ad4ff1fede22e5ab5fa91f73) [2022-02-21] [thermo] update handling of electron temperature
+  - [`75c1406`](https://github.com/cantera/cantera/commit/75c14063e3003434edca9ebff3a2dd37b5d28c2b) [2022-02-28] [plasma] move plasma back to thermo folder
+  - [`5c3bbce`](https://github.com/cantera/cantera/commit/5c3bbcebbd60a9bab80ccec34b675273b40cd9ce) [2022-02-22] [plasma] improve documentation
+  - [`c9dd368`](https://github.com/cantera/cantera/commit/c9dd36842f026d7372c8073f0e79a1afd4eb73ce) [2022-02-21] [thermo] set Te = T when thermo=IdealGas
+  - [`83d8f96`](https://github.com/cantera/cantera/commit/83d8f96903d57cd107d5e4da61d57a09df502009) [2022-02-19] [plasma] remove electron distrb method
+  - [`7b0fe4f`](https://github.com/cantera/cantera/commit/7b0fe4f2dfe606a11199b60ff3e3839b57076266) [2022-02-15] [plasma] use LinSpaced for init grid
+  - [`95d4ba5`](https://github.com/cantera/cantera/commit/95d4ba5226655605172ad5698d7e76a941dfc897) [2022-02-14] add vscode to .gitignore
+  - [`6e36edc`](https://github.com/cantera/cantera/commit/6e36edcb7bfd0a671677e3bc363bfc260ba53a22) [2022-02-13] [plasma] add test_mean_electron_energy
+  - [`41d1853`](https://github.com/cantera/cantera/commit/41d1853f8be860fb8c730f8b4401f4a5cc55e6fb) [2022-02-11] [plasma] change electron thermo model
+  - [`ec1a73e`](https://github.com/cantera/cantera/commit/ec1a73eefa0c4956eb5372f405f7befe83d626ed) [2022-02-11] [plasma] add _updateThermo()
+  - [`bc63b74`](https://github.com/cantera/cantera/commit/bc63b7416f4c354651f61c69946f7aca1f316182) [2022-02-08] [plasma] add documentation
+  - [`f6f05fa`](https://github.com/cantera/cantera/commit/f6f05faf62736b7e83ebe4809530dd0e25dced48) [2022-02-07] [plasma] separate tests for isotropic-velocity and user-specified
+  - [`38cf0b2`](https://github.com/cantera/cantera/commit/38cf0b205041dbb4326964d204a3dee0e08db803) [2022-02-07] [plasma] calculate mean electron energy using trapezoidal rule
+  - [`61899f7`](https://github.com/cantera/cantera/commit/61899f71a3ef18d6075c26f44d4e7f9b77d44de5) [2022-02-07] [plasma] add test_set_electron_energy_distribution
+  - [`fdc5f96`](https://github.com/cantera/cantera/commit/fdc5f9618ea3bacde618ce69c04c3a6a99912b5e) [2022-02-07] [plasma] add get/setElectronEnergyDistrb
+  - [`6906025`](https://github.com/cantera/cantera/commit/6906025d769609a5989b27be87f29d3694e9c508) [2022-02-07] [plasma] add logic for user-specified EEDF
+  - [`9af6261`](https://github.com/cantera/cantera/commit/9af626155da2be92ff335b561806d698f5f0bc5e) [2022-02-05] [plasma] Add class PlasmaPhase with isotropic EEDF
+- [#1248](https://github.com/Cantera/cantera/pull/1248) Fix erroneous temperature ranges in nasa_condensed.yaml
+  - [`af3ed88`](https://github.com/cantera/cantera/commit/af3ed8817f6f2eb85c1d029b31eec6bf1692a88a) [2022-04-23] [data] Add reference information from McBride report
+  - [`984123a`](https://github.com/cantera/cantera/commit/984123aa9a3cedfebf3942bc6ab48f22c8cfa697) [2022-04-20] [data] Fix temperature ranges in nasa_condensed.yaml
+  - [`05ed4b3`](https://github.com/cantera/cantera/commit/05ed4b3d6430dc59fd393a20225c30c2b9dfb0bb) [2022-04-20] [ck2yaml] Add support for format with single intermediate temperature
+  - [`a41522c`](https://github.com/cantera/cantera/commit/a41522c84ebc7342070756ffe45507c89590548e) [2022-04-20] [ck2yaml] Preserve spaces in thermo note
+- [#1242](https://github.com/Cantera/cantera/pull/1242) Add `SolutionArray :set_mixture_fraction` method.
+  - [`08602cd`](https://github.com/cantera/cantera/commit/08602cd97969ad8cfe07277398081238710e7f0c) [2022-04-22] [Test/Cython] Fix assert raises regex
+  - [`e92bad5`](https://github.com/cantera/cantera/commit/e92bad5a23abcf9ab299ad0ab67dd3c4fcca3499) [2022-04-22] [Cython/Test] Use array/regex testing methods
+  - [`15f63e5`](https://github.com/cantera/cantera/commit/15f63e5b8c4eb802afe9bb780180f3493f80a6f5) [2022-04-22] [Cython/Test] Use array tests and regex match
+  - [`2d504a6`](https://github.com/cantera/cantera/commit/2d504a6b89f49f22aaeb0692ab28b355ce471b4b) [2022-04-22] SolutionArray.set_mixture_fraction.py unit test
+  - [`010354b`](https://github.com/cantera/cantera/commit/010354b013e978b4e3fc0206706c4896fff837f7) [2022-04-21] Update broadcasting comment.
+  - [`885c0ef`](https://github.com/cantera/cantera/commit/885c0efcbe00e318d25cb1e3afe8da68b4219845) [2022-04-17] Improve comments in ``composite.py``
+  - [`ec0f4e5`](https://github.com/cantera/cantera/commit/ec0f4e530de34e534b1ee50cf66e3091e9a66f2e) [2022-04-14] Add `SolutionArray :set_mixture_fraction` method.
+- [#1247](https://github.com/Cantera/cantera/pull/1247) YAML surface phase requires kinetics model
+  - [`44bb6ff`](https://github.com/cantera/cantera/commit/44bb6ffe5442bbd5bca4e4d469de82e445949583) [2022-04-19] [UnitTests] Add tests for default surface kinetics
+  - [`112fa2b`](https://github.com/cantera/cantera/commit/112fa2b39c726a2756551ca86a915f2f8b5d7dd8) [2022-04-20] [Input] Require kinetics key if phase has reactions entry
+  - [`649837f`](https://github.com/cantera/cantera/commit/649837fe45e2faaed6c121df23e63c3ca98e3b03) [2022-04-19] [Input] Do not require reactions key if phase has no kinetics entry
+  - [`ba4fa38`](https://github.com/cantera/cantera/commit/ba4fa38e3596ccca6b30c1181d6aed146cf4f671) [2022-04-19] [Kinetics] Make default kinetics type dependent on phase dimensions
+- [#1243](https://github.com/Cantera/cantera/pull/1243) Fix RPATH related issues
+  - [`67bac69`](https://github.com/cantera/cantera/commit/67bac691a14153207683c2b215c54db2511b001a) [2022-04-17] [SCons] Fix site-packages detection with Windows Anaconda
+  - [`287acbb`](https://github.com/cantera/cantera/commit/287acbb3e6a653a119e737cf4775ab8253303203) [2022-04-16] [SCons] Set rpath via Cantera.mak
+  - [`2511421`](https://github.com/cantera/cantera/commit/251142142cf826eda7737cec663f809f439c6395) [2022-04-16] [SCons] Set rpath on macOS shared library
+- [#1072](https://github.com/Cantera/cantera/pull/1072) Extend BinarySolutionTabulatedThermo by tabulated partial molar volumes
+  - [`e7b931b`](https://github.com/cantera/cantera/commit/e7b931b2a38235722bdc1da29aab1ae5f3104161) [2022-04-14] Extend BinarySolutionTabulatedThermo by tabulated molar volumes
+  - [`fda4cc0`](https://github.com/cantera/cantera/commit/fda4cc0b686d14f09c9f834a6bfc7c761755a7a8) [2022-04-13] Extend BinarySolutionTabulatedThermo by tabulated molar volumes
+  - [`0ea1a43`](https://github.com/cantera/cantera/commit/0ea1a439c2dc5e4d29c942417adfd6c388026f73) [2022-04-06] Extend BinarySolutionTabulatedThermo by tabulated molar volumes
+  - [`c748b09`](https://github.com/cantera/cantera/commit/c748b09e103629d8a8e9dd2c53379fe9caa52b50) [2021-08-06] Extend BinarySolutionTabulatedThermo by tabulated partial molar volumes
+  - [`7e30911`](https://github.com/cantera/cantera/commit/7e30911221ba915ffb99d829a6b1248c1bd16f57) [2021-07-13] Extend BinarySolutionTabulatedThermo by tabulated partial molar volumes
+- [#1241](https://github.com/Cantera/cantera/pull/1241) Fix missing files in MSI
+  - [`6200ea0`](https://github.com/cantera/cantera/commit/6200ea04dd5664b2db8b9a249e19cf15bb8103b4) [2022-04-10] [SCons] Fix missing files in MSI
+- [#1240](https://github.com/Cantera/cantera/pull/1240) Fix python-minimal installation issues
+  - [`f966864`](https://github.com/cantera/cantera/commit/f96686475c85c234db9d237d0c9ad7f998061247) [2022-04-10] Bump version to 2.6.0b2
+  - [`da3985a`](https://github.com/cantera/cantera/commit/da3985aceb02b6cf42b88a5d4913f70fc0aff101) [2022-04-10] [SCons] Prevent aggressive pip uninstallation of cantera-minimal
+  - [`903c184`](https://github.com/cantera/cantera/commit/903c184fd22c493d9ac4f583e2809aecf14addb9) [2022-04-10] [SCons] Fix python_prefix/prefix handling for minimal Python module
+- [#1239](https://github.com/Cantera/cantera/pull/1239) Prevent aggressive pip uninstallation of existing package
+  - [`0d29d6a`](https://github.com/cantera/cantera/commit/0d29d6a51ca1148441365d13d3c518033c175b7f) [2022-04-06] [SCons] Prevent aggressive pip uninstallation of existing package
+- [#1236](https://github.com/Cantera/cantera/pull/1236) Fix/deprecate 'from_pandas' interface
+  - [`01b1a4b`](https://github.com/cantera/cantera/commit/01b1a4b557dfbbec72c29bdcd9653cb7c5b88a82) [2022-04-05] [Python] Disable FlameBase.from_pandas
+- [#1234](https://github.com/Cantera/cantera/pull/1234) Add keywords to examples
+  - [`b4616ef`](https://github.com/cantera/cantera/commit/b4616ef3211a9d1c36f5a32edd5caae85498608e) [2022-04-03] Allow running example-keywords.py from any location
+  - [`2566df0`](https://github.com/cantera/cantera/commit/2566df02abb33b34876bccbbe70773fa91c040c2) [2022-04-02] Add CI test for keywords in examples
+  - [`720df8f`](https://github.com/cantera/cantera/commit/720df8fbd0688943c55c05aea7f311458432dfd5) [2022-04-02] Add explicit list of example files with no keywords
+  - [`8187a86`](https://github.com/cantera/cantera/commit/8187a86aa8a340795aedb039139d0a89c5f1f947) [2022-04-02] Add ability to compare against known keywords
+  - [`ff29637`](https://github.com/cantera/cantera/commit/ff29637aa438c431e1163c3203d04588e136af58) [2022-04-02] Add keywords to Fortran examples
+  - [`9b8212c`](https://github.com/cantera/cantera/commit/9b8212ceb07256f88ff1ac80c0c31e51e4d890fc) [2022-04-02] Add keywords to C++ examples
+  - [`bc24b96`](https://github.com/cantera/cantera/commit/bc24b96bb32b28b867f79a3bd25d7e1133feb934) [2022-04-02] [Doc] Add a script for parsing example keywords
+  - [`b84a9ce`](https://github.com/cantera/cantera/commit/b84a9ce8e263319485bc1fbd7aeac6d9b1f7906d) [2022-03-30] Add keywords to Matlab examples
+  - [`ce4c043`](https://github.com/cantera/cantera/commit/ce4c043ec148efa637c62d4f6d0b7ec4db95cd32) [2022-03-28] Add keywords to Python examples
+- [#1232](https://github.com/Cantera/cantera/pull/1232) Fix building sdist and wheels and conda packages
+  - [`6102cd5`](https://github.com/cantera/cantera/commit/6102cd5416ff517e87b24cf1a095ceb0a0fbbf55) [2022-03-30] [SCons] Only resolve prefix if stage_dir isn't set
+  - [`b99d510`](https://github.com/cantera/cantera/commit/b99d510e491a567d33f33f14f6b25789fac29264) [2022-03-30] Add a docstring to DefineDict in the sdist builder
+  - [`30a397a`](https://github.com/cantera/cantera/commit/30a397af8a35c5d276294e3a568a7ce384a4ab5b) [2022-03-29] [sdist] Reduce wheel size on Linux
+  - [`ad50605`](https://github.com/cantera/cantera/commit/ad50605382c85897908d5cd820a8a1a6a1a97994) [2022-03-29] [sdist] Fix platform-dependent sdist
+  - [`ab6831b`](https://github.com/cantera/cantera/commit/ab6831b2bb3bdc5188f24763cdf156e8b5d05816) [2022-03-29] [SCons] Fix config options for sdist
+  - [`9483511`](https://github.com/cantera/cantera/commit/9483511e60995c079a27b93aff2afe918354bc95) [2022-03-29] [Cython/Test] Fix tests writing to local directory
+  - [`56bf455`](https://github.com/cantera/cantera/commit/56bf45578af8ed5f3bd999bc0d1b56f8874b737d) [2022-03-29] [Cython] Allow instances of Path in write_yaml
+  - [`957376b`](https://github.com/cantera/cantera/commit/957376b00633179b8eadfbf64d2f84ddb709b6f4) [2022-03-29] [CI] Fix name of versioned Boost folder
+- [#1229](https://github.com/Cantera/cantera/pull/1229) Fix build issues - macOS rpath, wheel paths, missing pytest
+  - [`60d56e1`](https://github.com/cantera/cantera/commit/60d56e1f5acc455aa651cd860d0c15c300873516) [2022-03-29] Eliminate NEEDS_GENERIC_TEMPL_STATIC_DECL
+  - [`d30b76a`](https://github.com/cantera/cantera/commit/d30b76a96a8e31a7cc9ca74596ec1032e435aa88) [2022-03-29] Fix errors due to setuptools 61.0
+  - [`af4fbd2`](https://github.com/cantera/cantera/commit/af4fbd25ea7423507020deb2b459c9913332873e) [2022-03-27] Suppress ctml_writer deprecation warnings during build
+  - [`308bffd`](https://github.com/cantera/cantera/commit/308bffd28319a2d8faa919eab93eac354ca472fe) [2022-03-27] Fix MSVC warning about mismatched qualifiers
+  - [`f0ec6bb`](https://github.com/cantera/cantera/commit/f0ec6bb67d14455f2cb66dd83b51bff234a64d4b) [2022-03-27] [CI] Pin jinja2 to fix incompatibility with Sphinx<4.0
+  - [`61c59bd`](https://github.com/cantera/cantera/commit/61c59bd15f8f15f522bcb095a72af827ac761039) [2022-03-26] [SCons] Provide better error message when pytest is missing
+  - [`b8a44ba`](https://github.com/cantera/cantera/commit/b8a44ba3f7a27d6d55a7a7f84a00e1b1c9a4a52d) [2022-03-26] [SCons] Fix RPATH linkage on macOS
+  - [`749d024`](https://github.com/cantera/cantera/commit/749d0244e4c191af77738070d32375e60cca9cd4) [2022-03-26] [SCons] Determine name of macOS wheel in advance
+  - [`1bed0f9`](https://github.com/cantera/cantera/commit/1bed0f9b565e9a0bc25886b818c626ec89c31905) [2022-03-26] [SCons] Fix expected name of .whl file
+  - [`cc80e5b`](https://github.com/cantera/cantera/commit/cc80e5bff15eb6d0b5a19bf6cb65580da67acaa3) [2022-03-26] [SCons] Fix linking to system version of fmt
+- [#1231](https://github.com/Cantera/cantera/pull/1231) Documentation updates
+  - [`04142f6`](https://github.com/cantera/cantera/commit/04142f6c0c7683a1af89b455f4d7806a7a6e0971) [2022-03-27] Add YAML docs for two-temperature-plasma reaction
+  - [`af9352f`](https://github.com/cantera/cantera/commit/af9352f8716bb3622b7ea80006f859411e4b59c2) [2022-03-27] [Examples] Provide extended description for website
+  - [`6d30c59`](https://github.com/cantera/cantera/commit/6d30c591f6fe2f0fbfdb8d0e2fc67f70b70a2d67) [2022-03-27] [Doc] Clarify rationale for ArrheniusRateBase._cinit
+  - [`78d7b10`](https://github.com/cantera/cantera/commit/78d7b102f0de40fa3efe8dd7def576c8e16bd89e) [2022-03-27] [Doc] Fix links in TwoTempPlasmaRate constructor
+  - [`05ab780`](https://github.com/cantera/cantera/commit/05ab7800f15b9287945568b9c36150275c621014) [2022-03-27] [Doc] Describe list-based format for coverage dependencies
+  - [`f6aae83`](https://github.com/cantera/cantera/commit/f6aae83228eecd3016b2333a32c44718052e863b) [2022-03-27] [Examples] dusty_gas.py requires Cantera 2.6.0
 - [#1227](https://github.com/Cantera/cantera/pull/1227) Multicomponent diffusion coefficient documentation.
   - [`cd98c25`](https://github.com/cantera/cantera/commit/cd98c25c59fa62697277a5944f4781e87d786215) [2022-03-24] Multicomponent diffusion coefficient documentation
 - [#1200](https://github.com/Cantera/cantera/pull/1200) [kinetics] fix TwoTempPlasma documentation
