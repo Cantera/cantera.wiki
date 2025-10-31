@@ -1,0 +1,1010 @@
+This list is organized by pull request and includes all changes since Cantera 3.1.0.
+
+- [#1828](https://github.com/Cantera/cantera/pull/1828) Fix SUNDIALS 7.x compatibility/library list checks
+  - [`6e00275`](https://github.com/cantera/cantera/commit/6e0027548cf295bd478b8acfe34816f2db6dd58b) Fix SUNDIALS 7.x compatibility/library list checks
+- [#1831](https://github.com/Cantera/cantera/pull/1831) Minor documentation updates
+  - [`271b27d`](https://github.com/cantera/cantera/commit/271b27d4f02958ac534cc0ba176b8c37b06b45ba) [Doc] Fix some formatting errors
+  - [`697a34f`](https://github.com/cantera/cantera/commit/697a34f6b6af9ede5e351427853e0fb93f735451) [Doc] Correct limitations of PyPI packages
+  - [`7c24ac7`](https://github.com/cantera/cantera/commit/7c24ac7bf11091e667490b6940328d472dd203a5) [Doc] Update a few steps in the release checklist
+  - [`b7f0e7d`](https://github.com/cantera/cantera/commit/b7f0e7d46636ab8acadb03a330778e5c34cc133d) [CI] Correct output directory for archived API docs
+- [#1833](https://github.com/Cantera/cantera/pull/1833) Remove deprecated code and update required dependency versions
+  - [`8154e07`](https://github.com/cantera/cantera/commit/8154e076025133650bdbc7c2869060f3870dd451) Bump version to 3.2.0a1
+  - [`12f244d`](https://github.com/cantera/cantera/commit/12f244d4405ace0c184588ba38cc4cd41f77c311) Delete code marked for removal after Cantera 3.1
+  - [`5814fa2`](https://github.com/cantera/cantera/commit/5814fa245a10ed604cf9899c6e59c9256ebfcbc0) Drop support for Python 3.8 and 3.9
+  - [`d0f084c`](https://github.com/cantera/cantera/commit/d0f084c4c0d65e20c9bcfc3c734afa7c0086edd5) [Numerics] Fix duplicate initialization of IdasIntegrator::m_linsol_m…
+  - [`99da28b`](https://github.com/cantera/cantera/commit/99da28b0b8196ba4bb9a405e8f14fdf9aa6f4409) Drop support for SUNDIALS 3.x and 4.x
+  - [`0ec9924`](https://github.com/cantera/cantera/commit/0ec992495a1b91adf33fe70f7dd4beee01d50620) Drop support for {fmt} 6.x and 7.x
+  - [`b328752`](https://github.com/cantera/cantera/commit/b3287526a19b5fff02a57a4b6c5fa0cc93301b73) Drop support for ruamel.yaml < 0.17.16
+  - [`3de0273`](https://github.com/cantera/cantera/commit/3de02733653fa5b3e4439da08d4a68f55554090c) Drop support for numpy<1.21
+  - [`814383a`](https://github.com/cantera/cantera/commit/814383a6df267735577c4a2b4c6e37d59ecc7b35) [Doc] Update minimum Ubuntu/Debian/Visual Studio verisons
+  - [`7e7d0cc`](https://github.com/cantera/cantera/commit/7e7d0cc3e28ea53320741e79c749dc1ef920aa08) Require .NET 8.x for .NET interface
+  - [`1f2b19b`](https://github.com/cantera/cantera/commit/1f2b19b76ee9f4943bb21d49e19e7c7863538317) Drop support for SCons 3.x
+  - [`9332919`](https://github.com/cantera/cantera/commit/933291999be928892b2843933d542f0617815c1e) [CI] Fix missing 'packaging' module
+  - [`d78e057`](https://github.com/cantera/cantera/commit/d78e05717ec50b50ea48cb490d5fda7d1b95e60b) [Doc] Remove obsolete "work in progress" admonition
+  - [`3d0c126`](https://github.com/cantera/cantera/commit/3d0c1268c2e2d64ae55f6bd51c1db168086bd99e) [CI] Use OpenBLAS on Ubuntu runners
+- [#1834](https://github.com/Cantera/cantera/pull/1834) [C++] Explicitly define copy constructor for AnyBase
+  - [`2e0d8ac`](https://github.com/cantera/cantera/commit/2e0d8acddc325a0193565a05427a0c827a5107bc) [C++] Explicitly define copy constructor for AnyBase
+- [#1837](https://github.com/Cantera/cantera/pull/1837) Simplify Molar Mixture Properties
+  - [`7eaff30`](https://github.com/cantera/cantera/commit/7eaff30f0fa4c5aa0fcb59fc7434ed84e274595c) [base] Add Solution::adjacentName
+  - [`5821d1d`](https://github.com/cantera/cantera/commit/5821d1d643ed060af4393149bb237b1256cea45a) [thermo] Use common work vector
+  - [`edf49ce`](https://github.com/cantera/cantera/commit/edf49ced84d81bb910f56a557b4bba49a84f687b) [thermo] Remove redundant enthalpy_mole methods
+  - [`b7051aa`](https://github.com/cantera/cantera/commit/b7051aa86e4f01792446e6a7e29341b8708faefb) [thermo] Remove redundant entropy_mole methods
+  - [`ba0b9fc`](https://github.com/cantera/cantera/commit/ba0b9fc5c7465b13563c06fd699327c5214039dd) [thermo] Remove redundant cp_mole methods
+  - [`55b6102`](https://github.com/cantera/cantera/commit/55b61023e06798968fd7e17746baf7690350ddeb) [thermo] Remove redundant gibbs_mole methods
+  - [`37f3b61`](https://github.com/cantera/cantera/commit/37f3b6192b01cf82b930246d6513753158f8bc6d) [thermo] Remove redundant calcDensity code
+  - [`390b665`](https://github.com/cantera/cantera/commit/390b665beb8d64d50194bc608e367130d8d45786) [thermo] Improve exception handling
+  - [`9aff622`](https://github.com/cantera/cantera/commit/9aff622c58f66eaa433f7b906387ff39394667dc) [docs] Add missing doxygen decorators
+  - [`53a2d7e`](https://github.com/cantera/cantera/commit/53a2d7e2822446d920e27a5f0cda94fccbd56a5c) [docs] Fix doxygen inconsistency
+  - [`10d7754`](https://github.com/cantera/cantera/commit/10d775495d6f61d295041c300b35eb221e62f522) Address review comments
+- [#1840](https://github.com/Cantera/cantera/pull/1840) [Python] Fix unordered SolutionArray append
+  - [`e647b9d`](https://github.com/cantera/cantera/commit/e647b9de63210f974bd65730f37ff1f6cf79b2e6) [Python] Fix unordered SolutionArray append
+- [#1835](https://github.com/Cantera/cantera/pull/1835) Experimental `clib` from doxygen
+  - [`2a43239`](https://github.com/cantera/cantera/commit/2a432397f4766cbccde31e12dc169fdc87aea350) [SCons] Enable clib_experimental flag
+  - [`8108067`](https://github.com/cantera/cantera/commit/81080674697ccd28a469e21d6ebe5c22460843c1) [doxygen] Exclude clib_experimental paths
+  - [`77f639d`](https://github.com/cantera/cantera/commit/77f639df400a64f31c536c3948f3f7147d43fbe9) [sourcegen] Switch sourcegen utility to argparse
+  - [`88b1c8f`](https://github.com/cantera/cantera/commit/88b1c8f3b1b176c675c230634e9d721b7bc725fb) [sourcegen] Add option for CLib
+  - [`55c22ad`](https://github.com/cantera/cantera/commit/55c22ad5be4b487b1ce89207b4bc91f187f89866) [sourcegen] Add YAML header configurations
+  - [`73d29ad`](https://github.com/cantera/cantera/commit/73d29ad4b034930b195a5cec9bd03423d68ec0aa) [sourcegen] Parse tagfile and add jinja templates
+  - [`138bb1b`](https://github.com/cantera/cantera/commit/138bb1b29c59ff302b5a3639a67c584b6e86a23c) [sourcegen] Get doxygen tag information
+  - [`786d0e9`](https://github.com/cantera/cantera/commit/786d0e99507fc3973f4f88cb8f47d0b16b0c4c8e) [sourcegen] Add doxygen tag lookup
+  - [`e290734`](https://github.com/cantera/cantera/commit/e290734d52bec8af5ac61cf917707b375d09e2a8) [sourcegen] Add CLib crosswalks and output
+  - [`4b2387f`](https://github.com/cantera/cantera/commit/4b2387ff52a3798e343c8cb7a8ee61500e23b845) [sourcegen] Generate headers via YAML
+  - [`b3114a6`](https://github.com/cantera/cantera/commit/b3114a69ed6295b00a3609426190eec9914d5ea1) [sourcegen] Annotated Func objects
+  - [`a815aa5`](https://github.com/cantera/cantera/commit/a815aa58169fb9cec73294a38dac41e708a3f12a) [sourcegen] Add YAML scaffolder for debugging
+  - [`03c2fd8`](https://github.com/cantera/cantera/commit/03c2fd8213e26e10eb74269a41c35d7c96058ee3) [sourcegen] Generate CLib implementation files
+  - [`a912ed0`](https://github.com/cantera/cantera/commit/a912ed09d622d8acc0ef9020419d78d80751c85a) [sourcegen] Improve data flow and logger output
+  - [`51f3c35`](https://github.com/cantera/cantera/commit/51f3c35d8dcb48031df437904e51dd7ae8c1641f) [sourcegen] Improve HeaderFileParser method names
+  - [`82b476b`](https://github.com/cantera/cantera/commit/82b476bf17ca8ac0abcb18a05003e9acb7627a51) [sourcegen] Improve location of constructors
+  - [`7e8150c`](https://github.com/cantera/cantera/commit/7e8150c6aa8b4ee8fd840a0ca3cb28d1f3550162) [sourcegen] Add common CLib definitions
+  - [`23ae2e3`](https://github.com/cantera/cantera/commit/23ae2e3062a86572c1d0fbc7ebb3a34a993a7ee2) [sourcegen] Generate simple CLib getters/setters
+  - [`1608f8c`](https://github.com/cantera/cantera/commit/1608f8c659c2e243288e508057adf266221fda4f) [sourcegen] Improve autodetection based on YAML input
+  - [`1b75f53`](https://github.com/cantera/cantera/commit/1b75f53f742cc88d408eb9985c183c3661d23f3e) [sourcegen] Improve setter/getter code generation
+  - [`4da9f87`](https://github.com/cantera/cantera/commit/4da9f873c013709ac07b41c012e8e909ad33be39) [sourcegen] Simplify recipes
+  - [`d672ef4`](https://github.com/cantera/cantera/commit/d672ef4f39444ac7efdce8b3650f5d4287397762) [sourcegen] Add remaining CLib scaffolders
+  - [`155c014`](https://github.com/cantera/cantera/commit/155c0149643fd57d7addd3188c2c60d9c6875047) [sourcegen] Simplify code and templates
+  - [`a9932ba`](https://github.com/cantera/cantera/commit/a9932baccca00b14b13981181465c15c0d54f255) [sourcegen] Add includes
+  - [`5b4a17e`](https://github.com/cantera/cantera/commit/5b4a17e3e84f64eb9cedc63dcced9b682597e675) [sourcegen] Add service methods
+  - [`bc06c69`](https://github.com/cantera/cantera/commit/bc06c694dd187eaa97432420bc3a250184cd1ae1) [sourcegen] Add main CLib header
+  - [`69bf4ce`](https://github.com/cantera/cantera/commit/69bf4ce8202ea30cd727d59eb8283859392bbcc1) [sourcegen] Add verbosity option to sourcegen
+  - [`7ed9065`](https://github.com/cantera/cantera/commit/7ed9065a6e2dea1eed1907d1db48be4732626aed) [sourcegen] Improve YAML source generator
+  - [`e41ad69`](https://github.com/cantera/cantera/commit/e41ad6927573bbb9298327e9ff2d0f18851baf3b) [sourcegen] Improve CLib source generator
+  - [`8950275`](https://github.com/cantera/cantera/commit/895027557b5d6598050eefc0cb90aee50048ebca) [sourcegen] Implement reserved CLib methods
+  - [`3110b30`](https://github.com/cantera/cantera/commit/3110b30982d0f52464a7a040b3a13153a581053c) [sourcegen] Improve nomenclature and fix glitches
+  - [`bb41b2e`](https://github.com/cantera/cantera/commit/bb41b2edbf1b2e5ee6444c8217a449b066667b9f) [sourcegen] Document/simplify YAML specifications
+  - [`aff31f8`](https://github.com/cantera/cantera/commit/aff31f8064fa55fa79c1c413a21143bfec7b61c9) [sourcegen] Use xml.etree to parse XML
+  - [`d932756`](https://github.com/cantera/cantera/commit/d932756489b218ea74dd7673b8d3116426d4b693) [sourcegen] Add vector<shared_ptr<T>> handling
+  - [`0200eaf`](https://github.com/cantera/cantera/commit/0200eafe06dee1a1a6938d8059712eed222422fa) [sourcegen] Specify docstring as field
+  - [`b8a3fcc`](https://github.com/cantera/cantera/commit/b8a3fcc2cc5c542979c7b50b336bbd395e3340b4) [sourcegen] Handle custom code
+  - [`f3dd336`](https://github.com/cantera/cantera/commit/f3dd336cb4adde811fda56a4ede7e951ee157d74) [unittests] Add googletests for clib_experimental
+  - [`5ac59ed`](https://github.com/cantera/cantera/commit/5ac59ed0f067cb53f5640cc1b221635e19e26e35) [sourcegen] Improve type hinting
+  - [`5c78f2f`](https://github.com/cantera/cantera/commit/5c78f2fb80bc7d11fa81e99ddaac1389fdd9b6f7) [sourcegen] Clarify output file name
+  - [`c426d30`](https://github.com/cantera/cantera/commit/c426d301c8a9a591f6789ec93b40f80603c06d01) [CI] Add clib_experimental tests to workflow
+- [#1841](https://github.com/Cantera/cantera/pull/1841) Ensure correct transport model in 1D set_initial_state
+  - [`1e01988`](https://github.com/cantera/cantera/commit/1e01988f7522fdb84e07d900ad9bcfac70e49026) [base] Add transportModel getter to Solution API
+  - [`74d36c7`](https://github.com/cantera/cantera/commit/74d36c7b4bab014f7687e7bc7b35f0b70a6a83a6) [1D] Ensure fromArray uses correct transportModel
+  - [`d95269e`](https://github.com/cantera/cantera/commit/d95269ed6925c1d9970fdb408cfd736a1d946725) [Python] Replace legacy transport model setter
+  - [`89e4e31`](https://github.com/cantera/cantera/commit/89e4e31e59d715fd7bccc4f9d56ae74be508bbb9) [SolutionArray] Preserve transport model
+  - [`9c3a57c`](https://github.com/cantera/cantera/commit/9c3a57c8be15131c1a994c077d87c324400580a3) [unittests] Cover transport model updates
+- [#1844](https://github.com/Cantera/cantera/pull/1844) Replace non-functional Boost download URLs
+  - [`37db019`](https://github.com/cantera/cantera/commit/37db019d7b2508f1374ab1f0555f49e87cbdb50d) [CI] Replace non-functional Boost download URLs
+- [#1731](https://github.com/Cantera/cantera/pull/1731) Enhance the PlasmaPhase to use the cross section data with an example of calculating the elastic collision energy loss rate
+  - [`22641c0`](https://github.com/cantera/cantera/commit/22641c082613dc6c36a906a9e3d143d337856aea) [phase] make PlasmaPhase using collisions and add the method to set i…
+  - [`0b7a3da`](https://github.com/cantera/cantera/commit/0b7a3da379374e12c88a7dcc781e35dc5e27e707) [plasma] fix the documentation
+  - [`a5fb6eb`](https://github.com/cantera/cantera/commit/a5fb6ebc86a54f0174a7ffe11a48520e26e8cdb1) [plasma] fix the isotropic electron energy distribustion
+  - [`d216c6d`](https://github.com/cantera/cantera/commit/d216c6dc6b0d481ac4f2776d8c00b105e1af15a6) [test] add test_elastic_power_loss
+  - [`b2fd4a0`](https://github.com/cantera/cantera/commit/b2fd4a0166a8ce5c7e9fae7ea041249c60aae6f2) [plasma] fix the failed tests due to m_cs_interp
+  - [`ebab808`](https://github.com/cantera/cantera/commit/ebab80856abbb3b1dcb0213bef2979333478655e) [plasma] add safe guard to prevent negative Te in updateElectronTempe…
+  - [`3ea4cbe`](https://github.com/cantera/cantera/commit/3ea4cbee24e518dbde28a8e38c5e1fdf57f8ba87) [plasma] improve performance of setParamaters and PlasmaPhase constru…
+  - [`f9fc196`](https://github.com/cantera/cantera/commit/f9fc196384fea48234c14e07a3730b72926bbaa6) [plasma] make changing reaction and rate update interpolated cross se…
+  - [`573e43c`](https://github.com/cantera/cantera/commit/573e43cb7c98dcc542f9f357a9500cfacc6bd614) [plasma] fix setIsotropicShapeFactor
+- [#1836](https://github.com/Cantera/cantera/pull/1836) Enable use of different Jacobian implementations with 1D solver
+  - [`b8612a7`](https://github.com/cantera/cantera/commit/b8612a74edebd9fdc8fd1025539402eec75b6ee1) [Numerics] Avoid having MultiJac inherit from BandMatrix
+  - [`bbdc006`](https://github.com/cantera/cantera/commit/bbdc0067b47b5cb78d54e6968ee65e5dc743b6a6) [Numerics] Remove MultiJac argument from MultiNewton methods
+  - [`e94727b`](https://github.com/cantera/cantera/commit/e94727b8e9df1eaf5672e590180b98a8c681e825) [Numerics] Move 1D Jacobian evaluation into OneDim
+  - [`4bb7046`](https://github.com/cantera/cantera/commit/4bb704636aa6da0b9dd062775ee91f97a1eefd50) [Numerics] Make MultiJac an implementation of PreconditionerBase
+  - [`118a49a`](https://github.com/cantera/cantera/commit/118a49a8fe3e3b098479d39f690ad79b41c39173) [Numerics] Enable using AdaptivePreconditioner as OneDim linear solver
+  - [`a3b1765`](https://github.com/cantera/cantera/commit/a3b1765714c8add052f4c14b92f8bf36bd86fe58) [1D] Improve Jacobian by using better choice of perturbation size
+  - [`020c690`](https://github.com/cantera/cantera/commit/020c690c7ef26242512161e4fbbec29b36a1b6cd) Rename PreconditionerBase to SystemJacobian
+  - [`63210c2`](https://github.com/cantera/cantera/commit/63210c2ce3104ab70d2184962f87dcf27d467a8c) [Numerics] Create intermediate class for sparse Jacobians
+  - [`8a863a5`](https://github.com/cantera/cantera/commit/8a863a5ecf042261ae3c21614c63453c9c8878ff) [Numerics] Add EigenSparseDirectJacobian implementation
+  - [`9fa3dda`](https://github.com/cantera/cantera/commit/9fa3dda0a72f52cd8817dc1b4215761194fe0429) [Doc] Update preconditioner/Jacobian docs
+  - [`74340f8`](https://github.com/cantera/cantera/commit/74340f8e03bea7da30b0db70c8720f908733f580) [Numerics] Make sparse Jacobian accessible from Python
+  - [`2928a4e`](https://github.com/cantera/cantera/commit/2928a4e66db470bcb6c8cc20be87d131ff2b6690) [Test] Avoid possible error overwriting existing file
+  - [`5a8cd85`](https://github.com/cantera/cantera/commit/5a8cd8597f25f6d59229a80853c00941b5c03e0e) [1D] Fix accumulation of Jacobian stats
+  - [`5f6cd17`](https://github.com/cantera/cantera/commit/5f6cd17ede867119229ac42b2a4f276b66b3ad99) [Test] Avoid spurious failures of TestFreeFlame.test_converge_adiabtic
+  - [`3dc77c0`](https://github.com/cantera/cantera/commit/3dc77c05052b20cd3605b639420f0793a61f82d3) [1D] Make Jacobian perturbations configurable
+  - [`e383e7b`](https://github.com/cantera/cantera/commit/e383e7b16e0e46e8a505453b5ceecc48c8d627da) [Test] Add tests for new 1D Jacobian options
+  - [`fdca602`](https://github.com/cantera/cantera/commit/fdca60242b48fc69c2a2ab2eba9c07962ce9a6a3) Add missing docstrings for SystemJacobian methods
+- [#1842](https://github.com/Cantera/cantera/pull/1842) Autogenerated clib core objects
+  - [`fcca4f4`](https://github.com/cantera/cantera/commit/fcca4f4d658858187d3d1f33ffc1b6bbb26d154d) Ignore Fortran module interface files
+  - [`e72715c`](https://github.com/cantera/cantera/commit/e72715c0ab1985b338c7d9a98466f6a9692f6ed8) [sourcegen] Add Solution methods to clib-experimental
+  - [`c083ad0`](https://github.com/cantera/cantera/commit/c083ad03b9566d8b4f9aa453bf911e74ec247dbc) [sourcegen] Add to clib thermo API
+  - [`7a5114f`](https://github.com/cantera/cantera/commit/7a5114fe0823b63f0ab476297f9ed5711e71fc05) [sourcegen] Add alternative array-getter
+  - [`8ee276b`](https://github.com/cantera/cantera/commit/8ee276b6237ec1b3333fad66f4cceb94cd6fcf45) [sourcegen] Update Kinetics clib API
+  - [`fa3926c`](https://github.com/cantera/cantera/commit/fa3926ca0cb59d62a4a955934f91fe3362c71948) [sourcegen] Update Transport clib API
+  - [`ec9de7c`](https://github.com/cantera/cantera/commit/ec9de7c8970db364ab6a6e12b8383c2a8c22dfe1) [sourcegen] Implement methods for specializations
+  - [`17d4419`](https://github.com/cantera/cantera/commit/17d441901c0cfda044a1900cd1089bdbcccc5998) [mix] Make API usable by clib
+  - [`80aa8a0`](https://github.com/cantera/cantera/commit/80aa8a05e758cad3ba314d4e63aa1ca96de0934e) [sourcegen] Add API for MultiPhase
+  - [`40ea1c4`](https://github.com/cantera/cantera/commit/40ea1c40a96ae2e24850168f24d73e574dc179b1) [clib] Add ReactionCabinet
+  - [`e00d704`](https://github.com/cantera/cantera/commit/e00d7043d066b0ab5f9fd9e7981f846c2fd733a9) [sourcegen] Add clib Reaction API
+  - [`be67f33`](https://github.com/cantera/cantera/commit/be67f33e5f270a5ca06fc6bf8f7891b205eacfd0) [sourcegen] Implement default constructors
+  - [`21ca5e1`](https://github.com/cantera/cantera/commit/21ca5e1b26c052605eff1a318339439f6e4e14ec) [sourcegen] Add missing service methods
+  - [`eb8d659`](https://github.com/cantera/cantera/commit/eb8d6595b8acb1e4edcf02d761eff4e08bc18bac) Add IndexError that omits array name
+  - [`fb95f34`](https://github.com/cantera/cantera/commit/fb95f342627d28bc9ef0fa9e0d1548e6952e3c9b) [sourcegen] Differentiate CFunc.uses cases
+  - [`3194402`](https://github.com/cantera/cantera/commit/31944028384d24ce52601862a1e976ec51cde633) [sourcegen] Allow instantiation of other bases
+  - [`f684d85`](https://github.com/cantera/cantera/commit/f684d8594635db2dd69bc5b6cce984c81fd434c6) [Kinetics] Add phase accessor
+  - [`df28364`](https://github.com/cantera/cantera/commit/df28364c1075dbac7fc931d892e3d19c1151b898) [sourcegen] Add remaining functions
+  - [`399d48d`](https://github.com/cantera/cantera/commit/399d48d477620ee4c3471c496e2ef1120e0deee8) [sourcegen] Add to constructor logic
+  - [`e936e26`](https://github.com/cantera/cantera/commit/e936e267da387334054bb492d3158f45ae60afcc) [sourcegen] Split accessor from constructor methods
+  - [`384809f`](https://github.com/cantera/cantera/commit/384809fb86bad9fd5b28d9dccad3c1be5e61c600) [sourcegen] Simplify interface
+  - [`ade965a`](https://github.com/cantera/cantera/commit/ade965a0030a38a58e4ac28d410a3c24cc7ca93d) [sourcegen] Align CLib APIs
+  - [`549bb3f`](https://github.com/cantera/cantera/commit/549bb3f49e7bb3907a36181cbea592305af3e58a) [unittest] Add/split clib-experimental tests
+  - [`e6f3e9d`](https://github.com/cantera/cantera/commit/e6f3e9d4482b2e3d7b64026e62c5427099117ed3) [sourcegen] Simplify orchestrate
+- [#1850](https://github.com/Cantera/cantera/pull/1850) [C++] Fix unsigned integer check in Solution.h
+  - [`dc01810`](https://github.com/cantera/cantera/commit/dc018102fd0a90422ac3447be96bd5b5bb87e852) Fix unsigned integer check in Solution.h
+  - [`fd1a410`](https://github.com/cantera/cantera/commit/fd1a4103c63a55d6e73ef57c98274f43c9e4a137) [C++] Extend IndexError's logic for empty arrays
+- [#1851](https://github.com/Cantera/cantera/pull/1851) Make IndexError consistent
+  - [`0720efb`](https://github.com/cantera/cantera/commit/0720efb02d6e2be83794346d522f0872381aa972) [base] Make IndexError consistent
+- [#1853](https://github.com/Cantera/cantera/pull/1853) Fix E -> Ea in creating-mechanisms.md
+  - [`d095f70`](https://github.com/cantera/cantera/commit/d095f70cc2ee2da5d1eac1e1b70a94c2eef46c17) [docs] Fix E -> Ea in creating-mechanisms.md
+- [#1857](https://github.com/Cantera/cantera/pull/1857) [C++] Provide const access to falloff rate parameters
+  - [`fce3183`](https://github.com/cantera/cantera/commit/fce3183fc5ab2a592ef51b181c9afdbd235997b9) [C++] Provide const access to falloff rate parameters
+- [#1846](https://github.com/Cantera/cantera/pull/1846) Sourcegen CLib edge cases
+  - [`d62b710`](https://github.com/cantera/cantera/commit/d62b710e26a32207bc9be7d03fb8e424bc8d66f2) [kinetics] Add docstrings to ReactionPath
+  - [`1a25513`](https://github.com/cantera/cantera/commit/1a2551397ace486bcef797f7aa9d897fd7dbf56a) [kinetics] Enhance ReactionPathDiagram API
+  - [`bf938fc`](https://github.com/cantera/cantera/commit/bf938fcf27ab27fe2470accd1d5cecaee1e4cf19) [Python] Simplify ReactionPath API
+  - [`288cb28`](https://github.com/cantera/cantera/commit/288cb2803e5d512c4eee26c997752fda9a742e7f) [sourcegen] Implement CLib variable getter
+  - [`b45ef91`](https://github.com/cantera/cantera/commit/b45ef91f18dc00c9f15d699b4e481ddcca6005a4) [sourcegen] Implement CLib variable setters
+  - [`b05a566`](https://github.com/cantera/cantera/commit/b05a566c4c1c4d81120a2b109cfa530d5bdcc30b) [sourcegen] Add ReactionPathDiagram to CLib
+  - [`5db3fd8`](https://github.com/cantera/cantera/commit/5db3fd81073a095bcd6f1976f71b414acb505db2) [sourcegen] Add Cantera constants to CLib
+  - [`d26f8db`](https://github.com/cantera/cantera/commit/d26f8db54b5d62b243306367a3d951be9679b6c9) [sourcegen] Add logger implementation
+  - [`d25eea9`](https://github.com/cantera/cantera/commit/d25eea99609a78129d69ed2198bd67716eb301ee) [unittests] Cover additional CLib cases
+  - [`a131160`](https://github.com/cantera/cantera/commit/a1311600de8239304a4640c7e9c73deb4fb74f0a) [sourcegen] Update README.md
+- [#1861](https://github.com/Cantera/cantera/pull/1861) Fix CI broken by change in wheel name generated by setuptools
+  - [`8c3f464`](https://github.com/cantera/cantera/commit/8c3f464aeb15828dd3007fbcc237d364142dc6dd) [CI] Update for change in wheel name generated by setuptools
+- [#1848](https://github.com/Cantera/cantera/pull/1848) Zerod connector nodes
+  - [`cd5c94b`](https://github.com/cantera/cantera/commit/cd5c94b20bc547a0010956ff7a04754224811ab5) [zeroD] Implement Connector base class
+  - [`8d69195`](https://github.com/cantera/cantera/commit/8d69195247dd6e5ee32e8f3b91633163723dfe4e) [zeroD] Implement ConnectorFactory
+  - [`85444a8`](https://github.com/cantera/cantera/commit/85444a89a0c85c41196e0d90dec362bd54dd82ec) [zeroD] Move newFlowDevice to ConnectorFactory
+  - [`c4de9d6`](https://github.com/cantera/cantera/commit/c4de9d69f617ce324eeb8dd3a3836a1fba00f3fa) [zeroD] Move newWall to ConnectorFactory
+  - [`d6041f2`](https://github.com/cantera/cantera/commit/d6041f20abc089e5a65f18dd7670051dfd01c796) [clib] Switch to ConnectorCabinet
+  - [`ebd50e1`](https://github.com/cantera/cantera/commit/ebd50e13856521f72722354b4adbd0db8eae6c63) [zeroD] Add deprecations
+  - [`36c1d1e`](https://github.com/cantera/cantera/commit/36c1d1ea78e5e92f9675c2041a6d6df0f7f5f2a2) [zeroD] Install Reactors when instantiating connectors
+  - [`e2659f1`](https://github.com/cantera/cantera/commit/e2659f14b6d21743267a91d3af1c09b14146a572) [Python] Derive Wall/FlowDevice from ConnectorNode
+  - [`55f7065`](https://github.com/cantera/cantera/commit/55f7065bb20c300d3d3911f1ec478661437c5136) [zeroD] Add alternative Connector instantiations
+  - [`3f9742d`](https://github.com/cantera/cantera/commit/3f9742dcd099d5814d4e4bbce14e88068d4deb19) [unittests] Improve test-zeroD coverage
+  - [`ddc62da`](https://github.com/cantera/cantera/commit/ddc62da7dfa61a07e7e4f1a2c7dac057269acc45) [clib] Add new Connector functions
+  - [`2d1e7d0`](https://github.com/cantera/cantera/commit/2d1e7d093d048f029578d99a25d8ca0cc4d2d37e) [MATLAB] Use CLib connector functions
+  - [`f6f66d0`](https://github.com/cantera/cantera/commit/f6f66d062e96161fff4e16fa22cbd9f3b4f81876) [clib] Remove obsolete functions
+  - [`0f88eeb`](https://github.com/cantera/cantera/commit/0f88eeb35a11b1bfed61e4e49166280766b289c3) [sourcegen] Add Connector crosswalk
+  - [`f591e44`](https://github.com/cantera/cantera/commit/f591e44abb97dc00b507f729b24139efe21bd5ae) [zeroD] Remove ReactorSurface from wallGroup
+  - [`f3555d4`](https://github.com/cantera/cantera/commit/f3555d40c87a49ff798db0bb0e4659996268f418) [zeroD] Deprecate Wall/FlowDevice factories
+  - [`1263675`](https://github.com/cantera/cantera/commit/12636750f95cb3e9b95f8dc7d791ea23efc95822) [Python] Clarifiy reactor content nomenclature
+  - [`a3eb9cd`](https://github.com/cantera/cantera/commit/a3eb9cd6a2f2a2a7298cb9addc8c9b8dc37ae408) [samples] Add plt.show() to Python samples
+- [#1862](https://github.com/Cantera/cantera/pull/1862) Bump tj-actions/changed-files from 41 to 46 in /.github/workflows
+  - [`f2722da`](https://github.com/cantera/cantera/commit/f2722dadec1f719b97f917ba88ab16f3fa21311e) Bump tj-actions/changed-files from 41 to 46 in /.github/workflows
+- [#1704](https://github.com/Cantera/cantera/pull/1704) Update / Add High pressure transport
+  - [`32dcbb6`](https://github.com/cantera/cantera/commit/32dcbb62278569ede143a54d6fe2f9503463f57f) initial work on transport updates
+  - [`7a1ddc2`](https://github.com/cantera/cantera/commit/7a1ddc205ae9346bf61f5d54616cb8db2440aa37) changed high pressure transport to mixture averaged and added new Chu…
+  - [`b1c1ed4`](https://github.com/cantera/cantera/commit/b1c1ed447e3c8f4e09671036f181900c248f5b32) added a test, and fixed names for transport objects
+  - [`42e582f`](https://github.com/cantera/cantera/commit/42e582f4eeafcb79b62546dffdb66210a6c12761) working Chung method, bug fixes in Lucas method
+  - [`bd37d89`](https://github.com/cantera/cantera/commit/bd37d891bdc332af0a75aea538385e7f597604ee) improvements to docstrings and comments
+  - [`51b499f`](https://github.com/cantera/cantera/commit/51b499faf8eeafaed289412b7bdc606e99ac1c3b) documentation updates
+  - [`ca266ef`](https://github.com/cantera/cantera/commit/ca266ef98a77d97317f7118c4335bd4ad1ffa657) more documentation & reverted Takahashi method to original approach
+  - [`39a8cf4`](https://github.com/cantera/cantera/commit/39a8cf4363471e2a5f9988b69a856dec91ae7bf9) [Doc] Add LaTeX macro file for Doxygen
+  - [`dadacca`](https://github.com/cantera/cantera/commit/dadaccadaff450dd90c09d4c5821314874796952) first pass at review edits
+  - [`c5bfe15`](https://github.com/cantera/cantera/commit/c5bfe15b01ea057bf4baba2d2bfc2917601d1f69) more documentation updates
+  - [`c16b4b0`](https://github.com/cantera/cantera/commit/c16b4b01aa8c3ed5a4fcb738ef0b069b2568dfda) addressing comments, new sample added
+  - [`7a71d34`](https://github.com/cantera/cantera/commit/7a71d3483403d912dc2ccdaf3cb1d97a904dcead) updates for documentation of the Ely and Hanley conductivity implemen…
+  - [`3cc5a85`](https://github.com/cantera/cantera/commit/3cc5a856e0766966ec8068c350b787641055fce0) detailed model description added for ely and hanley thermal conductivity
+  - [`66f67e7`](https://github.com/cantera/cantera/commit/66f67e74a872ba31035a862e2150ff61397f7def) wrapped doxygen comment for thermal conductivity to 88 characters
+  - [`bcf40f5`](https://github.com/cantera/cantera/commit/bcf40f55432047acee8c6927aae7b61402a72bfc) [transport] fixed incorrect equation in binary diffusion coefficient …
+  - [`02f6be8`](https://github.com/cantera/cantera/commit/02f6be8d6e6f08026056882b79def360baae764d) [transport] removed mixture quantity structs and placed values as pri…
+  - [`fecd52e`](https://github.com/cantera/cantera/commit/fecd52e795604789f258c19f7c2c32ea782c7413) [transport] changed the chung name to high-pressure-Chung
+  - [`c1cdc04`](https://github.com/cantera/cantera/commit/c1cdc0473e523735859f8bf76de62d71f9796b49) [transport] added coding to get acentric factor from critical-propert…
+  - [`3dd2e23`](https://github.com/cantera/cantera/commit/3dd2e233bf9ac5044b15f2cf4acde8be441daf79) [transport] added new unit test, updated example, removed old unit te…
+  - [`6183616`](https://github.com/cantera/cantera/commit/6183616b77f7eeed4f5c163fe71ed557b5ba442d) [transport] fixed bug in debye to SI conversion, minor formatting tweaks
+  - [`aabaa31`](https://github.com/cantera/cantera/commit/aabaa319caa71878616d9afc8d944a1ce46e02c6) [transport] minor comment adjustments
+  - [`8af61f9`](https://github.com/cantera/cantera/commit/8af61f999ec7070aeebaf88f21cba38e553413f2) [transport] limited ely/hanley methane correlation to 10,000 Kelvin
+  - [`c7d1033`](https://github.com/cantera/cantera/commit/c7d1033bad7b9ea3a079aad1163887107dcd9b06) [transport] change broken high-pressure test to use RK eos instead of…
+  - [`07801e6`](https://github.com/cantera/cantera/commit/07801e6873cbd2414bd475ed6cefea2fa1418693) [transport] cleaned up ely and hanley conduction, cleaned up docs on …
+  - [`276d352`](https://github.com/cantera/cantera/commit/276d35271aeec78984b72bfe50ef0d6a6eeda2dd) [transport] prevent species that have a=0, b=0 from being used in the…
+  - [`740c42f`](https://github.com/cantera/cantera/commit/740c42fb884ed2c9dfdeae0d979efd9991bf349e) [transport] added new unit test and fixed some issues with unit test …
+  - [`6e73e4d`](https://github.com/cantera/cantera/commit/6e73e4de6b8bc641af0a0b475506eb562991dabb) [transport] fixed whitespace issues
+  - [`f546c90`](https://github.com/cantera/cantera/commit/f546c90b8f523b560fece8a0168b6f4cb7d69093) [transport] fixed unit test failure for transport_models_test, added …
+  - [`16ed161`](https://github.com/cantera/cantera/commit/16ed161490070b047f53a759a577e3e032b71c43) [transport] updated docs on high pressure transport models
+  - [`65c057b`](https://github.com/cantera/cantera/commit/65c057be1f7b32e55cd1dab60cfc8a47aa675727) [transport] added regression-type test for high pressure transport mo…
+  - [`6a577e5`](https://github.com/cantera/cantera/commit/6a577e532dcbe577e97f693dab2e1ff192025ff4) [transport] fixing formatting & removing unused files
+  - [`e178130`](https://github.com/cantera/cantera/commit/e178130af04bd85eb31d112361cbde032f57eef2) [transport] converted list to numpy array in sample
+  - [`edcc49f`](https://github.com/cantera/cantera/commit/edcc49f577e5595e154ba4d6b356b782107aad75) [transport] addressing review comments
+  - [`1bf2474`](https://github.com/cantera/cantera/commit/1bf2474474ec72e245096277800296597cb744c7) [transport] pulled out takahashi correction factors into separate var…
+  - [`db89d70`](https://github.com/cantera/cantera/commit/db89d70df3b8e988a82fb2c117b60eb773f0c193) [transport] added Chung transport to phases.md file
+  - [`b01c19f`](https://github.com/cantera/cantera/commit/b01c19f06adb396da786b16720d9e8ab1e5c2d30) [transport] simplified docstrings for critical property methods
+  - [`5b3b6cb`](https://github.com/cantera/cantera/commit/5b3b6cb2279ec0263e495ed8ab4939f20ed62e45) [transport] added HighPressureGasTransportBase common base class
+  - [`0a7614d`](https://github.com/cantera/cantera/commit/0a7614d858439c260af47266a749a1468d8c8784) [transport] minor capitalization change wilke->Wilke
+  - [`d460559`](https://github.com/cantera/cantera/commit/d460559447492318594d20f12f6d1277c1f71fbb) [transport] fixed incorrect virtual method
+  - [`addbfaa`](https://github.com/cantera/cantera/commit/addbfaac52d9bd6080ced84c6c67dc6de8c1789a) [transport] Formatting cleanup related to high-pressure transport
+- [#1866](https://github.com/Cantera/cantera/pull/1866) [docs] Add link to 3.1 C++ documentation
+  - [`acf3f0e`](https://github.com/cantera/cantera/commit/acf3f0eed2239e2e47fa7573c779d382a2011938) [docs] Add link to 3.1 C++ documentation
+- [#1665](https://github.com/Cantera/cantera/pull/1665) Complete Unit Test Suite for the Matlab Toolbox - Pt.1
+  - [`c76dbfd`](https://github.com/cantera/cantera/commit/c76dbfdc57c284c51072146a0f5c433fd6f2524c) [MATLAB] Added Tests for Kinetics Methods
+  - [`c3c5ad9`](https://github.com/cantera/cantera/commit/c3c5ad9ad6d0022de5c75628229d2c5ed1afc49d) [MATLAB] Changed how coverage setter works for Interface
+  - [`6f653f6`](https://github.com/cantera/cantera/commit/6f653f6fa86122d5c2b01e10dfd3ae75da107144) [MATLAB] Added test data folder to test paths
+  - [`808f671`](https://github.com/cantera/cantera/commit/808f671c7fdb92f76b31b70735ee4b43a10ef6b8) [MATLAB] Additional Kinetics tests
+  - [`e6ab006`](https://github.com/cantera/cantera/commit/e6ab00640b362775dba1b8215cce44c67493cc67) [MATLAB] Fixed a problem with string length
+  - [`8b8be9d`](https://github.com/cantera/cantera/commit/8b8be9d39f6367b1578f45cd005dde84be3563c0) [MATLAB] Moved copy/deleting temporary data files
+  - [`652fc3b`](https://github.com/cantera/cantera/commit/652fc3b95cbb8a4ee1db937c01144670ca090209) [MATLAB] Added tests for duplicate reactions
+  - [`5fb9464`](https://github.com/cantera/cantera/commit/5fb9464f67cf0e90bfe4df950ff67fa790dc3168) [MATLAB] Added Kinetics Repeability tests
+  - [`f1ffb4b`](https://github.com/cantera/cantera/commit/f1ffb4b1f7c0e51c4f9a494f6f9ee064ea33e224) [MATLAB] Moved constants to immutable properties
+  - [`add8f77`](https://github.com/cantera/cantera/commit/add8f779ad85fb64bab8c3412053dfdf91624b74) [MATLAB] Added/Removed files necessary/unnecessary
+  - [`869ffa6`](https://github.com/cantera/cantera/commit/869ffa6bfb6fc72bde10861029b4470ee4b9e7ff) [MATLAB] Added undeclared tests
+  - [`63e7e6f`](https://github.com/cantera/cantera/commit/63e7e6fb5f730885cab8e0b8880800c8b96e5dc6) [MATLAB] Added invalid input tests
+  - [`1380118`](https://github.com/cantera/cantera/commit/13801181da6ec44553db5bf6e0369c87e700dfdf) [MATLAB] Added Functor Tests
+  - [`b118cc4`](https://github.com/cantera/cantera/commit/b118cc4e42eedaa8de134634879fc3780cfa09fd) [MATLAB] Added extra checks in class destructors
+  - [`624d461`](https://github.com/cantera/cantera/commit/624d461f22582ee8b947b8d114850a5cd13624e6) [MATLAB] Added Equilibrium Tests
+  - [`4f03f02`](https://github.com/cantera/cantera/commit/4f03f02bed34b393634e500e9d60c3e283c92be2) [MATLAB] Fixed Issues with Mixture Class
+  - [`3cce5b6`](https://github.com/cantera/cantera/commit/3cce5b6ead9b17dcec4aed4aa6c1407f5f245df1) [MATLAB] Added transportModel property to Solution
+  - [`f6fe6bd`](https://github.com/cantera/cantera/commit/f6fe6bddab9f1171a9175468bfa4a703b7eafb8d) [MATLAB] Added Transport Tests
+  - [`e699bee`](https://github.com/cantera/cantera/commit/e699beeaabe007712bf2aa170f5f1bd33bc749d2) [MATLAB] Modified several paths for Windows
+  - [`83efdfa`](https://github.com/cantera/cantera/commit/83efdfab5927d18f170c9f0a6c4d7262fe38258a) [MATLAB] Modified Readme to Account for BLAS
+  - [`a797e73`](https://github.com/cantera/cantera/commit/a797e73cebc8a0cd744e22535774bc41f4dfc393) [MATLAB]Set LD_PRELOAD for STDCXX/OpenBLAS/LAPACK
+  - [`1db0eeb`](https://github.com/cantera/cantera/commit/1db0eeb1140b1512a995b03e50f540ee727ee28d) [MATLAB] Added code coverage to CI
+  - [`cd394b9`](https://github.com/cantera/cantera/commit/cd394b9340bf79d9143f9b9c53cefb73377197f9) [MATLAB] Renamed ImportPhase
+  - [`7b12f9a`](https://github.com/cantera/cantera/commit/7b12f9ab86c2618f9b5da4af531036b703849c6d) [MATLAB] Added script to run all MATLAB tests
+  - [`3f2057c`](https://github.com/cantera/cantera/commit/3f2057c6ba37d50ecf40955f8a77a10d96cf68ae) [MATLAB] Updated readme
+- [#1876](https://github.com/Cantera/cantera/pull/1876) Fix ck2yaml handling of unnamed surfaces
+  - [`84831a9`](https://github.com/cantera/cantera/commit/84831a9ba6b14c50c17cf4425c91bb53e16d5ba7) [Input] Fix ck2yaml handling of unnamed surfaces
+- [#1858](https://github.com/Cantera/cantera/pull/1858) Fix isotropic electron energy distribution expression
+  - [`e19ac68`](https://github.com/cantera/cantera/commit/e19ac68adb871dab40cac15ba72ebaab6d26757d) [plasma] fix c2 and make shape factor default value one
+- [#1863](https://github.com/Cantera/cantera/pull/1863) Experimental CLib oneD API
+  - [`fe24271`](https://github.com/cantera/cantera/commit/fe2427183acd00ad60531227813810cd5e913655) [sourcegen] Prepare alternate prefix for specializations
+  - [`5883f1b`](https://github.com/cantera/cantera/commit/5883f1b19ac0ffc73ad5d619f158919eaead7cea) [sourcegen] Implement alternative class prefix
+  - [`d8a7835`](https://github.com/cantera/cantera/commit/d8a7835c544dbeea6347bf607799624417914009) [sourcegen] Make output file templates intuitive
+  - [`f20a0a0`](https://github.com/cantera/cantera/commit/f20a0a0ea398efd2fe1e23185c5c798301e6632e) [sourcegen] Add oneD domains
+  - [`d185f1d`](https://github.com/cantera/cantera/commit/d185f1d7d9a6fcfee271e141ec0489a8a36985d9) [sourcegen] Add oneD Sim1D
+  - [`d91a12e`](https://github.com/cantera/cantera/commit/d91a12ed43a397506c8f423afa92760861eedf2a) [oneD] Add newBoundary1D/newFlow1D
+  - [`d15cca3`](https://github.com/cantera/cantera/commit/d15cca32c2847af6fe78f134de606c9c52fc3e18) [oneD] Add newSim1D
+  - [`4c37a91`](https://github.com/cantera/cantera/commit/4c37a9149ea2ee3cab92a014e994b65a7764f851) [oneD] Add setupGrid alternatives
+  - [`3e11269`](https://github.com/cantera/cantera/commit/3e11269dd91e252086b300dac34f62f98552c77d) [sourcegen] Implement missing crosswalks
+  - [`b4656c1`](https://github.com/cantera/cantera/commit/b4656c1e43fecd6553e0a81644fc6be20549bdb8) [sourcegen] Improve naming
+  - [`1f79100`](https://github.com/cantera/cantera/commit/1f791002a2e536d1774a0b78035f57279df5e6d9) [sourcegen] Only use typing-extension if needed
+  - [`5a591f8`](https://github.com/cantera/cantera/commit/5a591f8405a12ba1cddec33b3ff0224759aaa347) [unit-tests] Add 1D tests to experimental CLib
+  - [`5df1765`](https://github.com/cantera/cantera/commit/5df176584ea172c80760eace4e5026a58e68322d) [docs] Add optional dependency
+  - [`e842668`](https://github.com/cantera/cantera/commit/e842668c352d7f33e48d53c0d02fbc6a67e237bc) [sourcegen] Enforce encoding when reading tag files
+  - [`873f6ad`](https://github.com/cantera/cantera/commit/873f6ad8db219f3e66fb302770b9f2e0b39694f9) [CI] Test CLib on multiple OSs
+  - [`1367c9f`](https://github.com/cantera/cantera/commit/1367c9fd4e2705df005e9e650869ecb7b1b0e4fb) [Python] Use newSim1D in Python API
+- [#1864](https://github.com/Cantera/cantera/pull/1864) Update ReactorSurface / generalize ReactorBase
+  - [`97e7c72`](https://github.com/cantera/cantera/commit/97e7c7229e8b88cb36480ccb2df967049712c261) [zeroD] Derive ReactorSurface from ReactorBase
+  - [`609a23f`](https://github.com/cantera/cantera/commit/609a23fee1bb2588631fc197b35781ff230b390c) [zeroD] Add ReactorSurface to ReactorFactory
+  - [`854109b`](https://github.com/cantera/cantera/commit/854109bf48f1298579e131ddd14c9df218c7e098) [zeroD] Unify addSensitivityReaction
+  - [`5730ade`](https://github.com/cantera/cantera/commit/5730ade5e9213eb03f297b6173997863cd5c7b8b) [clib] Remove ReactorSurface
+  - [`445ee80`](https://github.com/cantera/cantera/commit/445ee80eee1b9413cadf9053d1adba64601eb456) [MATLAB] Update ReactorSurface methods
+  - [`817c1c3`](https://github.com/cantera/cantera/commit/817c1c316caba26689692d9b3cdb212517fb5d68) [.NET] Adopt ReactorSurface changes
+  - [`2005ff7`](https://github.com/cantera/cantera/commit/2005ff783e03dbac4a486f4abae63f8732d196a2) [Python] Update ReactorSurface API
+  - [`119af47`](https://github.com/cantera/cantera/commit/119af475b0e74fd80d578bcff47de08b06dc64fe) [zeroD] Deprecate setKinetics
+  - [`84b4130`](https://github.com/cantera/cantera/commit/84b41303e79e7d61a56bbdddbfd1a70a0b356bb4) [zeroD] Move volume setter to Reactor
+  - [`02bee1f`](https://github.com/cantera/cantera/commit/02bee1f1dfa7d65ed07470a6a3b333e7b30802bb) [zeroD] Disable unphysical ReactorSurface methods
+  - [`49d788b`](https://github.com/cantera/cantera/commit/49d788bcd9ab454dad99b1e36e176d3f9607c42d) [zeroD] Fix docstrings
+  - [`b85c698`](https://github.com/cantera/cantera/commit/b85c698aa6454be68de2d2860e9e507d94cb02d9) [zeroD] Avoid unnecessary updates
+  - [`080abd8`](https://github.com/cantera/cantera/commit/080abd82edeeb51aefb729a049a46e69159a8a9b) [zeroD] Avoid shadowed variables/methods
+  - [`75aa314`](https://github.com/cantera/cantera/commit/75aa31493ad49a0bc0a8d5a37bb955929d5ae7a9) [zeroD] Reservoir does not need to be synchronized
+  - [`6bf14c5`](https://github.com/cantera/cantera/commit/6bf14c57d404273b7ec03b7e4e1ac8c8acb66339) [zeroD] Require overrides of syncState
+  - [`0eb7f94`](https://github.com/cantera/cantera/commit/0eb7f942af42fb67c6d0bc46ccb3ab61e2a822b3) [zeroD] Allow for bypassing of intEnergy_mass
+- [#1879](https://github.com/Cantera/cantera/pull/1879) Add sourcegen documentation to Sphinx
+  - [`d06016a`](https://github.com/cantera/cantera/commit/d06016a4c6d7057833b4b6fcfea71c2af56585c6) [sourcegen] Improve YAML source generator
+  - [`e6889d6`](https://github.com/cantera/cantera/commit/e6889d6d99e58e99b9f49d9ceda3efc51d164cb9) [sphinx] Stubs for experimental API documentation
+  - [`a038904`](https://github.com/cantera/cantera/commit/a038904c4420bddd05b01b8f18eb7d4d178f03b4) [sphinx] Add development stubs
+  - [`5d245c7`](https://github.com/cantera/cantera/commit/5d245c751cafb769e7ecd53c38d363c7b2d4a57b) [sphinx] Start moving sourcegen documentation
+  - [`05efb03`](https://github.com/cantera/cantera/commit/05efb03d6b2582585124d87317b187be1d6b4b75) [sphinx] Move .NET specific sourcegen information
+  - [`2af8b83`](https://github.com/cantera/cantera/commit/2af8b83a22c94fa494ba859c6e2a73d0119a1a62) [sphinx] Add CLib documentation details
+  - [`d86f8bc`](https://github.com/cantera/cantera/commit/d86f8bc6518aa870bcddb9f9740624ecdc9b18fd) [sphinx] Improve structure of sourcegen docs
+  - [`7c49cc7`](https://github.com/cantera/cantera/commit/7c49cc78fd7df02813d940f41ad953499a35fb18) [sphinx] Add YAML source generator docs
+  - [`432ab67`](https://github.com/cantera/cantera/commit/432ab67ae7c0fbd849946576a413cc7fa80baa08) [sphinx] Add sourcegen details
+  - [`2b9bfcb`](https://github.com/cantera/cantera/commit/2b9bfcbdb92e9bb7bc20e17f74a0a444f5b54eac) [sphinx] Wrap up sourcegen documentation
+  - [`332f58d`](https://github.com/cantera/cantera/commit/332f58d8cf3cb70a9a84a711c1b0644935a2d6a2) [sphinx] Improve 'Reference' stubs etc.
+  - [`121b282`](https://github.com/cantera/cantera/commit/121b282a6d414c9296e3e7a568a73351811791ec) [sphinx] Address reviewer comments
+  - [`4d1978e`](https://github.com/cantera/cantera/commit/4d1978e2885a4e1890bdf8a77cda4609e165ad6f) [sphinx] Address reviews (cont'd)
+- [#1875](https://github.com/Cantera/cantera/pull/1875) Add Zizmor linting and address findings
+  - [`86ae40e`](https://github.com/cantera/cantera/commit/86ae40e0350d20213b6d425cce1563f839863428) [CI] Address findings from zizmor
+  - [`08b22f8`](https://github.com/cantera/cantera/commit/08b22f81a018a3706e7db75673db32615c1bea0a) [CI] Add zizmor job running on PRs and main
+  - [`7859a01`](https://github.com/cantera/cantera/commit/7859a0156618204c2d738fd4cd171d8470f7ac9f) Pin actions to a commit SHA
+  - [`6eb94ec`](https://github.com/cantera/cantera/commit/6eb94ecac557a30907e465d34f1c45688e5fba92) Add dependabot to keep actions up-to-date
+  - [`1eafde7`](https://github.com/cantera/cantera/commit/1eafde799447810575ccba313cf8f895b8a87d73) Week -> month
+  - [`9eac189`](https://github.com/cantera/cantera/commit/9eac1894926e7a42d7d008fb4f0c37e3b1896749) Bump setup-uv
+  - [`98c1de4`](https://github.com/cantera/cantera/commit/98c1de4a3aa975693590eec76cbe7366de92451d) Group dependabot updates
+  - [`bf57032`](https://github.com/cantera/cantera/commit/bf57032de8e9f0f816d24f0828af8658325ec9e4) Document best practices for workflows
+  - [`64b19dc`](https://github.com/cantera/cantera/commit/64b19dce75f9b8f0ed7b987d0a34b0a80683c873) Add continuous integration page to toctree
+- [#1885](https://github.com/Cantera/cantera/pull/1885) Bump the actions group with 2 updates
+  - [`932f899`](https://github.com/cantera/cantera/commit/932f8991333850d90aadfed312c31e016088af7c) Bump the actions group with 2 updates
+- [#1878](https://github.com/Cantera/cantera/pull/1878) Experimental CLib zeroD API
+  - [`0f7ef4b`](https://github.com/cantera/cantera/commit/0f7ef4baaf7bcdc88ade5c6b14ebc38ff55693e6) [zeroD] Implement newReactorNet function
+  - [`4446f76`](https://github.com/cantera/cantera/commit/4446f762944f1f3ca7e7858a4025a30d5d4f1989) [zeroD] Ensure API uses smart pointers
+  - [`4cbf33c`](https://github.com/cantera/cantera/commit/4cbf33cc04fc0300cc008733f1ea586c6ae85a30) [zeroD] Make newReactor functions more consistent
+  - [`8fa970b`](https://github.com/cantera/cantera/commit/8fa970b6ae2911b423c012e9713b76dfdc3d8300) [zeroD] Used shared_ptr<Func1>
+  - [`4c328ea`](https://github.com/cantera/cantera/commit/4c328ea0d23f36621c51030b325eafee2d2da0f2) [sourcegen] Add reactors to experimental clib
+  - [`da0a2b0`](https://github.com/cantera/cantera/commit/da0a2b0de49a5f3c03c9200739990c4ec5f6260b) [sourcegen] Add connectors to experimental clib
+  - [`93ed13c`](https://github.com/cantera/cantera/commit/93ed13ce88ea16a0f68dcb8897c121ad802cb101) [sourcegen] Add reactor net to experimental clib
+  - [`69a77ed`](https://github.com/cantera/cantera/commit/69a77ed5b80dcb4291cb407d25f24d7df2efa9a7) [unittests] Add zeroD to test-clib-experimental
+  - [`4bfe584`](https://github.com/cantera/cantera/commit/4bfe5844f8458272305d68d510fe45f1c525c8eb) [Python] Switch to newReactorNet
+  - [`1b5a4e2`](https://github.com/cantera/cantera/commit/1b5a4e2860fb27bb352fc6ac4592b5e80ab3c93f) [unittest] Avoid building ReactorNet incrementally
+  - [`8b5ad65`](https://github.com/cantera/cantera/commit/8b5ad6596b5fdc428bf2bd7bc2518a545f08d5d7) [clib] Enable suppress_deprecation_warnings
+  - [`27babd8`](https://github.com/cantera/cantera/commit/27babd8cf3e773b7df0830891402e68a87266292) [samples] Propagate API updates
+  - [`2ff5662`](https://github.com/cantera/cantera/commit/2ff566222e7117faa706f2d94e7cd114fc03c323) [zeroD] Address review comments
+- [#1854](https://github.com/Cantera/cantera/pull/1854) Reverse reaction (super-elastic) electron collision reaction
+  - [`c736ea4`](https://github.com/cantera/cantera/commit/c736ea4a4c966ecc568d00c2530a5fb6289db43e) [Kinetics] Handle reversibility in base Kinetics object
+  - [`eabaa21`](https://github.com/cantera/cantera/commit/eabaa21b2b157c3f01eaecd46df938203ff4c2cc) [Kinetics] Move rate evaluators up to base Kinetics object
+  - [`b8db8f8`](https://github.com/cantera/cantera/commit/b8db8f898fccad4cdb31b6cf04f932f846ac8895) [Kinetics] Add ability to modify forward/reverse rate constants
+  - [`5a586b6`](https://github.com/cantera/cantera/commit/5a586b6ede9da924837c4785d87d7c14ab3a097b) [kinetics] enable reverse ElectronCollisionPlasmaRate
+  - [`8341e7d`](https://github.com/cantera/cantera/commit/8341e7d0b2af3da3fce2a9b1ea843a5f6f187834) [kinetics] implement the super-elastic rate
+  - [`8612d4d`](https://github.com/cantera/cantera/commit/8612d4d0dcf129031f2257534cfa6ec3e52756f4) [test] update plasma reaction to reversible
+  - [`ef3a813`](https://github.com/cantera/cantera/commit/ef3a813238a801eb0728779744ecd8fff3e336eb) [kinetics] make plasma reaction rate coefficient calculation consistent
+  - [`f501f3f`](https://github.com/cantera/cantera/commit/f501f3f7ebdd9830a43107249f2619983d69069d) [kinetics] add test for electron collision plasma reaction
+  - [`3387116`](https://github.com/cantera/cantera/commit/338711645b5519efe7336e039894e3eadf77d985) [kinetics] update the doc for ECPR
+  - [`f6fdbd6`](https://github.com/cantera/cantera/commit/f6fdbd61a0fd5a0dfbd7bb19e4fec820a35ef27c) [kinetics] prevent overwrite kr for irreversible case
+- [#1886](https://github.com/Cantera/cantera/pull/1886) Bump version to 3.2.0a2
+  - [`439ed3e`](https://github.com/cantera/cantera/commit/439ed3ef6b716a93606447eafe4773fcfe5d6e61) Bump version number
+- [#1890](https://github.com/Cantera/cantera/pull/1890) Update SConscript
+  - [`d96b7f5`](https://github.com/cantera/cantera/commit/d96b7f51d36d418cf324d03c7a393e0a13a4b9c6) Update SConscript
+- [#1891](https://github.com/Cantera/cantera/pull/1891) Update post-merge-tests.yml
+  - [`ddd45aa`](https://github.com/cantera/cantera/commit/ddd45aa4b2ae79d6b1e1ffbc444afceee7fb71a6) Update post-merge-tests.yml
+- [#1884](https://github.com/Cantera/cantera/pull/1884) Add announcement banner
+  - [`9baa7bc`](https://github.com/cantera/cantera/commit/9baa7bc6039005509435d903efbf1f189f54ddf0) [sphinx] Add announcement banner
+  - [`0f2ea8c`](https://github.com/cantera/cantera/commit/0f2ea8ccd0bcb6b1fd742f795a555c77cd8cbc4e) [sphinx] Permanently fix year in footer
+  - [`5f094be`](https://github.com/cantera/cantera/commit/5f094be3546ba361be7e29c9305812776998b15b) [sphinx] Adjust padding/colors
+- [#1888](https://github.com/Cantera/cantera/pull/1888) Experimental clib .NET
+  - [`ce553d3`](https://github.com/cantera/cantera/commit/ce553d395fa65023a53c081132e6c06fe8e33526) [sourcegen] Eliminate clib/_Config.py
+  - [`85cea13`](https://github.com/cantera/cantera/commit/85cea133149ddd0548a9a54141698705e89f75c0) [sourcegen] Eliminate csharp/_Config.py
+  - [`6cbd63d`](https://github.com/cantera/cantera/commit/6cbd63d9a5c0c5fa51717f809be2781551de37a0) [sourcegen] Split HeaderParser from clib
+  - [`a0a740a`](https://github.com/cantera/cantera/commit/a0a740a192dbec8074532e61eeaf1716f1711720) [sourcegen] Consolidate header input location
+  - [`6144895`](https://github.com/cantera/cantera/commit/6144895ada6f6e1dac21889eaec9c4dbe09a90b0) [sourcegen] CSharpSourceGenerator uses new clib
+  - [`96c7187`](https://github.com/cantera/cantera/commit/96c718782ed91ca1d31007d47c4d6c08d9bad9a5) [sourcegen] Tweak template file names
+  - [`1345be5`](https://github.com/cantera/cantera/commit/1345be5c4037c295baba3cf3bcdbdf70e2473a1f) [sourcegen] Use template files for csharp
+  - [`3a91c73`](https://github.com/cantera/cantera/commit/3a91c73a244665071ce6c678e066b8c21fba4748) [sourcegen] Fix noop destructor
+  - [`2bd50a9`](https://github.com/cantera/cantera/commit/2bd50a9d60e5c05fffd58e5f4c271ccc87717433) [sourcegen] Remove legacy setter implementation
+  - [`eba0fc4`](https://github.com/cantera/cantera/commit/eba0fc4fe139b87843f0ed0eba3d31971637b25d) [sourcegen] Fix custom code
+  - [`63eb550`](https://github.com/cantera/cantera/commit/63eb5509335a9c71887f2e5c99391f1ae87d9f2f) [sourcegen] Improve nomenclature
+  - [`23fe3cf`](https://github.com/cantera/cantera/commit/23fe3cf64d89f52501043f1018aca1d8a250ff88) [sourcegen] Clarify CFunc parsing
+  - [`8479523`](https://github.com/cantera/cantera/commit/84795236a5d129b90202387c6f21adc0dea0226f) [sourcegen] Clarify YAML field name
+  - [`ba86b0f`](https://github.com/cantera/cantera/commit/ba86b0fda3fd2553fd44b92787a4c18f83208e1d) [.NET] Propagate updates
+  - [`de22942`](https://github.com/cantera/cantera/commit/de2294242848219281cc8509e6b55deaa426e20e) [clib] Add experimental CLib demo
+  - [`6c9872e`](https://github.com/cantera/cantera/commit/6c9872e42cf46f6a2fc46d4746e1000a8131a4ec) [scons] Add experimental CLib demo to tests
+  - [`80e8a6a`](https://github.com/cantera/cantera/commit/80e8a6afd3f6eb8bc8b9617bd2bdac826a21a344) [docs] Add experimental CLib demo to docs
+  - [`7cc4692`](https://github.com/cantera/cantera/commit/7cc4692af810c9d1583bc9eeb815ec494295d917) [CI] Preserve doxygen xml for dotnet
+  - [`85b22a9`](https://github.com/cantera/cantera/commit/85b22a901be5ca4687a1987dc774557818349e2d) [docs] Update sourcegen documentation.
+  - [`aa1c85a`](https://github.com/cantera/cantera/commit/aa1c85a0887ba7f32f0dcfe8ad9965698f847d9f) [CI] Add clib_experimental test variant
+  - [`949f82c`](https://github.com/cantera/cantera/commit/949f82c07827f90bcf271b45eee7de4071c5b135) [dotnet] Fix dotnet clean
+  - [`3110fd1`](https://github.com/cantera/cantera/commit/3110fd1cff2c894a70e34fa61bf0d34cf1b5b9ae) [sphinx] Remove outdated comment
+- [#1893](https://github.com/Cantera/cantera/pull/1893) Make sourcegen more pythonic
+  - [`177d62b`](https://github.com/cantera/cantera/commit/177d62be87c3bcce5303f12c1f82a935bdf866c0) [sourcegen] Introduce src folder
+  - [`febbf8c`](https://github.com/cantera/cantera/commit/febbf8c25dcc548f95bc8a956ce58ccef3fb0b5c) [sourcegen] Streamline dataclasses
+  - [`fe7e109`](https://github.com/cantera/cantera/commit/fe7e109381895a6fb2fff93f76366397b078f1a5) [sourcegen] Finalized folder structure
+  - [`5ac3e44`](https://github.com/cantera/cantera/commit/5ac3e44c49c0bf760ad5b4f9ad596bd702e4e8ed) Update .gitignore
+  - [`4cc0646`](https://github.com/cantera/cantera/commit/4cc0646268b2c5153fec8496be507f240508aaa7) [sourcegen] Make sourcegen a CLI
+  - [`7ffb846`](https://github.com/cantera/cantera/commit/7ffb846b065c05e9ec9897ae28742d58c921bbd3) [sourcegen] Fix nomenclature
+  - [`b3a8adc`](https://github.com/cantera/cantera/commit/b3a8adc58090c3f9eb6231e55e867b1fad2e0c21) [sourcegen] Make sourcegen installation flexible
+  - [`981aa43`](https://github.com/cantera/cantera/commit/981aa43dce5f86d05063169649aab0378df00664) [docs] Update sourcegen documentation
+  - [`080f93e`](https://github.com/cantera/cantera/commit/080f93ec7f33964652a91ffb452fd2104355ee2f) [sourcegen] Use hatchling
+  - [`0d13c40`](https://github.com/cantera/cantera/commit/0d13c40e930f99c82be09314703142bdb4636666) [CI] Install sourcegen
+  - [`e87aa06`](https://github.com/cantera/cantera/commit/e87aa06f3498c6e3245e402c732c2ac5654f237c) [docs] Point out virtual environment
+- [#1894](https://github.com/Cantera/cantera/pull/1894) Fix handles in .NET interface
+  - [`f00ecc4`](https://github.com/cantera/cantera/commit/f00ecc4b88b4fa622f45c9afc368480b8b46bdc8) [.NET] Fix marshalling of handles to native Cantera objects
+  - [`c6fb193`](https://github.com/cantera/cantera/commit/c6fb193bcb170d193030fa1c72d8e7188a9e67a3) [.NET] Use Spans instead of pointers in P/Invoke signatures
+  - [`11a936e`](https://github.com/cantera/cantera/commit/11a936eaf8dbb0afb1a63048b7e3c47bb1a71ad7) [.NET] Tweaks to sourcegen
+  - [`1cdda69`](https://github.com/cantera/cantera/commit/1cdda69fb0c6c1c742530adc76f18e8afcf49485) [.NET] Update docs to reflect dropping .NET Standard 2.0
+  - [`bcba69a`](https://github.com/cantera/cantera/commit/bcba69a415303474a01447055c495413dadf44c9) [.NET] Use manually-marshalled UTF-8 strings with LogCallback.
+  - [`5bbf58b`](https://github.com/cantera/cantera/commit/5bbf58bfd92e74f3436bc9cd95ecbc288d1ab838) Flip QT_AUTOBRIEF setting following Doxygen bug being fixed in v1.14.0
+- [#1899](https://github.com/Cantera/cantera/pull/1899) Fix layout of multi_diff_coeffs matrix in Python
+  - [`917950a`](https://github.com/cantera/cantera/commit/917950acdd26ea872ab61fcc182bd90e45a081d5) [Cython/Transport] Fix layout of multi_diff_coeffs matrix
+- [#1900](https://github.com/Cantera/cantera/pull/1900) Bump astral-sh/setup-uv from 6.0.1 to 6.1.0 in the actions group
+  - [`62fa673`](https://github.com/cantera/cantera/commit/62fa673cddd07e6c90e3e6c0e547b9191bc70973) Bump astral-sh/setup-uv from 6.0.1 to 6.1.0 in the actions group
+- [#1897](https://github.com/Cantera/cantera/pull/1897) Address papercuts in generated CLib
+  - [`42b4827`](https://github.com/cantera/cantera/commit/42b4827bbbcae1908d2bd1930d7e656993eb1e48) [sourcegen] CLib return cross-walk
+  - [`7f7a656`](https://github.com/cantera/cantera/commit/7f7a65632fdb89e97c7e79864d76bfa636c78620) [sourcegen] CLib parameter crosswalk
+  - [`c667da8`](https://github.com/cantera/cantera/commit/c667da84c0fbae9063d4391a4353db1086cf8dcb) [sourcegen] Simplify crosswalks
+  - [`94474de`](https://github.com/cantera/cantera/commit/94474defd88001f4977da5f00f44dd4caa2ad796) [sourcegen] Improve logging
+  - [`d42cbc5`](https://github.com/cantera/cantera/commit/d42cbc543d8e033a7552de3b00e305e28418e205) [sourcegen] Improve debugging output
+  - [`37786a2`](https://github.com/cantera/cantera/commit/37786a28d5afd1bcfc60728dcb1bd9b8b06b8e7a) [sourcegen] Improve CLib crosswalks
+  - [`404987e`](https://github.com/cantera/cantera/commit/404987e32b9d17609d3a59d899e211039bb45e58) [sourcegen] Use structured YAML for custom code
+  - [`5678dcc`](https://github.com/cantera/cantera/commit/5678dcc9d6f11c22607e1733d9a80bd3d4219587) [sourcegen] Simplify templates
+  - [`4f4bd77`](https://github.com/cantera/cantera/commit/4f4bd778a30266928339f50af348bbc8f5d76998) [sourcegen] Eliminate Func object
+  - [`699b6dc`](https://github.com/cantera/cantera/commit/699b6dcae978b33a5d5b52dc94152cff7231caba) [sourcegen] Enforce 32-bit C type
+  - [`d6d5880`](https://github.com/cantera/cantera/commit/d6d5880443f33dd53c441d2793ba382f73e664a0) [SCons/sourcegen] Implement SConscript for clib
+  - [`751c408`](https://github.com/cantera/cantera/commit/751c408c0c36b499e82b3ef31d7a0ebcb1421e2d) [unittests] Update test-clib-experimental
+  - [`657afbb`](https://github.com/cantera/cantera/commit/657afbb8e4329c1da167e52c4e7fbc72df15c395) [samples] Update test-clib-experimental-demo
+  - [`d4c5f43`](https://github.com/cantera/cantera/commit/d4c5f43ce2526fa64548388e8ce664af9e7047da) [Doxygen] Add experimental CLib
+  - [`0430b80`](https://github.com/cantera/cantera/commit/0430b804777e2ee2907b3f18dcf587b61564eb35) [SCons] Do not build both clibs
+  - [`d75a329`](https://github.com/cantera/cantera/commit/d75a3291a9994edbe3537f2f420b45e56e403a75) [sourcegen] Drop '3' from file names
+  - [`700c870`](https://github.com/cantera/cantera/commit/700c8700275d8363537d376a8e3ce5422066d815) [sourcegen] Drop '3' from function names
+  - [`66d7ac8`](https://github.com/cantera/cantera/commit/66d7ac8b8acc32eeea7bf25fe37d52130062162c) [sourcegen] Make nomenclature more consistent
+  - [`8d88855`](https://github.com/cantera/cantera/commit/8d8885505f4faff9b945266174a9dff56c55a7ab) [unittests/samples] Account for skipped '3'
+  - [`8354469`](https://github.com/cantera/cantera/commit/835446991659bedbc9b2ddc7285750efbc211662) [clib] Shorten interfaces/clib path
+  - [`43a27a7`](https://github.com/cantera/cantera/commit/43a27a72d02f71c80308d2273352b7847d76253f) [numerics] Prevent clash in C#
+  - [`435e1a8`](https://github.com/cantera/cantera/commit/435e1a803d597e60c7263feec3c82843898b9f92) [sourcegen] Simplify header/CLib crosswalks
+  - [`a70c3b6`](https://github.com/cantera/cantera/commit/a70c3b665e1c3d28281a6d0bb1302a170fd68527) [.NET/sourcegen] Eliminate '3' from CLib functions
+  - [`b45c0a9`](https://github.com/cantera/cantera/commit/b45c0a933f92d5524112f4ce8cbd515079f16cc1) [sourcegen/doc] Use single tag file
+  - [`8fb3ea6`](https://github.com/cantera/cantera/commit/8fb3ea6548ae70c2b0c22902bd9a3b7fdc48cd54) [doc] Update sourcegen documentation
+  - [`51c014c`](https://github.com/cantera/cantera/commit/51c014cb7b4dbe4d36643a0ad354397d46e7e03c) [SCons/docs] Final cleanup
+  - [`b6e7a0a`](https://github.com/cantera/cantera/commit/b6e7a0a9a4a1559ace39754d85018c4b8c2cbca1) [CI] Update runners
+  - [`be39ece`](https://github.com/cantera/cantera/commit/be39ece92e60a4e8e2807d987231ca9d8b31b253) [SCons] Update CLib nomenclature
+  - [`157ff67`](https://github.com/cantera/cantera/commit/157ff676fddeebdd450a811b2e3f92e42827b0d9) [docs] Update CLib nomenclature
+  - [`a9f9b2e`](https://github.com/cantera/cantera/commit/a9f9b2e557417aaf8d8d95e180db126ad39f5f03) [unittests] Use int32_t where applicable
+  - [`f952df7`](https://github.com/cantera/cantera/commit/f952df7b159187997154db6aeb5c096d10a70a6f) [CI] Switch default to generated CLib
+  - [`268df4e`](https://github.com/cantera/cantera/commit/268df4ebe7d147d66dd089c6e6fbff4ddf27c940) [CLib] Deprecate legacy CLib
+  - [`6cd5e2b`](https://github.com/cantera/cantera/commit/6cd5e2bd65f2dabd1e74ad717fb36a575694ad2d) [CLib] Fix problematic header guards
+  - [`cd6dab3`](https://github.com/cantera/cantera/commit/cd6dab30ac9d6f429857a88017d7f78b5781e4c6) [SCons] Avoid temporary CLib folder names
+  - [`34efe41`](https://github.com/cantera/cantera/commit/34efe412cdfa0296122d2887ddaa21d7f0129a5e) [sourcegen] Rename CFunc to Func
+  - [`32cfbd7`](https://github.com/cantera/cantera/commit/32cfbd759268449e207b90b4847ead6bbcec94ee) Address review comments / final edits
+- [#1901](https://github.com/Cantera/cantera/pull/1901) Switch to AUTHORS.md
+  - [`36c0524`](https://github.com/cantera/cantera/commit/36c05243aeae6ea98dc228baa0ec50255701b79f) Switch to AUTHORS.md
+  - [`beeb860`](https://github.com/cantera/cantera/commit/beeb86086bf9db942312f5f74001989213df86e0) [SCons] Fix #1871
+  - [`e798639`](https://github.com/cantera/cantera/commit/e798639f231a2672c3b5b192cc0bdd91058e119c) Reformat AUTHORS.md
+  - [`0ae673e`](https://github.com/cantera/cantera/commit/0ae673ea50239e1c5d35acd7d713aee48c00cf16) Added missing GitHub tags
+- [#1903](https://github.com/Cantera/cantera/pull/1903) Fix CLib Doxygen Rendering
+  - [`dd53c24`](https://github.com/cantera/cantera/commit/dd53c24bfd5b62c86a86cf77ee621645be316075) [sourcegen] Doxygen tags do not work as expected
+  - [`bf88bd0`](https://github.com/cantera/cantera/commit/bf88bd09b305cad6f79b143b61871bec2639a0cc) [sourcegen] Func.implements -> Func.wraps
+  - [`9b90565`](https://github.com/cantera/cantera/commit/9b90565afa96c543ca1a155aeafe209716a84d2b) [sourcegen] Recipe.implements -> Recipe.wraps
+  - [`49bbbe7`](https://github.com/cantera/cantera/commit/49bbbe7ac1f2e2b4790f13cf0762833285759232) [sourcegen] Fix direction of 'Len' parameter
+  - [`682ff04`](https://github.com/cantera/cantera/commit/682ff0481e1c25408686ed844f8a2471326e993a) [sourcegen] Resolve rendering
+  - [`f3bef80`](https://github.com/cantera/cantera/commit/f3bef80b3dee2933b50a0cbb815bff0891806942) [sourcegen] Escape Cantera in Doxygen
+  - [`b3615cf`](https://github.com/cantera/cantera/commit/b3615cfe0ae6a6f2afa13f3fa4f7ffbf3bd144c7) [sphinx] Update documentation
+  - [`380285c`](https://github.com/cantera/cantera/commit/380285c6821a492c46d46d57cc36f28021a588da) [doxygen] Improve group labels
+  - [`929c3d6`](https://github.com/cantera/cantera/commit/929c3d6ea5060cf691efe777557d5ac34403f538) [CI] Update post-merge-tests
+- [#1904](https://github.com/Cantera/cantera/pull/1904) Simplify logger setup
+  - [`e52efc7`](https://github.com/cantera/cantera/commit/e52efc744e3ff01d2f5aedfc34958884dbd13619) Make logging global rather than thread-specific
+  - [`b308592`](https://github.com/cantera/cantera/commit/b308592776130d82eaac4949283fc87c031cdc97) Fix ownership handling of Logger objects
+- [#1908](https://github.com/Cantera/cantera/pull/1908) Resolve some CI/build issues
+  - [`2597dcf`](https://github.com/cantera/cantera/commit/2597dcf6696ca2be6cc0d80b2c75facc03ab51e7) [CI] Prevent builds using broken Cython version
+  - [`b32c669`](https://github.com/cantera/cantera/commit/b32c6693941ce409dc32a5fd26f43150e36dcd21) [CI] Replace windows-2019 runners with windows-2025
+  - [`5432851`](https://github.com/cantera/cantera/commit/5432851aba8a8229f0e6fca823abdcf04a2edeed) Fix warnings about unused SUNDIALS callbacks
+  - [`52e63fe`](https://github.com/cantera/cantera/commit/52e63fea2a8c573c10a2b98801a53d6263642157) Fix warnings about license classifiers being deprecated
+- [#1906](https://github.com/Cantera/cantera/pull/1906) .NET Interface: Interop improvements
+  - [`665cde3`](https://github.com/cantera/cantera/commit/665cde3464e94bfbdc1a9bb1888eb9c7866484cd) [.NET] Normalize handling of sourcegen files in Cantera.csproj
+  - [`b495f56`](https://github.com/cantera/cantera/commit/b495f56d39135b4c0c3f261863f2a9a92e7e8d90) [.NET] Return to string parameters in LogCallback
+  - [`5cb1227`](https://github.com/cantera/cantera/commit/5cb12278ff0f62ccac9524efb88fc60ae9537888) [sourcegen] Simplify CSharpSourceGenerator a bit
+  - [`9b7dda7`](https://github.com/cantera/cantera/commit/9b7dda76be85e5dd779bc5d22b552091408f0a94) [.NET] Use automatic checking of return codes at the interop boundary
+  - [`8d6876b`](https://github.com/cantera/cantera/commit/8d6876b167a780639b15a01b85c1f03600a8880c) [.NET] Scaffold GetString wrapper methods in LibCantera
+  - [`539b6f2`](https://github.com/cantera/cantera/commit/539b6f28727af8b131fe3c70494e65f7555bbe19) [.NET] Scaffold wrappers for functions that get or set arrays
+  - [`40b489c`](https://github.com/cantera/cantera/commit/40b489c160fc8ef65626ac17201e7bf7fd985184) [.NET] Prefer spans of handles over plain ints where possible
+  - [`b8016b5`](https://github.com/cantera/cantera/commit/b8016b5f73f6113c21b9f148f5e7aa65926320ff) [.NET] Simplify Exceptions
+  - [`1a8f1b0`](https://github.com/cantera/cantera/commit/1a8f1b0e6b07b22c44ce7c765887010abd3471e9) [.NET] Use module initializer instead of static constructor
+  - [`bbc1429`](https://github.com/cantera/cantera/commit/bbc142900db98d04c29266b65a3f915e9305e09d) [.NET] Swap dictionaries for switch expr’s in methods with ThermoPair
+  - [`7ec061f`](https://github.com/cantera/cantera/commit/7ec061f5c96cab0a2efdc5513c400c158e001e8c) [.NET] Enable additional code analyzers and apply fixes or suppressions
+  - [`a09a928`](https://github.com/cantera/cantera/commit/a09a928e56c2ba8cf3aea992cb985e1addd6dd01) [.NET] Upgrade Cantera.Tests to xUnit.net v3
+  - [`b2beba2`](https://github.com/cantera/cantera/commit/b2beba2fbb5bd8d6d1cbc99940ab4215bd5a2c5f) [.NET] Small improvements and clarifications in CSharpSourceGenerator
+  - [`0d5229e`](https://github.com/cantera/cantera/commit/0d5229e1c55af57835b67b2830510a29f45a68e7) [.NET] Add additional test coverage of the ThermoPhase class
+- [#1909](https://github.com/Cantera/cantera/pull/1909) Fix Windows MSVC job in CI
+  - [`305d5a1`](https://github.com/cantera/cantera/commit/305d5a1bdd3e0175ddbce3b806d7faaf069ed4bb) [CI] Fix Windows MSVC job (#1909)
+- [#1913](https://github.com/Cantera/cantera/pull/1913) Workaround for optimization bug in MSVC 17.14.36203.30
+  - [`0158dd7`](https://github.com/cantera/cantera/commit/0158dd77a69305e363f6fc137e39bb15c3238184) [CI] Workaround for optimization bug in MSVC 17.14.36203.30
+- [#1914](https://github.com/Cantera/cantera/pull/1914) Update zizmor and remove skip config for pp in the wheel
+  - [`56d5bd5`](https://github.com/cantera/cantera/commit/56d5bd569512958d922e63bd0f90577b277dcbd8) [CI] Update zizmor to use the official action
+  - [`4b7a3d6`](https://github.com/cantera/cantera/commit/4b7a3d62858a9625c87541a784a7ff46acf00d7d) [Wheel] Remove unnecessary pp exclusion
+- [#1915](https://github.com/Cantera/cantera/pull/1915) Fix building sdist into wheels and avoid broken Cython
+  - [`fbed7d9`](https://github.com/cantera/cantera/commit/fbed7d975a4895d9b19839457ee89136fbc5e0ce) [Cython] Enforce cython cannot be v3.1.2
+  - [`f7fc61b`](https://github.com/cantera/cantera/commit/f7fc61b0e44ff5d4009b92d1fed6c635547192d9) [Sdist] Template requirements versions
+  - [`dee0d51`](https://github.com/cantera/cantera/commit/dee0d518b8f858f4e6a222e481a29bb70d077d08) [CI] Fix some of the post-merge tests
+- [#1917](https://github.com/Cantera/cantera/pull/1917) Fix reaction balance check for elements with negative abundances
+  - [`097ad33`](https://github.com/cantera/cantera/commit/097ad33be2f309999956623ae9e0987bd94a1152) [Kinetics] Fix reaction balance check for negative element abundances
+  - [`b555dc4`](https://github.com/cantera/cantera/commit/b555dc46e0e97278d8a8e5bd129ea695b4a6f9c0) [Test] Count pytest errors as failures in test tsummary
+  - [`a79f7ca`](https://github.com/cantera/cantera/commit/a79f7ca16b3dd4ad46347cf3bd505e67843f71ca) [Thermo] Fix use of uninitialized value in HMWSoln
+- [#1919](https://github.com/Cantera/cantera/pull/1919) Fix broken template variables building sdist
+  - [`6a71ee7`](https://github.com/cantera/cantera/commit/6a71ee7c114f53df472522843514ba4fbdba7c0d) [Sdist] Fix broken template variables in pyproject.toml.in
+- [#1907](https://github.com/Cantera/cantera/pull/1907) Steady-state reactor network solver
+  - [`2f9bf30`](https://github.com/cantera/cantera/commit/2f9bf30eabdba4c67f05fc399c1052c3278c1128) [Numerics] Extract base class for general steady-state systems
+  - [`23ca32b`](https://github.com/cantera/cantera/commit/23ca32bf1e10d23666075df48dc30dd364128b67) [1D] Precompute global index to component mapping
+  - [`6dad66d`](https://github.com/cantera/cantera/commit/6dad66de9ec5b5b088c630b1972baf4e418b8a03) [Test] Avoid spurious failures in ImpingJet test case
+  - [`5e14879`](https://github.com/cantera/cantera/commit/5e14879ff9c0b0234feeb1091fcfc53704ba9ea5) [Numerics] Move hybrid steady/timestepping into SteadyStateSystem
+  - [`5c832d1`](https://github.com/cantera/cantera/commit/5c832d132b8f259ad327f25b5c27e497c8dc532a) [Reactor] First working example of steady reactor network solver
+  - [`639bbba`](https://github.com/cantera/cantera/commit/639bbba78b5bfcc85987541e0fbf67f4a361d790) [Doc] Add some notes about using AddressSanitizer
+  - [`a379d24`](https://github.com/cantera/cantera/commit/a379d24712c27711241fb8a53706d90cab8110ca) [Reactor] Add interface for reactor-specific steady-state constraints
+  - [`5ac340e`](https://github.com/cantera/cantera/commit/5ac340ec03da0c65b1e212593748b5701d27af02) [Reactor] Define upper/lower bounds for remaining reactor types
+  - [`8f0ae85`](https://github.com/cantera/cantera/commit/8f0ae857e8f2ff9b4104e74531f7e7cf3411c91d) [Reactor] Expand docs for steady-state solver interface
+  - [`02913a0`](https://github.com/cantera/cantera/commit/02913a0a95c6705000305c5c2f1b999775aa36e4) [Numerics] Make MultiNewton robust to some factorization/evaluation f…
+  - [`b0f9eb7`](https://github.com/cantera/cantera/commit/b0f9eb71b91f3938b6261de975f9b50335801b84) [Reactor] Implement higher debug levels for ReactorNet::solveSteady
+  - [`03a7468`](https://github.com/cantera/cantera/commit/03a7468a843dcb7d95b78553de4ac8c9ff273c19) [Reactor/Test] Add tests for steady solver
+  - [`ae80509`](https://github.com/cantera/cantera/commit/ae805095e0402cc208236b350bccbc015b7fef7c) [Doc] Fix missing method group end in ReactorNet
+  - [`64fd82f`](https://github.com/cantera/cantera/commit/64fd82f6bac1d857b20bf40442e18b27ae3f259f) [Reactor Add more extensive tests for steady-state solver
+  - [`11d5f02`](https://github.com/cantera/cantera/commit/11d5f02bcbe8309b12c4a8985ee61a1fb765c504) [Reactor] Handle constant temperature case in solveSteady
+  - [`eafd8d2`](https://github.com/cantera/cantera/commit/eafd8d2282070726bf75b814ce130d634cc7ca26) [Reactor] Use max timestep count from ReactorNet in steady solver
+  - [`bc9d22b`](https://github.com/cantera/cantera/commit/bc9d22b8614f35348f409e6fbe18f4a4388935c0) [Reactor/Examples] Use solve_steady in applicable examples
+  - [`16d2c5b`](https://github.com/cantera/cantera/commit/16d2c5bf8ce86f1650613c63b443490e69ee4c30) [Reactor] Disable steady solver when reacting surfaces are present
+  - [`83612ae`](https://github.com/cantera/cantera/commit/83612aec7b50fab351316cc6b3b4d26b04d4ba56) [Reactor] Implement resetBadValues to improve steady-state convergence
+  - [`fb4c553`](https://github.com/cantera/cantera/commit/fb4c553f98e9c2d2c85447185031b7b2a46fb93c) [Reactor/1D] Improve test coverage of steady-state solver
+- [#1918](https://github.com/Cantera/cantera/pull/1918) Add sundials mpi check
+  - [`4aadbe6`](https://github.com/cantera/cantera/commit/4aadbe625ec2338e611e2bfcb373cce966051a2f) [SCons] Enable mpifort
+  - [`44a62bd`](https://github.com/cantera/cantera/commit/44a62bd86f9aaf4d808a7b5c6acf31a4b157bda3) [SCons] Check for SUNDIALS_MPI_ENABLED
+  - [`bf5b8e0`](https://github.com/cantera/cantera/commit/bf5b8e0c900a21478577009bda2df4cc3b908a39) [CI] Fix failures for Sundials with MPI enabled
+  - [`284a989`](https://github.com/cantera/cantera/commit/284a989914bbc03701f8506005c313a83bdb4635) [CI] Avoid Python 3.13.5 on macOS 13
+- [#1920](https://github.com/Cantera/cantera/pull/1920) Bump the actions group with 2 updates
+  - [`b105c52`](https://github.com/cantera/cantera/commit/b105c528ea0eb23ada0da757f8ea3be68cfd77f4) Bump the actions group with 2 updates
+- [#1881](https://github.com/Cantera/cantera/pull/1881) Complete Unit Test Suite for the Matlab Toolbox - Pt.2
+  - [`88eca7a`](https://github.com/cantera/cantera/commit/88eca7a194bc24f613dda372d4324a17d1577d1f) [MATLAB] Added extra checks in class destructors
+  - [`e84762a`](https://github.com/cantera/cantera/commit/e84762a6ed92b3278ef95a9fc47484cbf9ef0058) [MATLAB] Fixed issues with Reactor and ReactorNet
+  - [`8da4bae`](https://github.com/cantera/cantera/commit/8da4baec9a058c988f5131f887bb1639a1db2a0f) [MATLAB] Added Reactor unit tests
+  - [`2a5a1da`](https://github.com/cantera/cantera/commit/2a5a1da13a06ea4197a6b5ac5fa9010f272736c4) [MATLAB] Added Wall tests
+  - [`1840662`](https://github.com/cantera/cantera/commit/1840662635242dd2adaac9714366eb2c21c52ebd) [MATLAB] Added PureFluid Tests
+  - [`c460692`](https://github.com/cantera/cantera/commit/c4606922773e83dbfa292a3a902d14aa4ff84a75) [MATLAB] Fixed problems with pure fluid tests
+  - [`c0d9515`](https://github.com/cantera/cantera/commit/c0d9515f1ddf1e41b534bdbad22b812b76bdd87f) [MATLAB] Added backend for `Water` type object
+  - [`55bdcc2`](https://github.com/cantera/cantera/commit/55bdcc2171e091ca71a577a38c617ef1109f3bbf) [MATLAB] Added all PureFluid test cases
+  - [`c0ad07a`](https://github.com/cantera/cantera/commit/c0ad07aa67389431184cd64de7a90ad5282f43f3) [MATLAB] Changed how input parameters are added
+  - [`5defb4e`](https://github.com/cantera/cantera/commit/5defb4e19756f9c72f9a85917d3bc58b2d20dc19) [MATLAB] Fixed issues and typos for ReactorNet
+  - [`bab7a28`](https://github.com/cantera/cantera/commit/bab7a284be65a8d9490c9c72a98881e6dc926df2) [MATLAB] Added FlowDevice tests
+  - [`fb807a3`](https://github.com/cantera/cantera/commit/fb807a398ac11c44c469319828be455b635b950b) [MATLAB] Changed how inputParser is called
+  - [`9712f85`](https://github.com/cantera/cantera/commit/9712f8567e1168309124eb2f599660c59231900d) [MATLAB] Removed unncessary checks when setting
+  - [`e8f6976`](https://github.com/cantera/cantera/commit/e8f6976bf782ae86a2098d853ede426e249d8e3a) [MATLAB] Added missing error code for ctFunc
+  - [`d03561c`](https://github.com/cantera/cantera/commit/d03561cb672141ebb1d969516da1c4b166290b1e) [MATLAB] Interface Now Inherits From Solution
+  - [`2e03fbd`](https://github.com/cantera/cantera/commit/2e03fbd4ce535ff21b88876115a47bff39cdb6ba) [MATLAB] Added well stirred reactor test
+  - [`0f03dd8`](https://github.com/cantera/cantera/commit/0f03dd8888f6a4f9f19534d3cfb2256f78a3f4f9) [MATLAB] Added Constant Pressure Reactor test
+  - [`895926c`](https://github.com/cantera/cantera/commit/895926c770522c0210034dc416aa44c968900915) [MATLAB] Replaced inputParsers with arguments
+  - [`de88256`](https://github.com/cantera/cantera/commit/de88256244122b3f4cefdfe48d03218ba16ccadb) [MATLAB] Tear down methods will delete ct objects
+  - [`f4416a6`](https://github.com/cantera/cantera/commit/f4416a63c5558d703882e84cee056880c06fe55f) [MATLAB] Added FlowReactor tests
+  - [`4228835`](https://github.com/cantera/cantera/commit/422883548397f5ed8d38fa4f16f867200646adf0) [MATLAB] ReactorSurface Inherit From Reactor
+  - [`510889f`](https://github.com/cantera/cantera/commit/510889fe89d7ba23c18769e6a1d29d04584074d2) [MATLAB] Fixed Connector Class Issues
+  - [`e0975c4`](https://github.com/cantera/cantera/commit/e0975c42658bc0ab965214d295631105c53a6c5a) [MATLAB] Fixed FlowDevice and Reactor Tests
+  - [`745ab19`](https://github.com/cantera/cantera/commit/745ab1921149819c05d97f8de98d10c1b18099a5) [MATLAB] Moved Test YAML Files to Data
+  - [`fe4b2a4`](https://github.com/cantera/cantera/commit/fe4b2a443e460d7f9b1a98c3e66c1981e770b5e8) [MATLAB] Changed description of Interface Constructor
+  - [`3d6629b`](https://github.com/cantera/cantera/commit/3d6629b8a3da5216be26422d47d5ce6179e36782) [MATLAB] No longer move test data files
+  - [`16f76dd`](https://github.com/cantera/cantera/commit/16f76dd8d66cdcfbfc47148eb6dec4aad5a822d0) [MATLAB] Removed add reactor from ReactorNet
+  - [`27c6edd`](https://github.com/cantera/cantera/commit/27c6edd67b6414f777548f7591b2b2a0ff6d71f4) [MATLAB] Moved check reactor states out of integrate
+  - [`f28f442`](https://github.com/cantera/cantera/commit/f28f44220935c2fbfb8baa8ccdfb0377b28d5b21) [MATLAB] Interface class now call its superclass
+  - [`61df74e`](https://github.com/cantera/cantera/commit/61df74e5ce3a352fbf0fd6aa1bd674581918c74e) [MATLAB] Changed error handling for Water
+  - [`8087648`](https://github.com/cantera/cantera/commit/8087648070066d2d0163e0ba3c5c3fa8dce31189) [MATLAB] Removed unncessary object ID checks
+  - [`0bac329`](https://github.com/cantera/cantera/commit/0bac3291858842608e4f6650b852171d71948ce7) [MATLAB] Fixed some docstrings and typos
+  - [`5631e20`](https://github.com/cantera/cantera/commit/5631e200499a2f1fe6844056f483cc9e5941e0a5) [MATLAB] Removed dt property from ReactorNet
+  - [`445e8b1`](https://github.com/cantera/cantera/commit/445e8b1ad0c8c184f164faa33b64258cebe771e3) [MATLAB] Consolidated two data files to ch4_minimal
+  - [`0eaf006`](https://github.com/cantera/cantera/commit/0eaf006ae2865697ec2ccf07fb64b472ff335f41) [MATLAB] Removed all unnecessary variable clears
+  - [`94b457d`](https://github.com/cantera/cantera/commit/94b457dc6a00699b918d5c3eb8924cf112a12916) [MATLAB] Separated normalized and unnormalized coverage setter
+  - [`887abf8`](https://github.com/cantera/cantera/commit/887abf84445d523f2749a6f46ac23c03a1538ae2) [MATLAB] Fixed typos
+  - [`f62002d`](https://github.com/cantera/cantera/commit/f62002da1be7c192a5b70268071185f54a657a29) [MATLAB] Fixed ConstPressureReactor Tests
+  - [`6588d44`](https://github.com/cantera/cantera/commit/6588d4493b994f54bbcf460c11c3df96ebc696b0) [MATLAB] Added docstrings for several test classes
+  - [`275ac55`](https://github.com/cantera/cantera/commit/275ac553d0240577a2feb2a6cf16dc0e7b3c387b) [MATLAB] Added descriptions for skipped tests
+  - [`7afebd9`](https://github.com/cantera/cantera/commit/7afebd9f1470e4e4badf6f9c10518cc2b9cfb49f) [MATLAB] Created Common Base Class for Tests
+  - [`0e55a49`](https://github.com/cantera/cantera/commit/0e55a49dd6aa46ce851903cf3c3999ad6cd55fab) [MATLAB] Removed Unnecessary Tests in ctTestFlowReactor2
+- [#1923](https://github.com/Cantera/cantera/pull/1923) Update duplicate reactions when serializing
+  - [`726dabc`](https://github.com/cantera/cantera/commit/726dabce968a560660888d0ed5a2cc030793abfd) [Input/Kinetics] Update duplicate reactions when serializing
+- [#1931](https://github.com/Cantera/cantera/pull/1931) Enforce utf8 encoding in sourcegen
+  - [`44225f3`](https://github.com/cantera/cantera/commit/44225f329093c1b4bab506fc25bf1499ba74df18) [sourcegen] Enforce utf8 encoding
+  - [`f22643e`](https://github.com/cantera/cantera/commit/f22643ecb91f7e8d1852197658efc5260d54d4a3) [CI] Disable macos-13 with Python 3.13
+- [#1930](https://github.com/Cantera/cantera/pull/1930) Add Soret model for mixture-averaged diffusion
+  - [`0a794e2`](https://github.com/cantera/cantera/commit/0a794e20acd8464ec4a0b3dadf3e710cc59a5742) Add Soret model for mixture-averaged diffusion
+  - [`897686f`](https://github.com/cantera/cantera/commit/897686f4a47cadcc1bb7c83b41677598759fa0f9) [C++] add m_spwork2 to MixTransport
+  - [`98ec8d1`](https://github.com/cantera/cantera/commit/98ec8d12a9ecd724124cfecd4f54b00352cce5ba) Soret model: address review comments
+- [#1934](https://github.com/Cantera/cantera/pull/1934) Bump astral-sh/setup-uv from 6.3.1 to 6.4.3 in the actions group
+  - [`f8296c6`](https://github.com/cantera/cantera/commit/f8296c6044f8bbe2726f70b1e936ba68e7539bba) Bump astral-sh/setup-uv from 6.3.1 to 6.4.3 in the actions group
+- [#1936](https://github.com/Cantera/cantera/pull/1936) Update affiliation in AUTHORS.md
+  - [`09a9847`](https://github.com/cantera/cantera/commit/09a9847e5ccad9bf63cdcbf94cf9a3624639c43f) Update affiliation in AUTHORS.md
+- [#1933](https://github.com/Cantera/cantera/pull/1933) Enable mpicc selection via $CC value
+  - [`1d63b0c`](https://github.com/cantera/cantera/commit/1d63b0ccfcbade72d967f5f05142de2e0e684a82) [SCons] Enable mpicc selection via $CC value
+- [#1939](https://github.com/Cantera/cantera/pull/1939) Tweak dependency formatting
+  - [`af8298c`](https://github.com/cantera/cantera/commit/af8298c4d65ca2495da7776af8c83d8f6ba905d7) [doc] Tweak dependency formatting
+- [#1945](https://github.com/Cantera/cantera/pull/1945) Fix doc links
+  - [`552ee36`](https://github.com/cantera/cantera/commit/552ee369e6236d63c3947515eeb313562a61e067) [Doc] Fix links from Doxygen to Sphinx
+  - [`018c9c9`](https://github.com/cantera/cantera/commit/018c9c9f463b3371e45e2109e9a1be172d199728) Fix link to compilation instructions
+- [#1944](https://github.com/Cantera/cantera/pull/1944) Fix inlet initialization in continuous reactor example
+  - [`25103c9`](https://github.com/cantera/cantera/commit/25103c9cbc1d85d5ac9152451ff8d3b8bee95079) [Examples] Fix inlet initialization in continuous reactor example
+- [#1948](https://github.com/Cantera/cantera/pull/1948) Make imports of external Python modules private
+  - [`c7c3d39`](https://github.com/cantera/cantera/commit/c7c3d393a8cf93a938b48035d17d856bd3f3ea27) [Python] Remove obsolete setting of PYTHON_CMD
+  - [`1fe9fa0`](https://github.com/cantera/cantera/commit/1fe9fa0d2dac12a0aee8f5649fc51e2bb2a00dc4) [Python] Make imports of external modules private
+  - [`4104049`](https://github.com/cantera/cantera/commit/410404981ec0677a5ffa2f8e460097a3967b27fb) [Python] Add test to check for namespace cleanliness
+  - [`376bf74`](https://github.com/cantera/cantera/commit/376bf742c3824d4eec0d4ba678eaa1bb75a7649b) [Python] Eliminate star imports in pure-Python files
+- [#1946](https://github.com/Cantera/cantera/pull/1946) Fix warnings printed in Python test suite
+  - [`0641838`](https://github.com/cantera/cantera/commit/0641838cd8eeb910c545fec709447c89a9eea252) [Input] Prevent warning about third-body duplicates when serializing
+  - [`33f899a`](https://github.com/cantera/cantera/commit/33f899ae80a714503246ab027b1c321567112242) [Numerics] Suppress SUNDIALS warning messages
+  - [`ff6a0c2`](https://github.com/cantera/cantera/commit/ff6a0c21ab19316469b1218eb6e032fdd2266217) [Kinetics] Avoid division by 0 in BlowersMaselRate
+- [#1887](https://github.com/Cantera/cantera/pull/1887) Two-Term Boltzmann Equation solver
+  - [`fd31fd5`](https://github.com/cantera/cantera/commit/fd31fd500e1f73ab93149f71e005f9381da5b6c2) Initial implementation of two-term approximation EEDF solver
+  - [`4696652`](https://github.com/cantera/cantera/commit/46966524f1752fa8269806c5028bb6e50daf5e98) Restore elastic power loss after adding EEDF solver
+  - [`2c3b7f1`](https://github.com/cantera/cantera/commit/2c3b7f13b99be11fe736fcf6351fafe165ad2854) Updates to EEDF solver
+  - [`db955bd`](https://github.com/cantera/cantera/commit/db955bd62c09097a270762588d4dd49d0d5be530) Delete unnecessary setDiscretizedElectronEnergyDist method
+  - [`fe5cafc`](https://github.com/cantera/cantera/commit/fe5cafca579e902c77dded3c9f27b8b9058883c3) only updateElectronTemperatureFromEDist in twoTerm when EEDF is valid
+  - [`3776098`](https://github.com/cantera/cantera/commit/377609887b8e828b36d481d8a7815739b9dcc9c4) Removed redundant normalized elastic electron energy loss rate calcs
+  - [`cde8a63`](https://github.com/cantera/cantera/commit/cde8a634df99b1bf930211901d89f0394cd182ff) All tests passed, and reactor and solver still work
+  - [`99dc3d0`](https://github.com/cantera/cantera/commit/99dc3d027348999327a6fc040f11bc2f620f3190) added EEDF solver test to python test suite
+  - [`154aa92`](https://github.com/cantera/cantera/commit/154aa927988763c65624a448b6aa0bceaffa1c4b) writelog cleanup
+  - [`d7e4883`](https://github.com/cantera/cantera/commit/d7e4883a5bf648b231eff99d4e0e7bb759ca84b4) Ensure proper initialization in ElectronCollisionPlasma modifyRateCon…
+  - [`8a9cbb1`](https://github.com/cantera/cantera/commit/8a9cbb1c7ffd83e226a39d45aa98a846afc96733) Add nanosecond pulse plasma example
+  - [`1088ca5`](https://github.com/cantera/cantera/commit/1088ca51cadb861a8fb119e259b60fcacf2335a4) Remove unused variables in EEDFTwoTermApproximation
+  - [`e9bb99f`](https://github.com/cantera/cantera/commit/e9bb99f08c9f837e3831025b70241b73fb7f3167) added doxygen style comments to ElectronCollisionPlasmaRate, supresse…
+  - [`f549ac6`](https://github.com/cantera/cantera/commit/f549ac6653fc19ab54933dc8122213cf7506560f) fixed docstringstring in plasmatest and removed whitespace
+  - [`662bb43`](https://github.com/cantera/cantera/commit/662bb4316a018c6b05eeba215a479552f0fe7780) [Plasma] Fix caching of interpolated cross sections
+  - [`ef19794`](https://github.com/cantera/cantera/commit/ef19794c8c994c713503afa43627f84247ae93fb) [Kinetics] Avoid unnecessary reinitialization of collisions
+  - [`c116f6e`](https://github.com/cantera/cantera/commit/c116f6e8cb74ca4ba118ecd379170d75f2a8787d) [Plasma] Use consistent YAML formatting for tabulated cross-sections
+  - [`bced704`](https://github.com/cantera/cantera/commit/bced704d416933042f30a7117566a9b5f63df04a) [Plasma] Consolidate initialization of collisions from plasma rate
+  - [`09a6b1e`](https://github.com/cantera/cantera/commit/09a6b1eff460a8048da129f2387b5ff9e524015a) [Plasma] Use ElectronCollisionPlasmaRate for all collisions
+  - [`2937b47`](https://github.com/cantera/cantera/commit/2937b47aed6f3fad1bd7fe69da153b0bb5f7bfbb) Cleanup of PlasmaPhase and EEDFTwoTerm solver
+  - [`b7d1d21`](https://github.com/cantera/cantera/commit/b7d1d210439dd3d29705682e42e961b000d68fbe) [Reactor] Deprecate intEnergy_mass
+  - [`63fd4b6`](https://github.com/cantera/cantera/commit/63fd4b6229f93b47a2c6f967f3943eccc7c73add) [CI] Automatically check out linked example-data PRs
+  - [`9f8c65c`](https://github.com/cantera/cantera/commit/9f8c65c702bedb821d0cf52701a0bbe833107f0f) [Plasma] Allow marked duplicate "effective" collisions
+  - [`c269ec6`](https://github.com/cantera/cantera/commit/c269ec6d4e535c75d2405e7f3e8402f4c7a705b6) [Kinetics] Remove unnecessary new functions
+  - [`bd29131`](https://github.com/cantera/cantera/commit/bd2913101dd64b95b046599aff17052e344b4148) Make checkFinite input const
+  - [`58856eb`](https://github.com/cantera/cantera/commit/58856eb67ea9e09cdfbb004f6e0053f31c2ea062) [Plasma] Cleanup of EEDF solver and PlasmaPhase classes
+  - [`9a702bb`](https://github.com/cantera/cantera/commit/9a702bbf1f9cc3aa775372ba8c078db0711c84ff) Update authors list
+  - [`708fa79`](https://github.com/cantera/cantera/commit/708fa79066e2c67dbeb13df0b42703db8240eee4) addressed comments on PR
+  - [`bdb3274`](https://github.com/cantera/cantera/commit/bdb3274801e637a69db1b1e98833db6634aca809) removed TwoTermOpt class and cited Phelps database on plasma-eedf exa…
+- [#1949](https://github.com/Cantera/cantera/pull/1949) Fix flowcontroller visualisation (#1938)
+  - [`2c5b843`](https://github.com/cantera/cantera/commit/2c5b843cf428765bb2af4546a67631ea9b322a6e) Fix flowcontroller visualisation (#1938)
+- [#1952](https://github.com/Cantera/cantera/pull/1952) Add post-merge test to track sporadic failures
+  - [`3382e32`](https://github.com/cantera/cantera/commit/3382e32edc49eaa5de0db96a1b304819f36ac7b6) [CI] Add post-merge test to track #1916
+- [#1953](https://github.com/Cantera/cantera/pull/1953) Update example_data submodule with plasma mechanisms
+  - [`3375822`](https://github.com/cantera/cantera/commit/337582255304c3e2ff4e82845bee454968f2f05e) [Examples] Update example_data submodule with plasma mechanisms
+- [#1951](https://github.com/Cantera/cantera/pull/1951) Consolidate Gaussian1 functors
+  - [`9aa6e2b`](https://github.com/cantera/cantera/commit/9aa6e2be8c3373b45211199fe6c59efe04609604) [samples] Do not use kebab-case in sample name
+  - [`31508a8`](https://github.com/cantera/cantera/commit/31508a8adea003bb0290da8ef684b064f6944e38) [samples] Do not use CamelCase in sample names
+  - [`45185f4`](https://github.com/cantera/cantera/commit/45185f417945ee0b4aeb4c6af3b39d40d6ea9751) [samples] Use Gaussian1 functor where applicable
+  - [`be094a4`](https://github.com/cantera/cantera/commit/be094a4e705b4b9dda8298b75bf33c5200648680) [samples] Update file name from submodule
+  - [`badd326`](https://github.com/cantera/cantera/commit/badd3264fad32208e8245890feb7f396fb46d451) [Sphinx] Fix references for renamed samples
+  - [`794cc53`](https://github.com/cantera/cantera/commit/794cc53a10222ba5bf7e233444997f424b3c9ffb) [Examples] Update example_data submodule
+- [#1955](https://github.com/Cantera/cantera/pull/1955) Fix synchronization of Reservoir state
+  - [`4b6712f`](https://github.com/cantera/cantera/commit/4b6712fbc9dafc904511da66ea12748beb051306) [Reactor] Fix synchronization of Reservoir state
+- [#1956](https://github.com/Cantera/cantera/pull/1956) Fix SolutionArray.read_csv when using Pandas 3.x
+  - [`a0f9205`](https://github.com/cantera/cantera/commit/a0f9205a7840fd3cec6dae4a40e15669e1eae0f8) [Python] Fix SolutionArray.from_csv for Pandas 3.0
+  - [`f9114ec`](https://github.com/cantera/cantera/commit/f9114eca3fc70363eaa44e5c97c14e4015bb253e) [CI] Update post-merge tests
+- [#1960](https://github.com/Cantera/cantera/pull/1960) Update Pint version check
+  - [`38fbee0`](https://github.com/cantera/cantera/commit/38fbee09c83252638bacc518c0759aa9418730dd) [Test] Update Pint version check
+- [#1958](https://github.com/Cantera/cantera/pull/1958) Update C++ transport docs
+  - [`a0ee011`](https://github.com/cantera/cantera/commit/a0ee011540c2b264982c47e53236a22df5682e9f) [Doc] Fix description of binary diffusion coefficient fits
+  - [`cc0c6ae`](https://github.com/cantera/cantera/commit/cc0c6aef789b230b1f133c823bf8550f0ce61611) [Doc] Correct erroneous description of array structures
+  - [`aa186eb`](https://github.com/cantera/cantera/commit/aa186eb3be2d256a0adb964a362634d2ae1e3e48) [Doc] Clean up docstrings for "get flux" methods
+  - [`9f394a0`](https://github.com/cantera/cantera/commit/9f394a00d3451e008bc3190888e59f0a7ae644fa) [Doc] Harmonize representation of units in Transport classes
+  - [`639240c`](https://github.com/cantera/cantera/commit/639240c2c4dd59bb0347c13a189b3d7b931af163) [Doc] Improve consistency and formatting of Transport math expressions
+  - [`a1a0a2a`](https://github.com/cantera/cantera/commit/a1a0a2ab5d52570d8ad3e75725deae3997d1cbcf) [Doc] Describe preferred style for notating units
+  - [`04a4a91`](https://github.com/cantera/cantera/commit/04a4a913ca12c4b2904a97ca3fc8d0b52a71ff48) [Doc] Make references to number of species consistent in Transport cl…
+  - [`1daaf9b`](https://github.com/cantera/cantera/commit/1daaf9b9121cf0e98f5bd8e650a436537489edd0) [Doc] Update code-like formatting in Transport docs
+  - [`b57e643`](https://github.com/cantera/cantera/commit/b57e6439bd747828c6fefdb3c1abf03a02951900) [Doc] Elaborate on brief/detailed Doxygen docstrings
+- [#1961](https://github.com/Cantera/cantera/pull/1961) Fix and simplify options for solving electric field/ion diffusion
+  - [`4fbbb16`](https://github.com/cantera/cantera/commit/4fbbb1611e32535d1c138e2d48120300afe1784c) [1D] Fix and simplify options for solving electric field/ion diffusion
+- [#1963](https://github.com/Cantera/cantera/pull/1963) Bump the actions group with 8 updates
+  - [`4f2bd17`](https://github.com/cantera/cantera/commit/4f2bd171e8c35fa845cd68540926949f7ca4c767) Bump the actions group with 8 updates
+  - [`8ebb411`](https://github.com/cantera/cantera/commit/8ebb411b299d568528c66f77085da8e2341c5c19) [CI] Ensure only one upload of Doxygen artifact
+- [#1962](https://github.com/Cantera/cantera/pull/1962) Add post-merge CI jobs for dev versions of dependencies
+  - [`593f6ec`](https://github.com/cantera/cantera/commit/593f6ec6f71087e995054d592bb96d557a46f194) Use new location for HighFive
+  - [`bb5f5a8`](https://github.com/cantera/cantera/commit/bb5f5a82937cb70193058af9bcefc5c3d0a61947) [SCons] Fix setting hdf5 library name with system HighFive
+  - [`87333f4`](https://github.com/cantera/cantera/commit/87333f48d80e4ad45454d9c171b8d9fdba5fa594) [CI] Add post-merge tests for build dependencies
+  - [`fd4db0b`](https://github.com/cantera/cantera/commit/fd4db0bbff27839d12f3260c3ed7291cfe835d64) [CI] Add Docker-based Debian tests
+  - [`0faa293`](https://github.com/cantera/cantera/commit/0faa2936ebb81fcd7448728091b817fdaf707ab5) [SCons] Fix RPATH config for Homebrew GCC
+  - [`5284fb4`](https://github.com/cantera/cantera/commit/5284fb402262301a0375a4dba4d3129f725261a1) [SCons] Fix error message when system_sundials=y not satisfied
+  - [`e9fa595`](https://github.com/cantera/cantera/commit/e9fa5953081952ed5fac78c2acfb43710827187b) [CI] Test with Homebrew GCC
+- [#1965](https://github.com/Cantera/cantera/pull/1965) Fix handling of falloff reactions with extra apparent third body
+  - [`71ffab4`](https://github.com/cantera/cantera/commit/71ffab4f1ee00fb6c644b8eee5e31e0a92f0e1c1) [Input] Fix handling of falloff reactions with extra apparent third body
+- [#1966](https://github.com/Cantera/cantera/pull/1966) Deprecate ReactorBase::addThermo
+  - [`4cac7ac`](https://github.com/cantera/cantera/commit/4cac7accf2ec558e8c1ab27bf5149a69e00155b9) [Reactor] deprecate ReactorBase::addThermo
+- [#1964](https://github.com/Cantera/cantera/pull/1964) feat: pickling of SolutionArray objects (fixes #543)
+  - [`54285bd`](https://github.com/cantera/cantera/commit/54285bd3f52f2594a824fa88a132235ac39f692c) feat: pickling of SolutionArray objects (fixes #543)
+  - [`9622b88`](https://github.com/cantera/cantera/commit/9622b885ee9b568dc5939a33baadafa5db432bdb) test: add test for SolutionArray objects
+  - [`ffb134d`](https://github.com/cantera/cantera/commit/ffb134dd75064f34e2c88e963d6bc3aca8ec791b) style: fix whitespace linter errors
+  - [`7fcd38e`](https://github.com/cantera/cantera/commit/7fcd38e8e296233cdba1c6f8a7cf4561a669cfa8) style: fix whitespace linter errors (2/2)
+  - [`7b7a538`](https://github.com/cantera/cantera/commit/7b7a5380f636fa519b1fcccfa8977f9322c17296) style: implement feedback on pickling SolutionArrays (#1964)
+  - [`304136c`](https://github.com/cantera/cantera/commit/304136ca6fff1b76d53a2d35f2b1f57e74844746) [SolutionArray] Enable appending to empty file
+  - [`aa8a385`](https://github.com/cantera/cantera/commit/aa8a385766c04deafc9084508f473b4679d938d7) [Python] Some edits on SolutionArray pickling
+- [#1911](https://github.com/Cantera/cantera/pull/1911) Fix MATLAB interface samples
+  - [`bdcf4f8`](https://github.com/cantera/cantera/commit/bdcf4f80430405619432caff3830235cd7837bd1) [MATLAB] Fixed Sim1D.display
+  - [`90d4dc0`](https://github.com/cantera/cantera/commit/90d4dc073c13ac4d6c406a6938f3af36794b62cb) [MATLAB] add correct units for axis for periodic_cstr.m sample
+  - [`ed52e80`](https://github.com/cantera/cantera/commit/ed52e8050a1c436935301faee4df513c85023cd4) [MATLAB] Added massDensity property to ThermoPhase
+  - [`be5846a`](https://github.com/cantera/cantera/commit/be5846a3545192ac09ad5c4780800a5d8f334ad7) [MATLAB] Fixed some samples and added try catch to test_examples.m
+  - [`eda1ba4`](https://github.com/cantera/cantera/commit/eda1ba4f2faab5132d0fd830fda0c7a3034dabe3) [MATLAB] Changed how search paths are set
+  - [`7e3c29f`](https://github.com/cantera/cantera/commit/7e3c29f1ad5c810129c001b2c0fd6e97926527d9) [MATLAB] Changed CI workflow to account for change
+  - [`9635173`](https://github.com/cantera/cantera/commit/96351731d396190fc31f44452018287aef216b0c) [MATLAB] Removed ctRoot
+  - [`8394b16`](https://github.com/cantera/cantera/commit/8394b16eb2327b6343645f2ab16e8065ff0f502b) [MATLAB] Added checks for Func1 class destructor
+  - [`6556ca0`](https://github.com/cantera/cantera/commit/6556ca01e8d368051ca0ea831cb10a017132f709) [MATLAB] Fixed multicomponent transport test
+  - [`028b457`](https://github.com/cantera/cantera/commit/028b457e670f3ecb043ce1abf466daca581587e0) [MATLAB] Changed installation instructions
+  - [`44b4911`](https://github.com/cantera/cantera/commit/44b491108c4494c593a2c93bab9bd78acd4abe61) [MATLAB] Changed how ctPaths work
+  - [`5e5d170`](https://github.com/cantera/cantera/commit/5e5d170ef13e5801dae3b224f305d9a653252b6e) [MATLAB] Incorporated sample tests into CI
+  - [`a66e2f8`](https://github.com/cantera/cantera/commit/a66e2f8373440d22306a4e0f9f1dc444c3a24614) [MATLAB] Changed installation guide and docs
+  - [`26c34ce`](https://github.com/cantera/cantera/commit/26c34ce995ab81313317e44df34b5d6c2bf6a99d) [MATLAB] Removed `savepath` behavior from ctPaths
+  - [`04ac6fb`](https://github.com/cantera/cantera/commit/04ac6fba75e09e990dedd7821e69bd63d79dd841) [MATLAB] Renamed Sim1D.display to Sim1D.show
+  - [`ce94581`](https://github.com/cantera/cantera/commit/ce94581b08dece2290ef173a7f170cad61d1a27f) [MATLAB] Fixed issues with ignition examples
+  - [`d98b091`](https://github.com/cantera/cantera/commit/d98b091d94b5eb51d88b10d4c4cac423f331801c) [MATLAB] Removed the pre-test set up steps
+  - [`2e01594`](https://github.com/cantera/cantera/commit/2e015943a7bce14a7c1609a69e8f3837006f9a61) Update authors list
+- [#1967](https://github.com/Cantera/cantera/pull/1967) Fix 1D flame auto-solve after restoring from Pandas
+  - [`57b1584`](https://github.com/cantera/cantera/commit/57b15843a30118b968576817fcebfd102b4cdc3e) [Python/1D] Fix auto-solve after restoring from Pandas
+- [#1959](https://github.com/Cantera/cantera/pull/1959) Deprecate LatticePhase and LatticeSolidPhase
+  - [`b3056bf`](https://github.com/cantera/cantera/commit/b3056bf5848d50ab0a610cbe44979649970e7bd6) [Doc] Replace use of 'lattice' in YAML surface example
+  - [`603cb60`](https://github.com/cantera/cantera/commit/603cb601153623267e7568ebf193be0b49f22cb4) [Thermo] Deprecate LatticePhase and LatticeSolidPhase
+- [#1969](https://github.com/Cantera/cantera/pull/1969) Correct heat transfer coefficient unit in docstring
+  - [`ba8d45c`](https://github.com/cantera/cantera/commit/ba8d45c14b6cd24b9dcaad91ff84f8d575ce4f3e) Correct heat transfer coefficient unit in docstring
+- [#1968](https://github.com/Cantera/cantera/pull/1968) Bump version to 3.2.0a3
+  - [`72d21e1`](https://github.com/cantera/cantera/commit/72d21e1c7fbf6e325bf2a58d013c744aaf7480ad) Bump version to 3.2.0a3
+  - [`0c561b6`](https://github.com/cantera/cantera/commit/0c561b64ea1cad8b54dd723d52a6d90db004a208) Fix miscellaneous documentation typos
+- [#1972](https://github.com/Cantera/cantera/pull/1972) Indicate compatibility with Python 3.14
+  - [`d09da96`](https://github.com/cantera/cantera/commit/d09da9689de7ef5bf8212468fddd578bd39f55e6) [SCons] Indicate compatibility with Python 3.14
+- [#1970](https://github.com/Cantera/cantera/pull/1970) Use unicode superscript in Python docstrings / tweak pickle
+  - [`28ed297`](https://github.com/cantera/cantera/commit/28ed29739926094080c10a23a1a780cf3ac7cc3e) [Python] Address reviewer comments from #1964
+  - [`0259280`](https://github.com/cantera/cantera/commit/0259280dfdca09b0bf70e784d46ec44902830aaa) [Python] Check infile when creating Solution
+  - [`19f9c1a`](https://github.com/cantera/cantera/commit/19f9c1a833d1501e30fb75c9730849aff4948915) [unittest] Check SolutionArray parameters
+  - [`ca88f08`](https://github.com/cantera/cantera/commit/ca88f08c3e861056c7b977d40db11b998944d20f) [Python] Use unicode superscripts in docstrings
+- [#1973](https://github.com/Cantera/cantera/pull/1973) Update minimum CMake version in generated build scripts
+  - [`1c0b7f4`](https://github.com/cantera/cantera/commit/1c0b7f4d05e592d05130df85b27385da060dc6d2) Update minimum CMake version for generated build scripts
+  - [`33e5afc`](https://github.com/cantera/cantera/commit/33e5afc29b6cc4533521e9af3c7e9903ca7e801f) Eliminate use of deprecated method in C++ combustor example
+- [#1975](https://github.com/Cantera/cantera/pull/1975) Fix installation path for generated clib sample
+  - [`a68b277`](https://github.com/cantera/cantera/commit/a68b2771e587f4d4758bfe960c2388fb5f97c376) [SCons] Fix installation path for generated clib sample
+- [#1979](https://github.com/Cantera/cantera/pull/1979) Fix introspection of key names in AnyMap generated from Python
+  - [`ccb9c11`](https://github.com/cantera/cantera/commit/ccb9c116b82db42de55766117f44e51eacda29ab) Fix introspection of key names in AnyMap generated from Python
+- [#1977](https://github.com/Cantera/cantera/pull/1977) Fix installation of generated CLib headers
+  - [`b801cc3`](https://github.com/cantera/cantera/commit/b801cc3f18fed0b6a97bd32bd88e8381a0ee946a) [SCons] Fix installation of generated CLib headers
+- [#1978](https://github.com/Cantera/cantera/pull/1978) Eliminate redundancy in Arrhenius / ArrheniusRate
+  - [`82006bc`](https://github.com/cantera/cantera/commit/82006bc38b29716f921a83e98794212e3b875016) [Python] Fix modifying rates using Arrhenius objects
+  - [`72fbf27`](https://github.com/cantera/cantera/commit/72fbf271f023145e93993cc0ab6fd0a79448ab66) [Python] Replace and deprecate class Arrhenius
+- [#1981](https://github.com/Cantera/cantera/pull/1981) Restore ThermoPhase state after error setting state
+  - [`69e974c`](https://github.com/cantera/cantera/commit/69e974cc07999f91bb3d80c50a182432c7e7e3db) [CI] Fix use of undefined variables in workflows
+  - [`30495c4`](https://github.com/cantera/cantera/commit/30495c415dc151e9054f7a21b5b12027d454d8a7) [Thermo] Add functions to save/restore state excluding composition
+  - [`5cdf819`](https://github.com/cantera/cantera/commit/5cdf819e36b5fbb52c6230da9e9a34efddedb6df) [Thermo] Remove unnecessary setState overrides
+  - [`e6c2c10`](https://github.com/cantera/cantera/commit/e6c2c102bfa1232bf3aa779c7fefdbf5fb065d0a) [Thermo] Check for negative pressure in VPStandardStateTP
+  - [`c6ca2ca`](https://github.com/cantera/cantera/commit/c6ca2ca8d27d5af034ed769a8ad5ddff30452058) [Thermo] Revert to previous state after error setting thermo state
+- [#1982](https://github.com/Cantera/cantera/pull/1982) Update sdist and cibuildwheel configuration
+  - [`f598051`](https://github.com/cantera/cantera/commit/f598051d3c5bccbae9f14dcfa3f512b141c6fe3f) [Sdist/Wheel] Bump Ninja to 1.13 or greater
+  - [`ceee762`](https://github.com/cantera/cantera/commit/ceee7624b438118419bf91cced707e94f4d3f822) [cibuildwheel] Use the uv-backed build backend for speed
+  - [`793008d`](https://github.com/cantera/cantera/commit/793008dc2c06300f95d3a13843244cb827af2fab) [cibuildwheel] Only build 64-bit archs
+  - [`5513c89`](https://github.com/cantera/cantera/commit/5513c89f785f448fa68f112183ca02c1a44fe533) [cibuildwheel] Skip free-threading Python on Windows
+  - [`5c0df3e`](https://github.com/cantera/cantera/commit/5c0df3e442ff0b528463b1abb7e63a905aad54a8) [Sdist/Wheel] Update dependency versions
+  - [`1b524bc`](https://github.com/cantera/cantera/commit/1b524bcd57eb7ee5a1f1c1bdb7037ed94cc2dc85) [Sdist/wheel] Add Python 3.14 classifier
+  - [`3e83530`](https://github.com/cantera/cantera/commit/3e8353044db39ef24836135e78e3adf690274d61) Bump to 3.2.0a4
+- [#1983](https://github.com/Cantera/cantera/pull/1983) Add input file/example disclaimers
+  - [`9978017`](https://github.com/cantera/cantera/commit/9978017896e1a76c94f7f2d432fd95708c4e9c9b) [docs] Fix example_data paths
+  - [`68cf9f5`](https://github.com/cantera/cantera/commit/68cf9f5f02f9f2c6ee3c256c5329ed66ab8b8799) [doc] Add disclaimer for example input files
+  - [`1c09f9f`](https://github.com/cantera/cantera/commit/1c09f9fa82bfb9f1f5338a16300522d11de073e1) [doc] Add disclaimer for example files
+  - [`d68b4d8`](https://github.com/cantera/cantera/commit/d68b4d810aa30866b22b748f31ad75d988e01f57) [SCons] Install data/README.md
+  - [`511f6b8`](https://github.com/cantera/cantera/commit/511f6b828592d4c40c72cf623b67d7708d150ef7) [docs] Simplify examples landing page
+- [#1986](https://github.com/Cantera/cantera/pull/1986) Refactor CLib Cabinet
+  - [`b9eb205`](https://github.com/cantera/cantera/commit/b9eb2052a35a1d322c2f98494f32896c660111ff) [sourcegen] Remove obsolete reserved functions
+  - [`f6d64b9`](https://github.com/cantera/cantera/commit/f6d64b9ef4cb8412e17c7bde6e3e9db81de431b2) [clib] Copy Cabinet.h
+  - [`83e20aa`](https://github.com/cantera/cantera/commit/83e20aa9a589b0f37747d6801b4ed27630795b4b) [docs] Remove obsolete references
+  - [`b76abd8`](https://github.com/cantera/cantera/commit/b76abd842461bd631ac84cf1eaf8cc8459414dd0) [clib] Remove obsolete Cabinet code
+  - [`cdeccf4`](https://github.com/cantera/cantera/commit/cdeccf4a1308fb24fa066edbc2bb3f1a4c10f62e) [sourcegen] Update recipes
+  - [`33aab53`](https://github.com/cantera/cantera/commit/33aab5314080b2ee19246fc65dadc77af9f71068) [sourcegen] Remove unused code
+  - [`f861291`](https://github.com/cantera/cantera/commit/f8612916f7de425fba97be515dfbd37978393927) [CI] Update clib-test
+  - [`7d85643`](https://github.com/cantera/cantera/commit/7d85643ace11dcfda2202185c78be474fa8fc02f) [clib] Drop 'generated' from CLib samples
+  - [`36bd072`](https://github.com/cantera/cantera/commit/36bd072033e6df1a0fb1427c0a935b195b66eb14) [clib] Remove 'generated' from CLib tests
+  - [`33e5dd8`](https://github.com/cantera/cantera/commit/33e5dd86609b459dbaefc15269f2c9ba827279aa) [sourcegen] Use j2 suffix for Jinja2 templates
+- [#1984](https://github.com/Cantera/cantera/pull/1984) Deprecate legacy convenience headers 
+  - [`bda6138`](https://github.com/cantera/cantera/commit/bda613828c8a043d5552d8d38caccb8ed5e8748f) [core] Deprecate old convenience headers
+  - [`23ef9d6`](https://github.com/cantera/cantera/commit/23ef9d61e4ad8985b0c903029b9a17c2ca7078e0) [core] Add Species/Reaction to core.h
+  - [`7fa6782`](https://github.com/cantera/cantera/commit/7fa67824495a3b2ab0949ec1c744a23506cbb087) [CI] Update headers for test
+  - [`d76fa76`](https://github.com/cantera/cantera/commit/d76fa76db52fd28bfb793a5e8edd59a772c89a34) [CI] Update headers for test_problems
+  - [`99550d0`](https://github.com/cantera/cantera/commit/99550d0c1e09f92a6ea82b9a4c02b8f32cd56fd4) [docs] Mark deprecated convenience headers
+- [#1987](https://github.com/Cantera/cantera/pull/1987) Clib paper cuts
+  - [`65f1ba4`](https://github.com/cantera/cantera/commit/65f1ba4aa173af4d4cb87f9cf0b3f59a28d25143) [sourcegen] Bump version to match 3.2.0a4
+  - [`dda6331`](https://github.com/cantera/cantera/commit/dda6331ea57443a625815c85257a97d1354bf324) [clib] Add sim1D_restore
+  - [`fa15cde`](https://github.com/cantera/cantera/commit/fa15cdeb20f44d962714e0dc12cc0fd22f63b7ab) Rename addDirectory->addDataDirectory
+- [#1990](https://github.com/Cantera/cantera/pull/1990) Bump the actions group with 8 updates
+  - [`96f98af`](https://github.com/cantera/cantera/commit/96f98afe8f9a8f8143aed1fd3afb12276b50614d) Bump the actions group with 8 updates
+- [#1868](https://github.com/Cantera/cantera/pull/1868) Matlab-to-Clib Interface Overhaul
+  - [`afb22bc`](https://github.com/cantera/cantera/commit/afb22bc79079caf02edea67d6cda4a9961337361) [MATLAB]Added automated scripts to build interface
+  - [`c6e0656`](https://github.com/cantera/cantera/commit/c6e065666b0488d722637c18fc3bc95e59c3b707) [MATLAB] Updated how array data is passed between
+  - [`5af200c`](https://github.com/cantera/cantera/commit/5af200c2560eb8e4c434aac76e502eb0dc9e2130) [MATLAB] Modified several class methods to be
+  - [`60b3922`](https://github.com/cantera/cantera/commit/60b39228b0021c268f4a041398a846b9404a4428) [MATLAB] Reworked a few Utility methods
+  - [`cf22548`](https://github.com/cantera/cantera/commit/cf225480fca38a77f60ba1bbbaf2c55ef6c783d8) [MATLAB] Reworked the scripts to build the Cantera
+  - [`b481eea`](https://github.com/cantera/cantera/commit/b481eea60cc1d7dcad276c85cd41cc502969ca0b) [MATLAB] Simplified the setup and teardown methods
+  - [`24734d1`](https://github.com/cantera/cantera/commit/24734d1679e7d30e18b00741cfc0f249f7639320) [MATLAB] Modified the CI for the new C++ interface
+  - [`a95bfd4`](https://github.com/cantera/cantera/commit/a95bfd4756a5ecadd039e57c485094f2732c6e84) [MATLAB] Removed ctPaths
+  - [`2364eac`](https://github.com/cantera/cantera/commit/2364eac00566ab429565726ac2dcfddf357339a3) [MATLAB] MATLAB interface loads from the correct
+  - [`05bf7d8`](https://github.com/cantera/cantera/commit/05bf7d850da0896f5903033d42c136a5fc22472c) [MATLAB] runMatlabInterfaceTests now searches for
+  - [`d7f7a0a`](https://github.com/cantera/cantera/commit/d7f7a0a6a869acdc0c2f9fad9ef75a1a5a577a80) [MATLAB] Updated readme, docstrings, and gitignore
+- [#1989](https://github.com/Cantera/cantera/pull/1989) Adding another readable unit m^3
+  - [`57f797c`](https://github.com/cantera/cantera/commit/57f797c388c17dfc6c0dea3c84f28c12aa7f3535) Adding another readable unit m^3
+  - [`e54e335`](https://github.com/cantera/cantera/commit/e54e3358b8db197a6cde71841b111cacb43ae9db) m^3 generalization
+- [#1921](https://github.com/Cantera/cantera/pull/1921) Clone Solution objects used by Reactor / ReactorSurface
+  - [`cd81b00`](https://github.com/cantera/cantera/commit/cd81b0075ba561dfedbff2aba28525873026a3d6) [Kinetics] Make Kinetics::parameters() const
+  - [`cca3fd2`](https://github.com/cantera/cantera/commit/cca3fd23cf36348eea766e8fcb9461f38da38232) [Solution] Add clone method covering ThermoPhase and Kinetics
+  - [`5cac37a`](https://github.com/cantera/cantera/commit/5cac37a1f1aec0bf3ac1ac5c5eb12100591e7e95) [Solution] Handle cloning of surface phases and InterfaceKinetics
+  - [`b0866c2`](https://github.com/cantera/cantera/commit/b0866c2eefc542a45c4256274c544107ffd0a087) [Solution] Handle cloning of Transport objects
+  - [`1ac37c9`](https://github.com/cantera/cantera/commit/1ac37c9132f9ed7aaa9ec3cf60ffac75437b2f71) [SCons] Make sure sourcegen reruns after changes
+  - [`e2ee2a9`](https://github.com/cantera/cantera/commit/e2ee2a9e63d4c22ec8c69048e43fe44465a1950b) [Reactor] Allow surfaces to be adjacent to multiple reactors
+  - [`604c305`](https://github.com/cantera/cantera/commit/604c305036e1bff0a5f31efe459a05605be45347) [Reactor] Allow cloning of some but not all adjacent phases
+  - [`f40e65a`](https://github.com/cantera/cantera/commit/f40e65a3678d198e7c3aa85a71ee5e52b25c4747) [Kinetics] Serialize rate multipliers
+  - [`6e02ab2`](https://github.com/cantera/cantera/commit/6e02ab2fec3753c7874bbb8d7de79cc9ba73823c) [Numerics] Improve handling of eval failure in dampStep
+  - [`1475e36`](https://github.com/cantera/cantera/commit/1475e36531e3de203342c0ba88ce9f3bbe0baa13) [Reactor] Automatically clone Solution objects
+  - [`c7a4cd6`](https://github.com/cantera/cantera/commit/c7a4cd6059a6dd6b761032e15af0dfd9aca61d18) [Python] Avoid errors from wrapping same C++ Solution twice
+  - [`1c913b9`](https://github.com/cantera/cantera/commit/1c913b98eb04223ffebd31e7b01ba2408b803625) [Reactor] Make cloning of Solution objects optional
+  - [`443c32a`](https://github.com/cantera/cantera/commit/443c32a5900dfbf1c834bea2fd48076b407c95e5) [Input/Kinetics] Fix automatic duplicate labeling
+  - [`a3110b2`](https://github.com/cantera/cantera/commit/a3110b2222346c5d5d5289daf4c241d2f3d58842) [Reactor] Check for re-used Solution objects
+  - [`feba5f0`](https://github.com/cantera/cantera/commit/feba5f016bbc4e850df6a4763c6860e4e9bfe11a) [Reactor] Improve error handling related to reactor surfaces
+  - [`1d81c0b`](https://github.com/cantera/cantera/commit/1d81c0b1904ccd168537b150ec4d493889ce41b4) Handle Solution cloning in new CLib
+  - [`34eff7e`](https://github.com/cantera/cantera/commit/34eff7e7ba0758cd9be099d2bbd717af324ad8fc) Fix handling of ReactorSurface for use in legacy CLib
+  - [`db45071`](https://github.com/cantera/cantera/commit/db4507187910f2b766c5bed53e447733db4cb128) Add reactor_newSurface
+  - [`4a88000`](https://github.com/cantera/cantera/commit/4a880002230454861e1e59ff2c4e768065ae21ab) [Test] Add test of reactor surfaces for new CLib
+  - [`566665f`](https://github.com/cantera/cantera/commit/566665faaef8817d9c28ceb20d6473f6b423b75d) [Doc] Update some cloning docs / deprecation / TODO notes
+  - [`70cc720`](https://github.com/cantera/cantera/commit/70cc7209ce95524ea152f00de44777e22194791f) [MATLAB] Remove "clear all" commands that interfere with test logging
+  - [`97da520`](https://github.com/cantera/cantera/commit/97da5208c1800715761653fe52d8d58c3c010e38) [Reactor] Deprecate unused version of addSurface
+  - [`b614984`](https://github.com/cantera/cantera/commit/b614984b1c0caac8c1f3dcd798a119b6aea4bffa) [MATLAB] Fix test warnings related to reactor cloning
+- [#2001](https://github.com/Cantera/cantera/pull/2001) Toward consistent naming of reactor "contents"
+  - [`2409e8d`](https://github.com/cantera/cantera/commit/2409e8d291d290138fb72602c12b5de560eb1131) [Reactor] Begin transition of ReactorBase.contents to return Solution
+  - [`865b801`](https://github.com/cantera/cantera/commit/865b8011937433d98b44a3e3d40d2206198859c4) [Python] Rename ReactorBase.thermo to contents
+  - [`26500df`](https://github.com/cantera/cantera/commit/26500df4b40e8924c8095c920ec65b3ab969567c) [Python] Deprecate kinetics property of Reactor and ReactorSurface
+  - [`1768cf6`](https://github.com/cantera/cantera/commit/1768cf649b6680240a74fe8d6f7e694e68063ec1) [Reactor] Make ReactorSurface.syncState consistent with ReactorBase
+- [#1988](https://github.com/Cantera/cantera/pull/1988) Fix lxcat2yaml.py for empty product case
+  - [`3fd5f18`](https://github.com/cantera/cantera/commit/3fd5f18d7fdaab5d67c64c035b9f52669d6aab14) [interface] fix lxcat2yaml.py for no product case
+  - [`05e40d1`](https://github.com/cantera/cantera/commit/05e40d13e7ba79f9105646d326a56f03d4f50227) [test] check lxcat2yaml coversion of a elastic collision without the …
+- [#1993](https://github.com/Cantera/cantera/pull/1993) Replace macos-13 runners
+  - [`3e99c4e`](https://github.com/cantera/cantera/commit/3e99c4eccfafe06c7940e88530c3a1bd8fd59001) [CI] Replace macos-13 / add macos-15-intel runner
+- [#1995](https://github.com/Cantera/cantera/pull/1995) Make `Sim1D`/`Domain1D` and `SolutionArray` usage more consistent
+  - [`7228494`](https://github.com/cantera/cantera/commit/7228494f55b72193881161163c9f06ed463c811b) [oneD] Rename 'lambda' to 'Lambda'
+  - [`5810fa4`](https://github.com/cantera/cantera/commit/5810fa4d1218538468042683eb1572215a1d9fce) [oneD] Edge case for importing 'lambda'
+  - [`1eb566b`](https://github.com/cantera/cantera/commit/1eb566b90ac4cd5ae6b914cffd3f45d8d1800ca7) [SolutionArray] Enable data path for HDF5 files
+  - [`ed74476`](https://github.com/cantera/cantera/commit/ed744769cadfad753d6d6284b24484007d4cc7b5) [SolutionArray] Implement component alias names
+  - [`31e14ee`](https://github.com/cantera/cantera/commit/31e14ee66f28b7c579e5c2a45927ebd9c2803ed5) [SolutionArray] Implement legacy import
+  - [`7263b9d`](https://github.com/cantera/cantera/commit/7263b9d532b59891de5610906c3fb439b8cbf0b9) [oneD] Implement component alias names
+  - [`b15485a`](https://github.com/cantera/cantera/commit/b15485a28575d5051d6bfdb4de13f1161a2bd57f) [oneD] Implement set/getValues
+  - [`c0be0b8`](https://github.com/cantera/cantera/commit/c0be0b8f2e764d4ccaf9d0f5b367abfa8e4d549c) [unittest] Test deprecated 'lambda' and other updates
+  - [`96aa3a1`](https://github.com/cantera/cantera/commit/96aa3a19ea9dbed0335610b7400c21edcba6748f) [onedim] Address remaining papercuts
+  - [`44581d7`](https://github.com/cantera/cantera/commit/44581d71d6cb4e0821353f1c807eb16a007f8bb8) [oneD] Tie set/getValues to Domain1D
+  - [`cbec1da`](https://github.com/cantera/cantera/commit/cbec1da4640eb45481318d1b10391f132d3b3e78) [oneD] Update APIs for set/getValues
+  - [`de25fb9`](https://github.com/cantera/cantera/commit/de25fb9531d9da048a2a7ac5bfa1112c8f00bea1) [unittest] Update oneD unit tests
+  - [`59d2bb6`](https://github.com/cantera/cantera/commit/59d2bb6a1539eef58250a131907602372a588c22) [samples] Simplify profile setting
+  - [`97249f2`](https://github.com/cantera/cantera/commit/97249f2ddcdc2216d120abb8f999edf9f92241bf) [Python] Use grid setters/getters
+  - [`a3d69cb`](https://github.com/cantera/cantera/commit/a3d69cb5b0e7e91f3415eead0e5859795734d5bd) [oneD] Make setProfile accessible from Domain1D
+  - [`93675b3`](https://github.com/cantera/cantera/commit/93675b3407866b692a5ffd2e836f2a7c5e526082) [unittest/samples] Use updated methods
+  - [`b20dea6`](https://github.com/cantera/cantera/commit/b20dea6fad175aaed1c49b0e0a77c9057348442e) [oneD] Streamline access to work vector
+  - [`553544e`](https://github.com/cantera/cantera/commit/553544eba7d2cfff914a566b64e702a490260506) [oneD] Simplify to/fromArray
+  - [`e34069b`](https://github.com/cantera/cantera/commit/e34069b4d98ed2415a37030f116c410fc95ec51a) Address review comments
+  - [`c6937cf`](https://github.com/cantera/cantera/commit/c6937cf0499bac88fc425960385d48931f3e0e0d) [oneD] Rename spread_rate to spreadRate
+  - [`858f5e5`](https://github.com/cantera/cantera/commit/858f5e5a812de3ad56c604b4f7c79dfe5fd039d7) [oneD] Deprecate checkers used by legacy CLib
+  - [`bc3d6ff`](https://github.com/cantera/cantera/commit/bc3d6ff3c5de223fd37b90028cf40f76e99d281e) [oneD] Implement single value access for Domain1D
+  - [`8ed3bbc`](https://github.com/cantera/cantera/commit/8ed3bbc2ddb3e316a9541e55d717ee0254fd80c6) [oneD] Add Domain1D::values
+  - [`a6a341e`](https://github.com/cantera/cantera/commit/a6a341edfec8b8d68ba798b27142a7b461951cf1) [oneD] Simplify Domain1D::value API
+- [#2009](https://github.com/Cantera/cantera/pull/2009) Fix sourcegen markup
+  - [`90efa34`](https://github.com/cantera/cantera/commit/90efa3461ed5350625b947a4c3eac0d38d0038e9) [base] Fix docstring
+  - [`2b6bf8f`](https://github.com/cantera/cantera/commit/2b6bf8f9dea4b4c56387fa131da41e8eb0319615) [sourcegen] Fix glitch in XML parsing
+- [#2002](https://github.com/Cantera/cantera/pull/2002) Rename `ReactorBase::contents` to `ReactorBase::phase`
+  - [`8ef3115`](https://github.com/cantera/cantera/commit/8ef3115a06833accb916d58a5ea8bf713e6e83f9) [zeroD] Replace contents4 by phase
+  - [`6be47c3`](https://github.com/cantera/cantera/commit/6be47c3028405a12d9ddb74bed9d99cdde35cd2a) [Python] Rename ReactorBase.contents to phase
+  - [`7e9866e`](https://github.com/cantera/cantera/commit/7e9866e4a11284489201cd3b8bbbcf0c4ed0d5b5) [MATLAB] Replace contents with phase
+  - [`5daa2ec`](https://github.com/cantera/cantera/commit/5daa2ec5a49758c5595f527017b1115d4d0341ca) [docs] Avoid deprecation warnings
+  - [`c529551`](https://github.com/cantera/cantera/commit/c529551aeacecc6ec9cf9e24f61c2d367750775f) Address review comments
+  - [`a8ddb8d`](https://github.com/cantera/cantera/commit/a8ddb8d427708137ae0c79c0159ee3c9d40eeb9b) [Python] Avoid keyword for positional 'phase' parameter
+- [#2003](https://github.com/Cantera/cantera/pull/2003) Deprecate legacy Domain1D constructors
+  - [`d90322b`](https://github.com/cantera/cantera/commit/d90322b73d85f9cf218281720448a183b863b85e) [oneD] Deprecate legacy constructors
+  - [`c9c8d38`](https://github.com/cantera/cantera/commit/c9c8d3871ee558406295f96afc05b91ad81fa762) [Python] Deprecate Sim1D.phase
+  - [`2b2cdaf`](https://github.com/cantera/cantera/commit/2b2cdaf97ffea390d72892a90aab61bd163fb3c0) [SolutionArray] Rename SolutionArray::solution to phase
+  - [`daddd44`](https://github.com/cantera/cantera/commit/daddd44db301b29bb3e56b21b0180243e621a947) Address review comments
+- [#2011](https://github.com/Cantera/cantera/pull/2011) sourcegen improvements
+  - [`09556a3`](https://github.com/cantera/cantera/commit/09556a3c29f053369f466cb0ec080729df8cc9a1) [docs] Fix minor discrepancies
+  - [`635c275`](https://github.com/cantera/cantera/commit/635c275427121964df3234ad9a90f3a48f750ec6) [sourcegen] Fix minor glitches
+  - [`c03dfea`](https://github.com/cantera/cantera/commit/c03dfea07ca799447c526b95ba9095b18a54afa5) [sourcegen] Ensure all handles are int32_t
+  - [`396552c`](https://github.com/cantera/cantera/commit/396552c08f2a644020699db8c5804af01ae12a6f) [sourcegen] Fix vector [out] parameter
+  - [`f77249e`](https://github.com/cantera/cantera/commit/f77249edc683107b2fae3c152c898664c529ce0b) Improve docstrings
+  - [`c38f7bf`](https://github.com/cantera/cantera/commit/c38f7bf7afdd023e5d61846bd1e819eb9ce600d5) [sourcegen] Introduce Jinja2 macro
+  - [`7a50d2f`](https://github.com/cantera/cantera/commit/7a50d2fbfa9e9709980337d29c4a2e2b48caab19) [sourcegen] Leverage Jinja2 macros
+  - [`98de839`](https://github.com/cantera/cantera/commit/98de8391465b3cca58777ab9a110ee887fbe885d) [sourcegen] Implement extraction of deprecation message
+  - [`8a0b024`](https://github.com/cantera/cantera/commit/8a0b0249703c00a3fb453f2a04a9951219973cc2) [sourcegen] Remove _auto from header configuration
+  - [`2d06ee4`](https://github.com/cantera/cantera/commit/2d06ee44ec6d258d4c7391c59778a364f0c1ad0b) [doc] Document custom CLib code
+  - [`53ef255`](https://github.com/cantera/cantera/commit/53ef2557b1a2985592c97f6626aa75c41b902d16) [sourcegen] Ensure int32_t is present in all headers
+  - [`ab988c2`](https://github.com/cantera/cantera/commit/ab988c213b00b41256f3d1fc143d05f99baddd25) [sourcegen] Do not escape Cantera in \brief
+- [#2008](https://github.com/Cantera/cantera/pull/2008) Add Domain1D info to Python API
+  - [`f913c62`](https://github.com/cantera/cantera/commit/f913c624b5a841d8e378a98076e1420334296058) [oneD] Fix Flow1D::toArray
+  - [`6188d8b`](https://github.com/cantera/cantera/commit/6188d8b0930a00700d2a966e75e14ed434ccd9f8) [Python] Implement Domain1D.info
+  - [`7e21f3e`](https://github.com/cantera/cantera/commit/7e21f3ee8dec31333151b57839e024db19fef5a1) Address review comments
+- [#2010](https://github.com/Cantera/cantera/pull/2010) Make index lookups more robust
+  - [`55fe9d9`](https://github.com/cantera/cantera/commit/55fe9d9f4fdfefc808ee69611d1f3cb33cacedfd) [base] Update exception handling for elementIndex
+  - [`4bdc6e7`](https://github.com/cantera/cantera/commit/4bdc6e7de4c86c345091a2c1a89385814e719a00) [base] Make element index checking more consistent
+  - [`b2d6490`](https://github.com/cantera/cantera/commit/b2d649068d98cecd8ff5c2c322bd2531794f39fc) [base] Improve exception handling for speciesIndex
+  - [`d58a32d`](https://github.com/cantera/cantera/commit/d58a32d3babe9677d4b3fbae01955b6c70e0c372) [base] Make checkSpeciesIndex more useful
+  - [`b23315e`](https://github.com/cantera/cantera/commit/b23315e669ca32dd3358e47cd6000a6e7b46aeea) [base] Make phaseIndex more consistent
+  - [`acced3d`](https://github.com/cantera/cantera/commit/acced3d1e4083156150deb15bfa85c577c7282fa) [base] Address additional indices/deprecations
+  - [`99140c6`](https://github.com/cantera/cantera/commit/99140c68ff1bfa072c962c784679e152ae8d2114) [zeroD] Always raise exception for invalid entries
+  - [`1eb8e3c`](https://github.com/cantera/cantera/commit/1eb8e3c79191a796e404ec852bd412d9551c6f80) [base] Make exception messages consistent
+  - [`131cf7b`](https://github.com/cantera/cantera/commit/131cf7bdab232133c80b4cf7849b39f834692fd3) [Python] Simplify Sim1D.domain_index
+  - [`2d205b9`](https://github.com/cantera/cantera/commit/2d205b92451db913fe05fa36f54167c0656936e0) [unittest] Fix legacy CLib unit tests
+  - [`024a3cf`](https://github.com/cantera/cantera/commit/024a3cf4858bb50e2e5bbf5f49c9b90118832f44) [mix] Make return type consistent
+  - [`df45cd3`](https://github.com/cantera/cantera/commit/df45cd30f7b6777471758233f37d9b61167da690) Address review comments
+  - [`786f6c2`](https://github.com/cantera/cantera/commit/786f6c2fe3c448c6a8bb302b4766842767b85997) [base] Only issue warnings if <abc>Index behavior changes
+  - [`80ed3db`](https://github.com/cantera/cantera/commit/80ed3dbf4d8693545c4f13d4d94524bbbeb8fbe2) [legacy CLib] Add pragma deprecation warnings
+  - [`61f25b7`](https://github.com/cantera/cantera/commit/61f25b797da7e08ab07082c3d0a8bc132d52e9cf) [Kinetics] Implement raise option for kineticsSpeciesIndex
+  - [`5e351a1`](https://github.com/cantera/cantera/commit/5e351a1d8ed3b037a8d7725b9d59d5ca08c03a0a) [CLib] Implement temporary custom code
+- [#2012](https://github.com/Cantera/cantera/pull/2012) Fix intermittent CI failures and add Python 3.14 CI jobs
+  - [`b16d319`](https://github.com/cantera/cantera/commit/b16d31996de1c6729efe82b466f21dccdfc02e70) [CI] Print CPU info for jobs that only run tests
+  - [`1c6e203`](https://github.com/cantera/cantera/commit/1c6e2038cfcdb5d97d3b4a276f21df7c685875fa) [Samples] Use better initial guess for surface coverages
+  - [`dbfcd81`](https://github.com/cantera/cantera/commit/dbfcd8140adffebac4f096e3e99956cf6872c0f5) [1D] Relax default tolerances for ions / electrons
+  - [`457cb1f`](https://github.com/cantera/cantera/commit/457cb1f32bdffc5140b62ce219c063dc07f95e3f) [CI] Add standard jobs for Python 3.14
+- [#2015](https://github.com/Cantera/cantera/pull/2015) Handle removal of numpy.trapz
+  - [`335486c`](https://github.com/cantera/cantera/commit/335486c9d33fe292dacc7f4617ee33786a10dea3) [Python] Handle removal of numpy.trapz
+- [#2014](https://github.com/Cantera/cantera/pull/2014) Improve exceptions for abcName()
+  - [`7ff3958`](https://github.com/cantera/cantera/commit/7ff3958b87e30e0439d5f8a919b75578f82ff8d9) [base] Improve abcName exception handling
+  - [`6e1a263`](https://github.com/cantera/cantera/commit/6e1a263dcc47ae7bc27333328a19f86c273c0047) [oneD] Improve abcName exception handling
+  - [`7024aad`](https://github.com/cantera/cantera/commit/7024aad16b6944b54c087bb6552ee862576c7803) [zeroD] Improve abcName exception handling
+  - [`6866fe3`](https://github.com/cantera/cantera/commit/6866fe300569d44f39c38543ba7c79efdfea29f4) [sourcegen] Fix docstring
+  - [`a7da25d`](https://github.com/cantera/cantera/commit/a7da25df44c152b68757f99d8cf49c975745cff4) [base] Avoid pointless const primitives
+  - [`1c4ef60`](https://github.com/cantera/cantera/commit/1c4ef60e223eeb2f305ed1e3e1416a9792c12483) [sourcegen] Make definitions consistent
+  - [`64d4358`](https://github.com/cantera/cantera/commit/64d4358dbea3d7ef5101f80e63ee3893c05d08db) [sourcegen] Avoid const in primitive returns
+  - [`6ae17f6`](https://github.com/cantera/cantera/commit/6ae17f633ff0ecf9a57bc23d12d4201943d6a459) [CI] Add some unit tests
+- [#1926](https://github.com/Cantera/cantera/pull/1926) Add type stubs to the Python module
+  - [`dd11545`](https://github.com/cantera/cantera/commit/dd115454719a04418eea9f6659b4d75448e46530) Initial cut at Python type stubs.
+  - [`8d78104`](https://github.com/cantera/cantera/commit/8d781042c3fa0ae408f76a0f7a20b0e58cf07836) Add myself to AUTHORS.md
+  - [`9c0dc1c`](https://github.com/cantera/cantera/commit/9c0dc1c2d94b69c0720864492dccbafe56e3a12d) Merge simple stubs into code.
+  - [`7db356c`](https://github.com/cantera/cantera/commit/7db356cf97cc8f70878d3aa7775c86b8ad6738bc) Add initial pyright and mypy settings to pyproject.toml.
+  - [`08011b6`](https://github.com/cantera/cantera/commit/08011b6488d021687ea82a2cc889de5b5fc5abae) Add typing utility functions and improve yaml2ck.py.
+  - [`22f4b7a`](https://github.com/cantera/cantera/commit/22f4b7a7e111a02675968d9177009c8f89016136) Remove unnecessary __all__ from _types.pyi.
+  - [`47befba`](https://github.com/cantera/cantera/commit/47befbad4000ae1ccd5d116839587c696a23b892) Add type ignores until Mypy gets TypeForm support.
+  - [`1c7bcec`](https://github.com/cantera/cantera/commit/1c7bcecb3e6ad2583273c5c10b6ffb6a275508b6) Add Python API type checking to CI.
+  - [`b04563d`](https://github.com/cantera/cantera/commit/b04563d63da1f19683c49216dc8cd7fff8c58a86) Address several review comments.
+  - [`e8c509d`](https://github.com/cantera/cantera/commit/e8c509dd30a5b0d0a990a87a9294ec5a37d0391b) Merge stubs into _types.py
+  - [`c77942e`](https://github.com/cantera/cantera/commit/c77942e31b7e5e43439b08c4dfbcda849d47de6c) Change Literal string types of models into str
+  - [`7d39f63`](https://github.com/cantera/cantera/commit/7d39f6370a78fa8c4123fc129d59a1f51e446c06) Remove unnecessary imports in stubs.
+  - [`a424e3f`](https://github.com/cantera/cantera/commit/a424e3f989531bf490106ccc522d9e3b238a9036) Address remaining review comments
+  - [`5e042dc`](https://github.com/cantera/cantera/commit/5e042dcc28e407a9b591320a8d7ebf4538bd16db) Minor corrections to cti2yaml.pyi
+- [#2016](https://github.com/Cantera/cantera/pull/2016) Fix surface density/concentration calculation for multi-site species
+  - [`fd4d005`](https://github.com/cantera/cantera/commit/fd4d0056b2643e46db977a1234ef712eb265b589) [Thermo] Fix surface density/concentrations for multi-site species
+- [#2018](https://github.com/Cantera/cantera/pull/2018) Conserve sum of mass fractions in FlowReactor
+  - [`4dab32c`](https://github.com/cantera/cantera/commit/4dab32c199a24d9e6397dce083a50d80ed45769f) [Samples] Fix plotting units in surface chemistry PFR example
+  - [`71aca94`](https://github.com/cantera/cantera/commit/71aca94eb0c32613a553119a5cbef7836512d49a) [Reactor] Impose sum of mass fractions constraint on FlowReactor
+  - [`69b71e2`](https://github.com/cantera/cantera/commit/69b71e295f749fcda5b7a5ce1f2d92b88fa299f0) [Test] Add regression test for Si3N4 deposition example
+- [#2017](https://github.com/Cantera/cantera/pull/2017) Conversion in units.pyx default function added to change the bytes into string
+  - [`a42ee3f`](https://github.com/cantera/cantera/commit/a42ee3f823b1d734fc6cb0bc5706f4b6d75ba8df) Conversion in units.pyx default function added to change the bytes in…
+  - [`90e7f9b`](https://github.com/cantera/cantera/commit/90e7f9b66e9be6223425580f7fce051c17954a5d) Remove _UnitDictBytes type annotation
+  - [`fcde484`](https://github.com/cantera/cantera/commit/fcde48417443fa53744843d8c8379a1aa506356a) Took off my note, added a unity test to verify the string format
+- [#1997](https://github.com/Cantera/cantera/pull/1997) [MATLAB] Migrate to generated Clib
+  - [`ce76b43`](https://github.com/cantera/cantera/commit/ce76b4321c11fa77719553bb8380f6722c36483a) [MATLAB] Added generated clib path requirement
+  - [`bffe190`](https://github.com/cantera/cantera/commit/bffe190cebed7dec7ae3511cbccf145477fcb666) [MATLAB] Renamed many functions to match the new
+  - [`b8cd8ec`](https://github.com/cantera/cantera/commit/b8cd8ec3b3e47d46bd6be9a6b4522f8edced781e) [MATLAB] Added physical constants from the ct
+  - [`3ef00f9`](https://github.com/cantera/cantera/commit/3ef00f9f4729622ee49a771cdeb451581e7f5d92) [MATLAB] Added new Cantera Error Code
+  - [`41754f8`](https://github.com/cantera/cantera/commit/41754f88e36ac31988100deea5ef7f5a9c11eef6) [MATLAB] Fixed function names for generated clib
+  - [`e58fdd9`](https://github.com/cantera/cantera/commit/e58fdd976ce053efd61a81a3e74e3e76f230550a) [MATLAB] Fixed several tests
+  - [`87b2c2a`](https://github.com/cantera/cantera/commit/87b2c2a18ce2272d44b2b2d7f45526289bb94918) [CI] Fix ctBuildInterface
+  - [`a7b13e4`](https://github.com/cantera/cantera/commit/a7b13e4b650006b54aff18bee222660b5e0a5c62) [MATLAB] Add MATLAB version checks for ctLoad
+  - [`bc600c5`](https://github.com/cantera/cantera/commit/bc600c576c6b238d9053073044eb4455362d30dd) [MATLAB] Added clone argument to Reactor constructor
+  - [`9fa6d7d`](https://github.com/cantera/cantera/commit/9fa6d7d3464b8cfb18cfa78d771cb1aaeb380c21) [MATLAB] Fixed an issue where report is a property
+  - [`3d72337`](https://github.com/cantera/cantera/commit/3d7233773b487a4d3a3861413c770b9cee7febdb) [zeroD] Add ReactorBase::area/setArea
+  - [`925d560`](https://github.com/cantera/cantera/commit/925d560f4fc522fb6b0b43b61b33043b513d044d) [MATLAB] Simplify Domain1D constructors
+  - [`f430f93`](https://github.com/cantera/cantera/commit/f430f93b3142f2b3d5dd9a35587aa080cb84872e) [MATLAB] Update oneD access methods
+  - [`3ada545`](https://github.com/cantera/cantera/commit/3ada5451bfa3161f27693ce97c7ec344881faf24) [MATLAB] Fixed several incorrect function signatures
+  - [`f8b4114`](https://github.com/cantera/cantera/commit/f8b41147ba65db4e1480ad658bdd4366df104192) Update .gitignore
+  - [`309ac75`](https://github.com/cantera/cantera/commit/309ac7548a90bb1e57681fdeecc8823fb521931a) [sourcegen] Fix/expand signatures
+  - [`a2b80d8`](https://github.com/cantera/cantera/commit/a2b80d8b714812ad6cf01e865577f6a8bcd08a00) [unittests] Update CLib tests
+  - [`c94ddc9`](https://github.com/cantera/cantera/commit/c94ddc9dccc8f161bdbb0ae0a274202f339cda8a) [samples] Use updated API for C++ flamespeed
+  - [`2bfb1fa`](https://github.com/cantera/cantera/commit/2bfb1fab2db3d9565a1631b0b3b1f755a878a7f2) [MATLAB] Amend thermo/utilities
+  - [`f7fa302`](https://github.com/cantera/cantera/commit/f7fa302d40690b9eb79654bb0388bb9a9bd4b3b7) [MATLAB] Update onedim
+  - [`dcb46c1`](https://github.com/cantera/cantera/commit/dcb46c10afa26fcaee0b065b89b664897cd6a56f) [MATLAB] Update/fix OneDim samples
+  - [`b531512`](https://github.com/cantera/cantera/commit/b531512ee039207d1c6125c68fd8860b456c8d0d) [MATLAB] Updated several OneDim samples
+  - [`fbac613`](https://github.com/cantera/cantera/commit/fbac613b9144d961423506f81f2d020a6f394637) [CI] Switch to Generated CLib for MATLAB tests
+  - [`e4895a5`](https://github.com/cantera/cantera/commit/e4895a507007365aee4314550e469a78730e9234) [sourcegen] Avoid snake_case in API
+  - [`6cec5ba`](https://github.com/cantera/cantera/commit/6cec5ba7a3813632df97c1b10b40d1260bb70ff0) [MATLAB] Create abstract ReactorBase
+  - [`fd7468c`](https://github.com/cantera/cantera/commit/fd7468c9db8d6ac27d262d775dc6f42124a2bff9) Address tests
+  - [`4a122ed`](https://github.com/cantera/cantera/commit/4a122ed46a27ed0550a056f28192902c89b22995) Mark abstract base classes as Abstract
+  - [`c13e847`](https://github.com/cantera/cantera/commit/c13e847aeed0bd1107604516dda5dd80fc7c4299) [MATLAB] ReactorBase constructor creates new phase
+  - [`ac3b60a`](https://github.com/cantera/cantera/commit/ac3b60aecbc55068a6e7197e20f74c3b8e8f7d38) [MATLAB] Depreacated Kinetics.massProdRate
+  - [`2d7e5da`](https://github.com/cantera/cantera/commit/2d7e5da17eb513fa2164438ced11bafaafd4028f) [MATLAB] Fixed failed tests for the updated error
+  - [`7ca6403`](https://github.com/cantera/cantera/commit/7ca6403455efddc502d6982043deefa41386de82) [CI] Removed build legacy Clib from Coverage
+  - [`4c9530f`](https://github.com/cantera/cantera/commit/4c9530f690c937ae3c843e610158782774eb2bb7) [MATLAB] Fixed some improper getter methods
+  - [`4d0aa3b`](https://github.com/cantera/cantera/commit/4d0aa3b5052839304a07a3a389c77cafd665a3dd) [MATLAB] Move concentrations
+  - [`3bf3de3`](https://github.com/cantera/cantera/commit/3bf3de311b1e1bbbf6fd9e80357e7dd6c66ab3f6) [samples] Fix/simplify MATLAB samples
+  - [`fa65945`](https://github.com/cantera/cantera/commit/fa659452e7011654b85f3fd171a75f4d9d2caebb) [sourcegen] Add return type double*
+  - [`39027af`](https://github.com/cantera/cantera/commit/39027af2f253bfc85193a0dd12aa80f8e7fcac34) [MATLAB] Enable copying of reactor mass fraction vector
+  - [`e6f6e2d`](https://github.com/cantera/cantera/commit/e6f6e2de2064167fca120c59d751a2725835d3ef) [zeroD] Make energy/chemistryEnabled setter consistent
+  - [`8d5637c`](https://github.com/cantera/cantera/commit/8d5637c80d254bb9c2dcdc4ebdf2e80f3822c6c3) Additional tweaks/fixes
+  - [`722ecf9`](https://github.com/cantera/cantera/commit/722ecf9f13e9dab7e32e5c55d518d37136165eed) [sourcegen] Added setState_TPX & setState_TPY by Name
+  - [`daf5117`](https://github.com/cantera/cantera/commit/daf511775e5b4e2879f4b0412a6f7e3bb3ffd242) [MATLAB] Use input arguments instead of varargin
+  - [`b83a84b`](https://github.com/cantera/cantera/commit/b83a84be825c204c77a9a3447e03483543006588) [MATLAB] Removed unnecessary tolerance settings
+  - [`b923655`](https://github.com/cantera/cantera/commit/b9236554b62503249bf033e451e064670f2d5043) [MATLAB] Use PackageName for R2024a and older
+  - [`ac54818`](https://github.com/cantera/cantera/commit/ac5481845c3e0f9b40933174b0843cac588f35ad) [MATLAB] Simplify ctBuildInterface
+  - [`e170162`](https://github.com/cantera/cantera/commit/e170162ec089f29ac96bc613cecf9accd46aecb8) [MATLAB] Update README.md
+  - [`6b2b8ed`](https://github.com/cantera/cantera/commit/6b2b8ed3838b3e7743876161bfdb91787a422a44) [CI] Update MATLAB workflow
+  - [`293ea8c`](https://github.com/cantera/cantera/commit/293ea8ca5c0920144b6d98055346d410bc5a7781) Streamline MATLAB getter/setter methods
+  - [`3de9745`](https://github.com/cantera/cantera/commit/3de97455f076face242c7d2a2ae973c6537062ef) [zeroD] Add ReactorBase::chemistry/energyEnabled
+- [#2019](https://github.com/Cantera/cantera/pull/2019) Fix incorrect type annotations
+  - [`b42625c`](https://github.com/cantera/cantera/commit/b42625c227367ab7eac950fbe45f94a81ca3a81c) [Python] Fix type annotations for composition setters
+  - [`6444a0f`](https://github.com/cantera/cantera/commit/6444a0f2a954a3c594433b6955a6fec2a2d23a18) [Python] Fix type annotations for DustyGas properties
+  - [`f21cced`](https://github.com/cantera/cantera/commit/f21ccedde29545d5b818ff33392ca42f33e74305) [Python] Fix type annotations for Path as filename
+  - [`20ff3e8`](https://github.com/cantera/cantera/commit/20ff3e8997fbacc19fe8d5b0a8e9621350c0fc9a) [Python] Fix key names for derivative settings type hint
+  - [`33ab716`](https://github.com/cantera/cantera/commit/33ab71644587db142af3a784ecdd83a3c12e5fb5) [Python] Fix type annotation for Solution slicing
+  - [`d8c9554`](https://github.com/cantera/cantera/commit/d8c955480b49dc4eb6ce304b41e3c9b57b5c6c45) [Python] Fix Reactor type annotations
+  - [`d420822`](https://github.com/cantera/cantera/commit/d420822aaedd2ac3946aeb37f8a66fad026f6859) [Python] Fix miscellaneous type annotation issues
+  - [`f46e7fc`](https://github.com/cantera/cantera/commit/f46e7fcc8e94a4672b1730b8af97c5e8c99b2a7e) [Examples] Show timing info for 1D solver stats
+  - [`2590a81`](https://github.com/cantera/cantera/commit/2590a81f79c1e4e0632b8b84ad4d0a14486eeb33) [Python] Fix Solution/Interface constructor type annotations
+  - [`ea01570`](https://github.com/cantera/cantera/commit/ea01570ecec99eb3600b43af7dfcbb424322a8d8) [Python] Fix type annotations for partly-constant state setters
+  - [`2e953c2`](https://github.com/cantera/cantera/commit/2e953c2329a39efebfac52d1eec36a7b24c89a3b) [Test] Fix error in HDF restore assertions
+  - [`00c9e20`](https://github.com/cantera/cantera/commit/00c9e2093380276a351f8ff4ea97fe7853a67c87) [Python] Fix type annotations related to unit conversions
+  - [`83e64d5`](https://github.com/cantera/cantera/commit/83e64d5625f2db0a2d4479e46dd9f0205e3704c8) [Python] Fix Reaction-related type annotations
+  - [`6d7b93f`](https://github.com/cantera/cantera/commit/6d7b93fd60f4765f19a1f9f9379c4323498a0653) [CI] Ensure updated stubtest allow list is always saved
+- [#2021](https://github.com/Cantera/cantera/pull/2021) Bump to 3.2.0a5
+  - [`19af7f8`](https://github.com/cantera/cantera/commit/19af7f84b19f742a1151ca11ca2191f0fe793fe2) Bump to 3.2.0a5
+- [#2020](https://github.com/Cantera/cantera/pull/2020) Fix some compiler warnings and update CI
+  - [`c246d63`](https://github.com/cantera/cantera/commit/c246d63870867213dba305804713f2caea9d7acb) Fix integer size-related compiler warnings
+  - [`ef52844`](https://github.com/cantera/cantera/commit/ef5284438b3efab5025721e868e74f8ba4413d8a) Fix unused variable compiler warnings
+  - [`da24ee1`](https://github.com/cantera/cantera/commit/da24ee150952e514e420d829eb9d49d65d40f29b) [CLib] Fix size-related compile warnings in generated code
+  - [`1a0f49e`](https://github.com/cantera/cantera/commit/1a0f49eb9b65e580e516a4f602e8c875aa89f52b) [Plasma] Remove spurious writelog calls
+  - [`fbb9b86`](https://github.com/cantera/cantera/commit/fbb9b861c1cd2fbe88d7324414e8ca00a5ec8319) [CI] Re-enable optimization for Windows runners
+  - [`4cde697`](https://github.com/cantera/cantera/commit/4cde697177ca6e2f24667a16d0f3091da1cdc255) [CI] Add tests with multiple SCons versions
+  - [`63b7f41`](https://github.com/cantera/cantera/commit/63b7f4195342b3f7667e84350c518bdc887b5e07) [CI] Test "scons install" step
+  - [`fa3f3c1`](https://github.com/cantera/cantera/commit/fa3f3c111989eec408f668eef26ddc3db452ae35) [SCons] Fix header installation for older SCons versions
+- [#2024](https://github.com/Cantera/cantera/pull/2024) Fix ThermoPhase.atomic_weight typing mistake
+  - [`4630fb7`](https://github.com/cantera/cantera/commit/4630fb7d594b9adf115606c90881db52be47cd3c) Fix typing related to ThermoPhase.element_index
+  - [`5eb2db6`](https://github.com/cantera/cantera/commit/5eb2db6c50e7479bdd836b265a2610297bae23b7) Remove bytes and float indices from type hints.
