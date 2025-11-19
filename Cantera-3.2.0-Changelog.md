@@ -1008,3 +1008,135 @@ This list is organized by pull request and includes all changes since Cantera 3.
 - [#2024](https://github.com/Cantera/cantera/pull/2024) Fix ThermoPhase.atomic_weight typing mistake
   - [`4630fb7`](https://github.com/cantera/cantera/commit/4630fb7d594b9adf115606c90881db52be47cd3c) Fix typing related to ThermoPhase.element_index
   - [`5eb2db6`](https://github.com/cantera/cantera/commit/5eb2db6c50e7479bdd836b265a2610297bae23b7) Remove bytes and float indices from type hints.
+- [#2026](https://github.com/Cantera/cantera/pull/2026) Documentation and example updates
+  - [`51a29d5`](https://github.com/cantera/cantera/commit/51a29d5aa96f7d0f42a1365b5d658c8bcd2d0a58) Remove Jupyter notebook mention from README
+  - [`4c56822`](https://github.com/cantera/cantera/commit/4c56822ced4d620992da6da3f080943e19c1b16b) [Doc] Remove obsolete installation options
+  - [`c8c307a`](https://github.com/cantera/cantera/commit/c8c307a9073ba281e8351cd14a0b1c00aac2f5b9) [Doc] Fix formatting of elastic_power_loss Sphinx annotation
+  - [`2fc7d27`](https://github.com/cantera/cantera/commit/2fc7d2704a6f2933358923266688082b78f70e4a) Fix miscellaneous typos
+  - [`24eddcf`](https://github.com/cantera/cantera/commit/24eddcffce8f1f04eec86946ab7951a3ad25a78b) [Matlab/Samples] Note required Cantera version
+  - [`a4587ae`](https://github.com/cantera/cantera/commit/a4587aefc3e33c63fee978e8b9f2bb52ac029b2d) [Python/Samples] Fix outdated "requires" annotations
+  - [`bcdce97`](https://github.com/cantera/cantera/commit/bcdce973c0dc93789bc25976975b8f9033d10154) [Python/Samples] Remove unused imports
+  - [`d3d0f9d`](https://github.com/cantera/cantera/commit/d3d0f9dad0e1ee16619793db77efe1a728d2d3cd) [Python/Samples] Show plots when running from command line
+  - [`df72db0`](https://github.com/cantera/cantera/commit/df72db02e7618adca685709cb9b5614f4104d410) [Doc] Add man page for lxcat2yaml
+  - [`540c75c`](https://github.com/cantera/cantera/commit/540c75c59732ec6a52d9c1572dc6cb3f20a50e68) [Doc] Explain Ubuntu sample and data file locations
+  - [`e527295`](https://github.com/cantera/cantera/commit/e527295f81103fb7588c69df79be2b4e29d0cab3) [Doc] Update links to data files in input file tutorial
+  - [`5cbece3`](https://github.com/cantera/cantera/commit/5cbece3d3f3bdcac61fd9a51a5919c904b5fb444) [Doc] Clarify that cp and cv are at constant composition
+  - [`0cb850d`](https://github.com/cantera/cantera/commit/0cb850d369b74c987eaa4f14e18d503f98a71a91) [Doc] Fix energy equation for ideal gas mole reactor
+  - [`2054d5e`](https://github.com/cantera/cantera/commit/2054d5e43eff2c957a9120b00f13eb1f7aaa1de0) [Doc] Fix energy equation for ideal gas constant pressure mole reactor
+- [#2028](https://github.com/Cantera/cantera/pull/2028) Add new release notes and bump version to 3.2.0b1
+  - [`a1115b1`](https://github.com/cantera/cantera/commit/a1115b19326e131f3beb5a8cecdba50dbe5981a4) [Doc] Add draft release notes for Cantera 3.2.0
+  - [`4ab35b3`](https://github.com/cantera/cantera/commit/4ab35b3bf4cb113da8239224a3d87ec69efba870) Update copyright year
+  - [`274cad3`](https://github.com/cantera/cantera/commit/274cad398536bc766cc2ff0d3625580e07480dde) Bump version to 3.2.0b1
+- [#2029](https://github.com/Cantera/cantera/pull/2029) Bump the actions group with 5 updates
+  - [`7da52d3`](https://github.com/cantera/cantera/commit/7da52d3a105666af29718fed01405f0c390ece7d) [CI] Bump versions of GitHub actions
+- [#2027](https://github.com/Cantera/cantera/pull/2027) Add .NET examples to documentation / update docs
+  - [`a845ba3`](https://github.com/cantera/cantera/commit/a845ba3966429b44476d660627cb75bb2a41f166) [.NET] Rename C# sample files
+  - [`6dbda17`](https://github.com/cantera/cantera/commit/6dbda178b23efc82974564bdceba81d43de12a9d) [.NET] Update sample descriptions for sphinx-gallery
+  - [`485b5eb`](https://github.com/cantera/cantera/commit/485b5eb9834441d3c1179dfbddab82bf22598996) [doc] Make C# samples available
+  - [`ff29ab4`](https://github.com/cantera/cantera/commit/ff29ab4909a351d4d09a72fbe8f6420d84c6ca96) [MATLAB] Add caution to samples folder
+  - [`b7100d8`](https://github.com/cantera/cantera/commit/b7100d83790f817c8353ab50511244e9e7adb82a) [docs] Update MATLAB TB documentation
+  - [`c2283ff`](https://github.com/cantera/cantera/commit/c2283ffb5802500d60fa07dc52c79b436fffaca7) [docs] Update .NET API documentation
+  - [`9970956`](https://github.com/cantera/cantera/commit/9970956d85fb72bb08934d4d1abeab9190f699c5) [MATLAB] Fix sphinx rendering
+- [#1974](https://github.com/Cantera/cantera/pull/1974) [MATLAB] Add multi-OS MATLAB test workflows to CI
+  - [`b99cdd5`](https://github.com/cantera/cantera/commit/b99cdd54dbea2e9ed6e2f9532f0f96481558a187) [MATLAB] Fix unversioned library names
+  - [`f838825`](https://github.com/cantera/cantera/commit/f838825cb6696973dc37e978105c1d3365d41000) [CI] Added multi-OS MATLAB test workflows
+  - [`63d16fd`](https://github.com/cantera/cantera/commit/63d16fd8ba4cfc717c37db2e0deb30b0140761d1) [unittest] Disable slow examples in MATLAB unit test
+  - [`aaf11b4`](https://github.com/cantera/cantera/commit/aaf11b4d8280daa8247c75bef71ea80277a2a36a) [CI] Test alternative MATLAB versions
+- [#2031](https://github.com/Cantera/cantera/pull/2031) Matlab papercuts
+  - [`e5e495c`](https://github.com/cantera/cantera/commit/e5e495c19a27e8028c9aa194a67fa3b75f161690) [MATLAB] Make plotSolution local function
+  - [`5bcd9f6`](https://github.com/cantera/cantera/commit/5bcd9f63ecc51e3c793137cb69c9f0e481b0d89e) [MATLAB] Fix block formatting
+  - [`3a77b16`](https://github.com/cantera/cantera/commit/3a77b162e55776800c2444d39ef37e47ed6647b4) [clib/MATLAB] Expose domain_phase
+  - [`f74c914`](https://github.com/cantera/cantera/commit/f74c914e391c5414f944282e144bfc37577b0632) [MATLAB] Remove redundant flame2.m sample
+  - [`92e646f`](https://github.com/cantera/cantera/commit/92e646f2cc1465c8d0e430d17a010d239f6269e2) [MATLAB] Rename diff_flame.m to diffusion_flame.m
+  - [`60cb44c`](https://github.com/cantera/cantera/commit/60cb44c7ad4ec4958ff4abd80ab8dc5a2b64c335) [MATLAB] Update flamespeed.m sample
+  - [`75d7060`](https://github.com/cantera/cantera/commit/75d7060a89d4a6b49eb9729d517e23f3ff073870) [MATLAB] Rename flame1.m to burner_flame.m
+  - [`ea5abaa`](https://github.com/cantera/cantera/commit/ea5abaaf4362f03c0f2ca2b3acc33651e72175c5) [MATLAB] Rename catcomb.m to catalytic_combustion.m
+  - [`af844a5`](https://github.com/cantera/cantera/commit/af844a59697348856ea586e03164fdd633b2ea46) [MATLAB] Improve sample formatting
+  - [`d4e07e8`](https://github.com/cantera/cantera/commit/d4e07e8d299f589a1b5ac676ca7efcf0f052482f) [MATLAB] Rename atomicMasses to atomicWeights
+  - [`79baf8a`](https://github.com/cantera/cantera/commit/79baf8a40621c4d535d1509e79d13f910dd0e177) [MATLAB] Update ctTestSamples.m
+  - [`2437e97`](https://github.com/cantera/cantera/commit/2437e97dd3e25a0431927db2bb31b4343ad90f68) [MATLAB] Change wrapped function names
+  - [`821c86e`](https://github.com/cantera/cantera/commit/821c86e23859ee7b9da0fe192043a9ba8ec2662f) [MATLAB] Make thermo/kinetics/transport abstract
+  - [`373a7dc`](https://github.com/cantera/cantera/commit/373a7dcf22ed71d95abea4327f1e2d7645466e8e) [MATLAB] Update Domain1D.info
+  - [`eca4fc6`](https://github.com/cantera/cantera/commit/eca4fc64c5245638c703520a5334a8841e71107f) [MATLAB] Simplify Solution constructor
+  - [`5cc78f9`](https://github.com/cantera/cantera/commit/5cc78f93d8b8db58968b74697060cd8114e3fcf9) [MATLAB] Simplify argument checks
+  - [`ba6d61b`](https://github.com/cantera/cantera/commit/ba6d61bb2a7905fdd5806d6beff2aacbaf76ecad) [MATLAB] Improve handling of execution mode
+  - [`42f451c`](https://github.com/cantera/cantera/commit/42f451c6e23f3075d8270ba56840c7577ec60973) [MATLAB] Consolidate ctBuildInterface
+  - [`af11a35`](https://github.com/cantera/cantera/commit/af11a355ecffe17923efb9f238c772bc7a4fd7ee) [oneD] Make Inlet1D aware of state
+  - [`c2e430b`](https://github.com/cantera/cantera/commit/c2e430b0d9e388ad4956549af5ff90c86328241a) [samples] Remove redundant Inlet1D setup
+  - [`0ba504a`](https://github.com/cantera/cantera/commit/0ba504a1b4df601457faeb42f4e4322927a4bac4) [MATLAB] Ensure CounterFlowDiffusionFlame is set up correctly
+- [#2036](https://github.com/Cantera/cantera/pull/2036) Add Matlab docs to Sphinx
+  - [`7a65604`](https://github.com/cantera/cantera/commit/7a65604e2251fbc6ea40828a840d5a0d35a0d85e) [Doc] Add API docs for experimental Matlab interface to Sphinx
+  - [`d96ff22`](https://github.com/cantera/cantera/commit/d96ff2217c323f31a2be2e49c6afe0ef235c550e) [Doc] Add links from Matlab to C++ Doxygen docs
+  - [`394426d`](https://github.com/cantera/cantera/commit/394426d6ca0a587658bbf4a0a36b4a66afb6abbd) [Doc] Simplify Matlab constructor documentation
+  - [`fcfc329`](https://github.com/cantera/cantera/commit/fcfc32903610d226b8fb4eb6069d80053a673ea2) [Doc] Fix some typos/errors in Matlab docs
+  - [`f20e7c2`](https://github.com/cantera/cantera/commit/f20e7c2cfc38f1e54118bedbfefc49360a07c7d6) [MATLAB/Doc] Simplify method/property docstrings
+  - [`0dbb1b2`](https://github.com/cantera/cantera/commit/0dbb1b23b77e7d6f9134d5f46ea8e6fee1314ab1) [MATLAB/Doc] Make unit notations consistent and nicely formatted
+- [#2037](https://github.com/Cantera/cantera/pull/2037) Matlab housekeeping and namespace adoption
+  - [`f5811df`](https://github.com/cantera/cantera/commit/f5811dfe85212b7119b9027c0aa29369667e4901) [MATLAB] Name object handle "obj" in all methods
+  - [`b596173`](https://github.com/cantera/cantera/commit/b5961730941073b01f08adafb3e38ef3b223e057) Remove "_experimental" suffix from Matlab toolbox path
+  - [`4217e59`](https://github.com/cantera/cantera/commit/4217e59aa0d1fca286b5a00f6dabea877721d78f) [MATLAB] Rename 1D boundary classes for consistency with Python/C++
+  - [`e453261`](https://github.com/cantera/cantera/commit/e453261f6e70719296d0670711fc6a499d4d90fb) [MATLAB] Move toolbox into "ct" namespace
+  - [`3f4a123`](https://github.com/cantera/cantera/commit/3f4a12348ce33136e1366e8ef6a5f1d923a33d89) [Matlab/Doc] Update Sphinx docs for ct namespace
+  - [`6aa461a`](https://github.com/cantera/cantera/commit/6aa461a735bc6af0570c78799aa54f92c0e3cab3) [Matlab] Update toolbox implementation namespaced calls
+  - [`f95b7ca`](https://github.com/cantera/cantera/commit/f95b7cac2ab86474fac4328448d0d39e2cfc3ecf) [Matlab] Update samples and tests to use "ct" namespace
+  - [`9f68171`](https://github.com/cantera/cantera/commit/9f68171332209610d51059cd40a88476aae64b5f) [Matlab] Update documentation to reference "ct" namespace
+  - [`fce3d57`](https://github.com/cantera/cantera/commit/fce3d572443945b2655621b43267d28030bb3948) [MATLAB] Rename object handle in constructors
+  - [`82571e8`](https://github.com/cantera/cantera/commit/82571e817da82e4b1a6957ca0b1a10e7469994ab) [Matlab] Move reactor networks into ct.zeroD namespace
+  - [`76bab99`](https://github.com/cantera/cantera/commit/76bab99879673ad10c77badea04f032f6334d65d) [Matlab] Move flames into "ct.oneD" namespace
+  - [`e9f2d59`](https://github.com/cantera/cantera/commit/e9f2d5988478cb04d3a7edee61aae1e7e71b4264) [Matlab] Simplify toolbox directory structure
+- [#2040](https://github.com/Cantera/cantera/pull/2040) Remove matlab ignite.m sample
+  - [`61d5c5b`](https://github.com/cantera/cantera/commit/61d5c5b882401db4b5940bd37ae8c3e3b76370e1) [Matlab] Remove ignite.m
+- [#2039](https://github.com/Cantera/cantera/pull/2039) Fix corner cases in installation process
+  - [`d970c09`](https://github.com/cantera/cantera/commit/d970c09e1983f0a1832c61ecd06b4a571ad8ef41) [SCons] Prevent unnecessary rebuilds of Python wheel
+  - [`0872402`](https://github.com/cantera/cantera/commit/0872402be8e59f67613fcf988102aed1a0c2ff78) [SCons] Fix builds when "sphinx_docs=y" is applied through cantera.conf
+  - [`848701b`](https://github.com/cantera/cantera/commit/848701bd926cf75172ac28f2e69dfb0b7f7fa4f4) [SCons] Avoid rebuilding wheel during "scons install"
+  - [`1dab14b`](https://github.com/cantera/cantera/commit/1dab14bbfbcef0dcb83e3df2d565de0f576e1334) [SCons] Install docs based on prior doc build
+  - [`ee18f3e`](https://github.com/cantera/cantera/commit/ee18f3e3b08e1db47f3454d049ee53f6f5385b06) [SCons] Remove misleading logger output
+  - [`25cffe7`](https://github.com/cantera/cantera/commit/25cffe70f2fee09b690252c6a993a6290dca33ca) [SCons] Fix pkg-config when installing to /usr
+  - [`0a3d0df`](https://github.com/cantera/cantera/commit/0a3d0dfa94dfb7ea5c278e634c826a28a2d1c823) [SCons] Fix printed doc directory in post-install message
+- [#1976](https://github.com/Cantera/cantera/pull/1976) advance limit handling to improve performance (#1453)
+  - [`fbb0d35`](https://github.com/cantera/cantera/commit/fbb0d35774cb1645d9dcaf0824dec19c6facc876) updates to advance limit handling to improve performance
+  - [`1acbf58`](https://github.com/cantera/cantera/commit/1acbf588e511f83b513f3728f5a00e52b4aee6bb) addressing review comments
+  - [`7261342`](https://github.com/cantera/cantera/commit/72613427b35e6a583b86b110cf6cfe9a1f9d70f2) updated comments for new functions
+  - [`3df74af`](https://github.com/cantera/cantera/commit/3df74afbe013a3f7347a18a0876fb9cf5a493015) fixed comment formatting
+  - [`a738158`](https://github.com/cantera/cantera/commit/a7381589effade4b0d319c1a2bf53f70c16b6427) fixed issues with Sundials callbacks
+  - [`1f69131`](https://github.com/cantera/cantera/commit/1f691316be53b644abc7b3bc814a4ad71211f432) addressing review comments
+  - [`8448865`](https://github.com/cantera/cantera/commit/8448865ab0e906d65362afc0bc84bd8079f2cef0) added/updated tests involving advance limits
+  - [`e73d916`](https://github.com/cantera/cantera/commit/e73d916a9771df2cfce4376d806dc04a81216d8c) [Numerics] Handle possible exceptions in evalRootFunctions
+  - [`d1d8536`](https://github.com/cantera/cantera/commit/d1d85362a7b0c6d691d06090306bcc9eb2efcba3) [Doc] Minor adjustments to advance limit docs
+- [#2044](https://github.com/Cantera/cantera/pull/2044) Deprecate various unused / redundant functions
+  - [`eb0be0b`](https://github.com/cantera/cantera/commit/eb0be0bdbaf05b470b5265f8e1977c93068d86a6) Delete unreachable WaterPropsIAPWS::corr1 method
+  - [`004ebea`](https://github.com/cantera/cantera/commit/004ebea6fadd8a44bb0718638bdaa9a8b2641c06) Deprecate unused WaterPropsIAPWS methods
+  - [`3b4d548`](https://github.com/cantera/cantera/commit/3b4d5483cd5b27be7fe7c2851d04cb7c52d5dc39) Deprecate densSpinodalLiquid/Gas methods
+  - [`0c841bc`](https://github.com/cantera/cantera/commit/0c841bca2b500a15acda89ec5843e5403de4bd9b) [Numerics] Deprecate unused matrix error handling options
+  - [`8bbbc09`](https://github.com/cantera/cantera/commit/8bbbc091ae1feaf88505614132c640588ea0569e) [Thermo] Deprecate redundant ThermoPhase::getPureGibbs method
+  - [`b61a8d8`](https://github.com/cantera/cantera/commit/b61a8d8424bd845894d59f5dab4bcbca78ede0c5) [Thermo] Remove unused VPStandardStateTP::Gibbs_RT_ref method
+  - [`ae79f7d`](https://github.com/cantera/cantera/commit/ae79f7dc61e02f65e589db6382c7bd7a20be91f9) [Python] Deprecate add_module_directory
+  - [`18b5ee5`](https://github.com/cantera/cantera/commit/18b5ee5538585b67b022a53b5f7dd83af1af574a) [Python] Deprecate import_phases
+  - [`aaaadee`](https://github.com/cantera/cantera/commit/aaaadee959af411de99e5a3915135424a1647376) [Kinetics] Deprecate unused getActivityConcentrations method
+  - [`6eddecd`](https://github.com/cantera/cantera/commit/6eddecda7496953baf33482b4ecfe825f7047913) [Doc] Fix formatting of deprecation annotations
+  - [`41838ab`](https://github.com/cantera/cantera/commit/41838abcb3526c1e8d68cd9dee68485b848a0b83) [Kinetics] Deprecate unused newReaction overload
+  - [`fa287bb`](https://github.com/cantera/cantera/commit/fa287bb97f209b34aa8062ac73ff20b23b2e9d01) [Reactor] Fix version mentioned in deprecation warning
+- [#2041](https://github.com/Cantera/cantera/pull/2041) Fix handling of empty SpeciesThermo objects in Python
+  - [`51d2cbc`](https://github.com/cantera/cantera/commit/51d2cbc930e7bf8f40f261e66a01eed351d20442) [Python] Fix wrapping of empty SpeciesThermo objects
+- [#2046](https://github.com/Cantera/cantera/pull/2046) Update versions in documentation
+  - [`82a46f6`](https://github.com/cantera/cantera/commit/82a46f6c0328d489e206ccf99c3429c05fda7ef1) [Doc] Update installation instructions for Cantera 3.2
+  - [`3dc39b7`](https://github.com/cantera/cantera/commit/3dc39b7009765a95ae1e50b62e4632af4c98583c) [Python] Make dependency on typing_extensions explicit
+  - [`33b1ebd`](https://github.com/cantera/cantera/commit/33b1ebdb736925b164a83287c03dd405b41997c6) [Doc] Update versions in compilation instructions
+  - [`f4dba76`](https://github.com/cantera/cantera/commit/f4dba7656e4f4a7dfdb67c62a943e133eb1c2865) [Doc] Require Matlab R2024a or newer
+- [#2047](https://github.com/Cantera/cantera/pull/2047) Matlab minimal edits
+  - [`84a04e9`](https://github.com/cantera/cantera/commit/84a04e98de2d78e593b3c781bbe25a4e61e89a73) [MATLAB] Fix gitCommit
+  - [`0fabd76`](https://github.com/cantera/cantera/commit/0fabd76011f6034f5bf7e7559f870db73fb583cb) [MATLAB] Tweak samples page
+- [#2048](https://github.com/Cantera/cantera/pull/2048) Mark Fortran experimental and add MATLAB doc fixes
+  - [`c6a2646`](https://github.com/cantera/cantera/commit/c6a26468d19ece61f610a6c6005f9948992fa219) [Fortran] Mark Foretran API as experimental
+  - [`a54dbc8`](https://github.com/cantera/cantera/commit/a54dbc882197d750fce36ffbceefe4e15205e2eb) [MATLAB] Add admonition to docs
+  - [`fd4a869`](https://github.com/cantera/cantera/commit/fd4a869a09e3b34d2e669d88d8426ebcf66d5824) [MATLAB] Fix docstrings of classes declared abstract
+- [#2050](https://github.com/Cantera/cantera/pull/2050) Fix "advance limits" tests on arm64 Linux
+  - [`ee632d9`](https://github.com/cantera/cantera/commit/ee632d9571ae150799cebb404708d853b88163fe) [CI] Add arm64 Linux runner to main CI workflow
+  - [`6cef9fb`](https://github.com/cantera/cantera/commit/6cef9fb4b759ab8d82a6530948eaee1d3e071c6e) [Reactor] Fix unqualified "abs" calls in advance limit detection
+  - [`01f71ea`](https://github.com/cantera/cantera/commit/01f71ea875e16191a3b9600c7ad39bf807f0620f) [SCons] Get processor info for arm64 Linux systems
+- [#2049](https://github.com/Cantera/cantera/pull/2049) Release Cantera 3.2.0
+  - [`710a2fc`](https://github.com/cantera/cantera/commit/710a2fc0657cfb6b5edd34e8cd36825b4e9f7710) [Doc] Update changelog for Cantera 3.2.0
+  - [`7e9e92b`](https://github.com/cantera/cantera/commit/7e9e92b6170832ce81cdd2fdb7d250325bd9bbf0) Update links to stable documentation for 3.2.0
+  - [`fc4fae9`](https://github.com/cantera/cantera/commit/fc4fae9ee40acd3280db746f2095a2857f87b425) [Doc] Update release checklist
+  - [`4a8358e`](https://github.com/cantera/cantera/commit/4a8358eb80cfeb50474386b5f9ec0b3a83519889) Bump version to 3.2.0
